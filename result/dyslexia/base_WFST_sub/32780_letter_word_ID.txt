@@ -1,0 +1,71 @@
+
+=== Processing my_audio_5 ===
+audio_input: /data/lishuhe/dyslexia_enhanced/Letter_word_ID/32780/letter_word_ID.wav
+Sample rate: 32000
+ref_text: often special however brought jewel whose natural distance overwhelm signal imagine investigate reverse doubtful guarantee knead veteran sphere accustomed contrary cologne stamina ferocious breathes
+speaker: 32780_letter_word_ID
+logits shape: torch.Size([1, 5522, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AO', 'F', 'AH', 'N', 'S', 'P', 'EH', 'SH', 'AH', 'L', 'HH', 'AW', 'EH', 'V', 'ER', 'B', 'R', 'AO', 'T', 'ZH', 'UW', 'AH', 'L', 'HH', 'UW', 'Z', 'N', 'AE', 'SH', 'ER', 'AH', 'L', 'D', 'IH', 'S', 'T', 'AH', 'N', 'S', 'OW', 'V', 'ER', 'W', 'EH', 'L', 'M', 'S', 'IH', 'G', 'N', 'AH', 'L', 'IH', 'M', 'AE', 'ZH', 'AH', 'N', 'IH', 'N', 'V', 'EH', 'S', 'T', 'AH', 'G', 'EY', 'T', 'R', 'IH', 'V', 'ER', 'S', 'D', 'AW', 'T', 'F', 'AH', 'L', 'G', 'EH', 'R', 'AH', 'N', 'T', 'IY', 'N', 'IY', 'D', 'V', 'EH', 'T', 'ER', 'AH', 'N', 'S', 'F', 'IH', 'R', 'AH', 'K', 'AH', 'S', 'T', 'AH', 'M', 'D', 'K', 'AA', 'N', 'T', 'R', 'EH', 'R', 'IY', 'K', 'AH', 'L', 'OW', 'N', 'S', 'T', 'AE', 'M', 'AH', 'N', 'AH', 'F', 'ER', 'OW', 'SH', 'AH', 'S', 'B', 'R', 'IY', 'DH', 'Z']
+Transcription: ['EH', 'F', 'AH', 'N', 'S', 'P', 'EH', 'SH', 'AH', 'L', 'HH', 'AW', 'EH', 'F', 'AH', 'B', 'R', 'T', 'ZH', 'UW', 'L', 'AH', 'Z', 'N', 'AE', 'T', 'AH', 'L', 'D', 'IH', 'S', 'T', 'AH', 'N', 'Z', 'AH', 'W', 'EH', 'W', 'EH', 'L', 'M', 'S', 'IH', 'G', 'N', 'AH', 'L', 'IH', 'M', 'N', 'AH', 'M', 'IH', 'M', 'AE', 'ZH', 'AH', 'N', 'IH', 'N', 'V', 'EH', 'S', 'T', 'AH', 'G', 'EH', 'R', 'IH', 'S', 'AH', 'V', 'D', 'AW', 'T', 'F', 'AH', 'L', 'G', 'AH', 'AH', 'N', 'T', 'IH', 'S', 'AH', 'R', 'IH', 'AE', 'N', 'D', 'K', 'IH', 'D', 'V', 'EH', 'T', 'V', 'EH', 'T', 'AH', 'N', 'S', 'P', 'EH', 'IH', 'K', 'AH', 'S', 'T', 'AH', 'M', 'D', 'K', 'N', 'T', 'AH', 'K', 'AH', 'G', 'N', 'S', 'D', 'EH', 'N', 'L', 'K', 'AH', 'S', 'D', 'IY', 'Z']
+Repetition: ['EH', 'EH', 'F', 'AH', 'L', 'T', 'AH', 'Z', 'AH', 'W', 'EH', 'L', 'M', 'N', 'AH', 'IH', 'M', 'N', 'V', 'T', 'AH', 'AH', 'AH', 'N', 'IH', 'S', 'AH', 'R', 'IH', 'AE', 'N', 'D', 'V', 'EH', 'T', 'V', 'EH', 'T', 'AH', 'N', 'S', 'P', 'EH', 'IH', 'K', 'K', 'K', 'AH', 'G', 'D', 'D']
+
+Phoneme Error Rate (PER): 0.43478260869565216
+
+--- Detailed Error Statistics ---
+Substitutions (S): 25
+Deletions (D): 20
+Insertions (I): 15
+Hits (H): 93
+Total Reference Phonemes: 138
+Verified PER: 0.43478260869565216
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AO -> EH
+V -> F
+ER -> AH
+UW -> AH
+ER -> T
+S -> Z
+OW -> AH
+V -> W
+ER -> EH
+T -> EH
+V -> S
+ER -> AH
+S -> V
+R -> AH
+IY -> AE
+IY -> IH
+ER -> T
+IH -> P
+R -> EH
+AH -> IH
+IY -> AH
+OW -> G
+M -> D
+AH -> EH
+OW -> L
+SH -> K
+R -> D
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AO', 'AH', 'HH', 'SH', 'EY', 'EH', 'F', 'AA', 'R', 'EH', 'R', 'L', 'T', 'AE', 'AH', 'F', 'ER', 'B', 'DH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['IH', 'M', 'N', 'AH', 'M', 'IH', 'S', 'AH', 'R', 'IH', 'D', 'K', 'V', 'EH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 15
+Weighted Phoneme Error Rate (WPER): 0.45652173913043476
+Regular PER for comparison: 0.43478260869565216
+Additional penalty cost: 3.0
+
+--- Score Calculation ---
+
+Audio duration: 110.45 seconds
+Word count in reference text: 24
+Score (WPER * duration / word_count): 2.101014

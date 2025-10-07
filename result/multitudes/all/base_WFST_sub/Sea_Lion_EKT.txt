@@ -1,0 +1,140 @@
+
+=== Processing my_audio_15 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EKT_ORF_Sea_Lion_030524.wav
+speaker: Sea_Lion_EKT
+Sample rate: 44100
+ref_text: ﻿I am a sea lion! You can find me hanging around at the beach. I spend so much time in the sun that my fur turns golden. I am a social mammal, and I love to play with my friends. You can hear us barking at each other all day long. From far away, some people think I am a seal. But we are very different.
+logits shape: torch.Size([1, 9368, 272])
+2.4.1+cu121
+Word ﻿i not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'S', 'IY', 'L', 'AY', 'AH', 'N', 'EY', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'HH', 'AE', 'NG', 'IH', 'NG', 'ER', 'AW', 'N', 'D', 'AE', 'T', 'DH', 'AH', 'B', 'IY', 'SH', 'AY', 'S', 'P', 'EH', 'N', 'D', 'S', 'OW', 'M', 'AH', 'SH', 'T', 'AY', 'M', 'IH', 'N', 'DH', 'AH', 'S', 'AH', 'N', 'DH', 'AE', 'T', 'M', 'AY', 'F', 'ER', 'T', 'ER', 'N', 'Z', 'G', 'OW', 'L', 'D', 'AH', 'N', 'AY', 'AE', 'M', 'AH', 'S', 'OW', 'SH', 'AH', 'L', 'M', 'AE', 'M', 'AH', 'L', 'AH', 'N', 'D', 'AY', 'L', 'AH', 'V', 'T', 'UW', 'P', 'L', 'EY', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'EY', 'UW', 'K', 'AE', 'N', 'HH', 'IY', 'R', 'AH', 'S', 'B', 'AA', 'R', 'K', 'IH', 'NG', 'AE', 'T', 'IY', 'SH', 'AH', 'DH', 'ER', 'AO', 'L', 'D', 'EY', 'L', 'AO', 'NG', 'F', 'R', 'AH', 'M', 'F', 'AA', 'R', 'AH', 'W', 'EY', 'S', 'AH', 'M', 'P', 'IY', 'P', 'AH', 'L', 'TH', 'IH', 'NG', 'K', 'AY', 'AE', 'M', 'AH', 'S', 'IY', 'L', 'B', 'AH', 'T', 'W', 'IY', 'AA', 'R', 'V', 'EH', 'R', 'IY', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T']
+Transcription: ['AY', 'EY', 'M', 'AE', 'N', 'S', 'M', 'AH', 'K', 'AE', 'F', 'AH', 'M', 'F', 'AY', 'M', 'IH', 'HH', 'AE', 'AE', 'IH', 'IH', 'N', 'IH', 'AH', 'Z', 'AH', 'AE', 'D', 'AE', 'T', 'DH', 'AH', 'B', 'AE', 'IH', 'IH', 'N', 'S', 'P', 'EH', 'N', 'S', 'AH', 'M', 'AH', 'SH', 'T', 'AY', 'N', 'IH', 'N', 'DH', 'AH', 'S', 'AH', 'N', 'DH', 'AE', 'T', 'M', 'AY', 'S', 'EH', 'N', 'F', 'IH', 'T', 'AH', 'AH', 'T', 'T', 'AH', 'IH', 'Z', 'T', 'AE', 'Z', 'AH', 'G', 'Z', 'IH', 'N', 'G', 'OW', 'L', 'D', 'AH', 'N', 'IH', 'N', 'M', 'AY', 'IH', 'N', 'M', 'AY', 'AE', 'AE', 'IH', 'M', 'IH', 'S', 'AH', 'L', 'AH', 'Z', 'S', 'AH', 'L', 'AH', 'M', 'AY', 'L', 'Z', 'M', 'AY', 'AH', 'EY', 'N', 'D', 'AY', 'W', 'Z', 'T', 'AH', 'EY', 'W', 'IH', 'Z', 'M', 'IH', 'Z', 'F', 'N', 'Z', 'UW', 'K', 'AE', 'M', 'T', 'IH', 'IH', 'L', 'IH', 'AH', 'Z', 'IH', 'B', 'N', 'N', 'AE', 'AH', 'AH', 'AH', 'DH', 'AH', 'AH', 'EY', 'M', 'AY', 'F', 'AY', 'M', 'F', 'F', 'F', 'EY', 'N', 'AE', 'EY', 'EY', 'W', 'AH', 'S', 'AH', 'M', 'L', 'S', 'K', 'AH', 'P', 'IY', 'P', 'AH', 'S', 'AH', 'IH', 'AE', 'S', 'AH', 'B', 'AH', 'T', 'V', 'EH', 'IH', 'IH', 'L', 'IH', 'IH', 'F', 'D', 'T', 'AH', 'L', 'T', 'D', 'IH', 'F', 'AH', 'N', 'T']
+Dysfluency: ['æ', 'm', 'ə', 's', 'i', 'l', 'aɪ', 'ə', 'n', 'e', 'u', 'k', 'æ', 'n', 'f', 'aɪ', 'n', 'd', 'm', 'i', 'h', 'æ', 'ŋ', 'ɪ', 'ŋ', 'ɚ', 'aʊ', 'n', 'd', 'æ', 't', 'ð', 'ə', 'b', 'i', 'ʃ', 'aɪ', 's', 'p', 'ɛ', 'n', 'd', 's', 'o', 'm', 'ə', 'ʃ', 't', 'aɪ', 'm', 'ɪ', 'n', 'ð', 'ə', 's', 'ə', 'n', 'ð', 'æ', 't', 'm', 'aɪ', 'f', 'ɚ', 't', 'ɚ', 'n', 'z', 'ɡ', 'o', 'l', 'd', 'ə', 'n', 'aɪ', 'æ', 'm', 'ə', 's', 'o', 'ʃ', 'ə', 'l', 'm', 'æ', 'm', 'ə', 'l', 'ə', 'n', 'd', 'aɪ', 'l', 'ə', 'v', 't', 'u', 'p', 'l', 'e', 'w', 'ɪ', 'ð', 'm', 'aɪ', 'f', 'r', 'ɛ', 'n', 'd', 'z', 'e', 'u', 'k', 'æ', 'n', 'h', 'i', 'r', 'ə', 's', 'b', 'a', 'r', 'k', 'ɪ', 'ŋ', 'æ', 't', 'i', 'ʃ', 'ə', 'ð', 'ɚ', 'ɔ', 'l', 'd', 'e', 'l', 'ɔ', 'ŋ', 'f', 'r', 'ə', 'm', 'f', 'a', 'r', 'ə', 'w', 'e', 's', 'ə', 'm', 'p', 'i', 'p', 'ə', 'l', 'θ', 'ɪ', 'ŋ', 'k', 'aɪ', 'æ', 'm', 'ə', 's', 'i', 'l', 'b', 'ə', 't', 'w', 'i', 'a', 'r', 'v', 'ɛ', 'r', 'i', 'd', 'ɪ', 'f', 'ɚ', 'ə', 'n', 't']
+Repetition: ['F', 'AE', 'IH', 'IH', 'IH', 'AE', 'AE', 'IH', 'N', 'S', 'M', 'AH', 'IH', 'N', 'AH', 'S', 'AH', 'N', 'M', 'AY', 'S', 'EH', 'N', 'F', 'IH', 'AH', 'T', 'T', 'AH', 'IH', 'Z', 'AE', 'Z', 'AH', 'Z', 'IH', 'N', 'G', 'D', 'IH', 'N', 'M', 'AY', 'IH', 'N', 'M', 'AY', 'AE', 'AE', 'IH', 'M', 'IH', 'AH', 'L', 'AH', 'Z', 'S', 'AH', 'L', 'AH', 'M', 'AY', 'Z', 'M', 'AY', 'AH', 'T', 'AH', 'EY', 'W', 'Z', 'IH', 'Z', 'F', 'Z', 'K', 'AE', 'M', 'T', 'IH', 'IH', 'L', 'IH', 'AH', 'Z', 'IH', 'B', 'N', 'N', 'AH', 'AH', 'AH', 'DH', 'AH', 'AH', 'EY', 'M', 'AY', 'AY', 'M', 'F', 'F', 'F', 'AH', 'S', 'AH', 'S', 'AH', 'AH', 'IH', 'L', 'IH', 'IH', 'T', 'AH', 'T', 'D', 'IH', 'F', 'T']
+
+Phoneme Error Rate (PER): 0.75
+
+--- Detailed Error Statistics ---
+Substitutions (S): 82
+Deletions (D): 17
+Insertions (I): 42
+Hits (H): 89
+Total Reference Phonemes: 188
+Verified PER: 0.75
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AY
+M -> EY
+AH -> M
+S -> AE
+IY -> N
+L -> S
+AY -> M
+N -> F
+F -> AH
+AY -> M
+N -> F
+D -> AY
+IY -> IH
+NG -> N
+NG -> AH
+ER -> Z
+AW -> AH
+N -> AE
+IY -> IH
+SH -> IH
+AY -> N
+OW -> AH
+M -> N
+ER -> Z
+ER -> AH
+N -> G
+M -> AE
+AH -> IH
+S -> M
+OW -> IH
+SH -> S
+M -> AH
+AE -> Z
+M -> S
+D -> M
+V -> AY
+T -> W
+UW -> Z
+P -> T
+L -> AH
+DH -> Z
+F -> IH
+R -> Z
+EH -> F
+N -> M
+HH -> T
+IY -> IH
+R -> IH
+AH -> L
+S -> IH
+B -> AH
+AA -> Z
+R -> IH
+K -> B
+IH -> N
+NG -> N
+IY -> AH
+SH -> AH
+ER -> AH
+AO -> AH
+L -> EY
+D -> M
+EY -> AY
+L -> F
+AO -> AY
+NG -> M
+R -> F
+AH -> F
+M -> EY
+F -> N
+AA -> AE
+R -> EY
+AH -> EY
+EY -> AH
+L -> S
+TH -> AH
+K -> AE
+AY -> S
+AE -> AH
+M -> B
+S -> T
+IY -> V
+L -> EH
+B -> IH
+AH -> IH
+T -> L
+W -> IH
+IY -> IH
+AA -> F
+R -> D
+V -> T
+EH -> AH
+R -> L
+IY -> T
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['N', 'EY', 'UW', 'D', 'N', 'AY', 'D', 'EY', 'T', 'NG', 'ER']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AE', 'IH', 'IH', 'AE', 'S', 'EH', 'N', 'IH', 'T', 'AH', 'AH', 'T', 'T', 'AH', 'IH', 'AE', 'Z', 'IH', 'N', 'N', 'IH', 'N', 'M', 'AY', 'IH', 'M', 'Z', 'M', 'AY', 'EY', 'N', 'D', 'L', 'S', 'K', 'AH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 34
+Weighted Phoneme Error Rate (WPER): 0.7861702127659576
+Regular PER for comparison: 0.75
+Additional penalty cost: 6.800000000000001
+
+--- Score Calculation ---
+
+Audio duration: 187.38 seconds
+Word count in reference text: 66
+Score (WPER * duration / word_count): 2.231971

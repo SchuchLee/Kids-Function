@@ -1,0 +1,49 @@
+
+=== Processing my_audio_18 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSM_ORF_Great_White_Shark_030524.wav
+speaker: Great_White_Shark_KSM
+Sample rate: 44100
+ref_text: ﻿I am a great white shark. They call me great white because of my size and my big white belly.
+logits shape: torch.Size([1, 5959, 272])
+2.4.1+cu121
+torch.Size([5959, 272])
+Word ﻿i not found in the CMU dictionary
+Time taken: 0.12776684761047363
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY']
+Transcription: ['AE', 'AE', 'AE', 'M', 'AE', 'M', 'AH', 'AH', 'AH', 'AH', 'G', 'AH', 'AH', 'AH', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'EY', 'K', 'K', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'T', 'W', 'AY', 'T', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'Z', 'AH', 'AH', 'Z', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'S', 'S', 'AY', 'S', 'AY', 'Z', 'AH', 'AH', 'N', 'D', 'S', 'AY', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'T', 'T', 'W', 'AY', 'T', 'T', 'B', 'EH', 'L', 'B', 'EH', 'L', 'IY']
+Dysfluency: ['æ', 'm', 'ə', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'ʃ', 'a', 'r', 'k', 'ð', 'e', 'k', 'ɔ', 'l', 'm', 'i', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'b', 'ɪ', 'k', 'ɔ', 'z', 'ə', 'v', 'm', 'aɪ', 's', 'aɪ', 'z', 'ə', 'n', 'd', 'm', 'aɪ', 'b', 'ɪ', 'ɡ', 'w', 'aɪ', 't', 'b', 'ɛ', 'l', 'i']
+Repetition: ['AE', 'AE', 'AE', 'M', 'AH', 'AH', 'AH', 'AH', 'AH', 'AH', 'AE', 'M', 'AH', 'G', 'G', 'R', 'EY', 'T', 'EY', 'K', 'K', 'K', 'T', 'T', 'Z', 'AH', 'AH', 'Z', 'Z', 'AH', 'S', 'S', 'AY', 'S', 'AY', 'Z', 'AH', 'S', 'AY', 'AY', 'Z', 'AH', 'N', 'D', 'W', 'W', 'AY', 'T', 'T', 'T', 'W', 'AY', 'T', 'T', 'B', 'EH', 'L']
+
+Phoneme Error Rate (PER): 1.0363636363636364
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 0
+Insertions (I): 57
+Hits (H): 55
+Total Reference Phonemes: 55
+Verified PER: 1.0363636363636364
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AE', 'AE', 'AE', 'M', 'AE', 'M', 'AH', 'AH', 'AH', 'AH', 'G', 'AH', 'AH', 'AH', 'G', 'R', 'EY', 'T', 'EY', 'K', 'K', 'K', 'T', 'T', 'Z', 'AH', 'Z', 'AH', 'AH', 'Z', 'AY', 'S', 'AY', 'Z', 'S', 'S', 'AY', 'S', 'Z', 'AH', 'AH', 'N', 'D', 'AY', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'T', 'T', 'T', 'B', 'EH', 'L']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 14
+Weighted Phoneme Error Rate (WPER): 1.0872727272727272
+Regular PER for comparison: 1.0363636363636364
+Additional penalty cost: 2.8000000000000003
+
+--- Score Calculation ---
+
+Audio duration: 119.20 seconds
+Word count in reference text: 20
+Score (WPER * duration / word_count): 6.480230

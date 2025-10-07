@@ -1,0 +1,73 @@
+
+=== Processing my_audio_9 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EKD_ORF_Grizzly_Bear_043024.wav
+speaker: Grizzly_Bear_EKD
+device: cuda:2
+Raw Model Transcription (IPA): aɪmɡrisliðəstetænəmələvkæləfɔnjəaɪæmkɔldɡɡrisɪɡrliɔrðəsɚðəvmaɪfɚwɛnaɪstændaɪæməbittɔnobadibəðɚzmiəjɪrɪnðəlaɪvəvəbɛrɪzdɪfɚəntfrəmjɔrjɔraɪlaɪvbaɪðəsisənəndslipɔlwɪntɚlɔŋɪfɪtsɪtɪzwɛntɚnəmaɪæmɡɛtɪŋrɛdifɔrwɛntɚaɪitənditsoaɪdontwekəphəŋɡriɪnsprɪŋwɛnðəsnomɛltsaɪlʊkəndlʊkɔrnuɡræsaɪjusaɪumaɪluraɪvopəntrifɔrbməlminzbɛsiaɪkænitnəvɔraɪzədeənðəfɔl
+Ref Text: ﻿I am a grizzly bear, the state animal of California. I am called grizzly for the silver tips of my fur. When I stand, I am eight feet tall! Nobody bothers me! A year in the life of a bear is different from yours. I live by the seasons and sleep all winter long. If it isn't winter, I am getting ready for winter. I eat and eat, so I don't wake up hungry. In spring, when the snow melts, I look for new grasses. I use my claws to rip open tree stumps for bugs. Summer means berry season! I can eat thousands of berries a day. In the fall,
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY', 'AH', 'Y', 'IH', 'R', 'IH', 'N', 'DH', 'AH', 'L', 'AY', 'F', 'AH', 'V', 'AH', 'B', 'EH', 'R', 'IH', 'Z', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T', 'F', 'R', 'AH', 'M', 'Y', 'UH', 'R', 'Z', 'AY', 'L', 'AY', 'V', 'B', 'AY', 'DH', 'AH', 'S', 'IY', 'Z', 'AH', 'N', 'Z', 'AH', 'N', 'D', 'S', 'L', 'IY', 'P', 'AO', 'L', 'W', 'IH', 'N', 'T', 'ER', 'L', 'AO', 'NG', 'IH', 'F', 'IH', 'T', 'IH', 'Z', 'AH', 'N', 'T', 'W', 'IH', 'N', 'T', 'ER', 'AY', 'AE', 'M', 'G', 'EH', 'T', 'IH', 'NG', 'R', 'EH', 'D', 'IY', 'F', 'AO', 'R', 'W', 'IH', 'N', 'T', 'ER', 'AY', 'IY', 'T', 'AH', 'N', 'D', 'IY', 'T', 'S', 'OW', 'AY', 'D', 'OW', 'N', 'T', 'W', 'EY', 'K', 'AH', 'P', 'HH', 'AH', 'NG', 'G', 'R', 'IY', 'IH', 'N', 'S', 'P', 'R', 'IH', 'NG', 'W', 'EH', 'N', 'DH', 'AH', 'S', 'N', 'OW', 'M', 'EH', 'L', 'T', 'S', 'AY', 'L', 'UH', 'K', 'F', 'AO', 'R', 'N', 'UW', 'G', 'R', 'AE', 'S', 'AH', 'Z', 'AY', 'Y', 'UW', 'S', 'M', 'AY', 'K', 'L', 'AO', 'Z', 'T', 'UW', 'R', 'IH', 'P', 'OW', 'P', 'AH', 'N', 'T', 'R', 'IY', 'S', 'T', 'AH', 'M', 'P', 'S', 'F', 'AO', 'R', 'B', 'AH', 'G', 'Z', 'S', 'AH', 'M', 'ER', 'M', 'IY', 'N', 'Z', 'B', 'EH', 'R', 'IY', 'S', 'IY', 'Z', 'AH', 'N', 'AY', 'K', 'AE', 'N', 'IY', 'T', 'TH', 'AW', 'Z', 'AH', 'N', 'D', 'Z', 'AH', 'V', 'B', 'EH', 'R', 'IY', 'Z', 'AH', 'D', 'EY', 'IH', 'N', 'DH', 'AH', 'F', 'AO', 'L']
+Transcription: ['AY', 'M', 'G', 'R', 'IY', 'S', 'L', 'IY', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'N', 'Y', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'G', 'R', 'IY', 'S', 'IH', 'G', 'R', 'L', 'IY', 'AO', 'R', 'DH', 'AH', 'S', 'ER', 'DH', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'AH', 'B', 'IY', 'T', 'T', 'AO', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AH', 'DH', 'ER', 'Z', 'M', 'IY', 'AH', 'Y', 'IH', 'R', 'IH', 'N', 'DH', 'AH', 'L', 'AY', 'V', 'AH', 'V', 'AH', 'B', 'EH', 'R', 'IH', 'Z', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T', 'F', 'R', 'AH', 'M', 'Y', 'AO', 'R', 'Y', 'AO', 'R', 'AY', 'L', 'AY', 'V', 'B', 'AY', 'DH', 'AH', 'S', 'IY', 'S', 'AH', 'N', 'AH', 'N', 'D', 'S', 'L', 'IY', 'P', 'AO', 'L', 'W', 'IH', 'N', 'T', 'ER', 'L', 'AO', 'NG', 'IH', 'F', 'IH', 'T', 'S', 'IH', 'T', 'IH', 'Z', 'W', 'EH', 'N', 'T', 'ER', 'N', 'AH', 'M', 'AY', 'AE', 'M', 'G', 'EH', 'T', 'IH', 'NG', 'R', 'EH', 'D', 'IY', 'F', 'AO', 'R', 'W', 'EH', 'N', 'T', 'ER', 'AY', 'IY', 'T', 'AH', 'N', 'D', 'IY', 'T', 'S', 'OW', 'AY', 'D', 'OW', 'N', 'T', 'W', 'EY', 'K', 'AH', 'P', 'HH', 'AH', 'NG', 'G', 'R', 'IY', 'IH', 'N', 'S', 'P', 'R', 'IH', 'NG', 'W', 'EH', 'N', 'DH', 'AH', 'S', 'N', 'OW', 'M', 'EH', 'L', 'T', 'S', 'AY', 'L', 'UH', 'K', 'AH', 'N', 'D', 'L', 'UH', 'K', 'AO', 'R', 'N', 'UW', 'G', 'R', 'AE', 'S', 'AY', 'Y', 'UW', 'S', 'AY', 'UW', 'M', 'AY', 'L', 'UW', 'R', 'AY', 'V', 'OW', 'P', 'AH', 'N', 'T', 'R', 'IY', 'F', 'AO', 'R', 'B', 'M', 'AH', 'L', 'M', 'IY', 'N', 'Z', 'B', 'EH', 'S', 'IY', 'AY', 'K', 'AE', 'N', 'IY', 'T', 'N', 'AH', 'V', 'AO', 'R', 'AY', 'Z', 'AH', 'D', 'EY', 'AH', 'N', 'DH', 'AH', 'F', 'AO', 'L']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.25
+
+--- Detailed Error Statistics ---
+Substitutions (S): 25
+Deletions (D): 44
+Insertions (I): 17
+Hits (H): 275
+Total Reference Phonemes: 344
+Verified PER: 0.25
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AY
+IH -> IY
+Z -> S
+Z -> R
+S -> DH
+T -> AH
+F -> B
+AA -> AH
+F -> V
+UH -> AO
+Z -> R
+Z -> S
+AH -> EH
+IH -> ER
+T -> AH
+ER -> M
+IH -> EH
+F -> K
+L -> UW
+AO -> M
+Z -> AY
+T -> L
+IH -> AY
+P -> V
+S -> M
+ER -> L
+EH -> AO
+IY -> AY
+IH -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AH', 'B', 'EH', 'R', 'R', 'F', 'IH', 'L', 'V', 'T', 'IH', 'P', 'EY', 'L', 'Z', 'W', 'AH', 'Z', 'M', 'K', 'S', 'T', 'AH', 'M', 'P', 'S', 'AH', 'G', 'Z', 'M', 'R', 'IY', 'Z', 'AH', 'N', 'TH', 'AW', 'Z', 'AH', 'D', 'Z', 'B']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['G', 'IY', 'S', 'G', 'Y', 'AO', 'IH', 'T', 'S', 'W', 'AH', 'N', 'D', 'L', 'UH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 22
+Weighted Phoneme Error Rate (WPER): 0.2627906976744186
+Regular PER for comparison: 0.25
+Additional penalty cost: 4.4
+
+--- Score Calculation ---
+
+Audio duration: 117.17 seconds
+Word count in reference text: 111
+Score (WPER * duration / word_count): 0.277390

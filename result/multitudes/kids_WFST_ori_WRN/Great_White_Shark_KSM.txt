@@ -1,0 +1,49 @@
+
+=== Processing my_audio_18 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSM_ORF_Great_White_Shark_030524.wav
+speaker: Great_White_Shark_KSM
+Sample rate: 44100
+ref_text: ﻿I am a great white shark. They call me great white because of my size and my big white belly.
+logits shape: torch.Size([1, 5959, 272])
+2.4.1+cu121
+torch.Size([5959, 272])
+Word ﻿i not found in the CMU dictionary
+Time taken: 0.06859278678894043
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY']
+Transcription: ['AE', 'M', 'AH', 'G', 'R', 'EY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'AY', 'B', 'IH', 'G', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'AY', 'AY', 'T', 'W', 'AY', 'T', 'B', 'EH', 'L', 'B', 'EH', 'L', 'IY']
+Dysfluency: ['æ', 'm', 'ə', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'ʃ', 'a', 'r', 'k', 'ð', 'e', 'k', 'ɔ', 'l', 'm', 'i', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'b', 'ɪ', 'k', 'ɔ', 'z', 'ə', 'v', 'm', 'aɪ', 's', 'aɪ', 'z', 'ə', 'n', 'd', 'm', 'aɪ', 'b', 'ɪ', 'ɡ', 'w', 'aɪ', 't', 'b', 'ɛ', 'l', 'i']
+Repetition: ['G', 'R', 'EY', 'DH', 'S', 'AY', 'Z', 'AY', 'W', 'W', 'AY', 'T', 'AY', 'AY', 'T', 'W', 'AY', 'T', 'B', 'EH', 'L']
+
+Phoneme Error Rate (PER): 0.38181818181818183
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 0
+Insertions (I): 21
+Hits (H): 55
+Total Reference Phonemes: 55
+Verified PER: 0.38181818181818183
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['G', 'R', 'EY', 'DH', 'AY', 'S', 'Z', 'AY', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'AY', 'AY', 'T', 'B', 'EH', 'L']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 5
+Weighted Phoneme Error Rate (WPER): 0.4
+Regular PER for comparison: 0.38181818181818183
+Additional penalty cost: 1.0
+
+--- Score Calculation ---
+
+Audio duration: 119.20 seconds
+Word count in reference text: 20
+Score (WPER * duration / word_count): 2.384031

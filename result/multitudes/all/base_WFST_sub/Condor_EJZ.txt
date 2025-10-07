@@ -1,0 +1,91 @@
+
+=== Processing my_audio_5 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJZ_ORF_Condor_030424.wav
+speaker: Condor_EJZ
+Sample rate: 44100
+ref_text: ﻿I am a California condor. I am one of the largest flying birds in the world. My wings stretch more than nine feet wide. That is twice as tall as you are!
+logits shape: torch.Size([1, 8001, 272])
+2.4.1+cu121
+Word ﻿i not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'EY', 'AH', 'K', 'AA', 'N', 'D', 'ER', 'AY', 'AE', 'M', 'W', 'AH', 'N', 'AH', 'V', 'DH', 'AH', 'L', 'AA', 'R', 'ZH', 'AH', 'S', 'T', 'F', 'L', 'AY', 'IH', 'NG', 'B', 'ER', 'D', 'Z', 'IH', 'N', 'DH', 'AH', 'W', 'ER', 'L', 'D', 'M', 'AY', 'W', 'IH', 'NG', 'Z', 'S', 'T', 'R', 'EH', 'SH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'N', 'AY', 'N', 'F', 'IY', 'T', 'W', 'AY', 'D', 'DH', 'AE', 'T', 'IH', 'Z', 'T', 'W', 'AY', 'S', 'AE', 'Z', 'T', 'AO', 'L', 'AE', 'Z', 'EY', 'UW', 'AA', 'R']
+Transcription: ['AE', 'AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'N', 'AH', 'EY', 'Z', 'K', 'AH', 'D', 'AH', 'AE', 'M', 'W', 'AY', 'N', 'F', 'DH', 'AH', 'D', 'IH', 'Z', 'W', 'AH', 'D', 'IH', 'Z', 'W', 'AE', 'N', 'B', 'B', 'IH', 'D', 'S', 'B', 'T', 'IH', 'N', 'DH', 'AH', 'AH', 'N', 'S', 'AH', 'S', 'W', 'D', 'M', 'W', 'N', 'Z', 'W', 'IH', 'Z', 'W', 'IH', 'S', 'T', 'M', 'T', 'D', 'S', 'D', 'AE', 'T', 'AH', 'W', 'DH', 'AE', 'DH', 'AE', 'Z', 'M', 'N', 'M', 'L', 'AH', 'M', 'AH', 'N', 'AH', 'L', 'AH', 'T', 'V', 'T', 'W', 'AH', 'W', 'D', 'T', 'T', 'AE', 'T', 'W', 'AH', 'D', 'Z', 'IH', 'Z', 'IH', 'Z', 'D', 'T', 'W', 'AY', 'Z', 'S', 'L', 'AH', 'S', 'AE', 'Z', 'S', 'T', 'T', 'D', 'T', 'AE', 'L', 'IH', 'T', 'AH', 'AE', 'Z', 'EY']
+Dysfluency: ['æ', 'm', 'ə', 'k', 'æ', 'l', 'ə', 'f', 'ɔ', 'r', 'n', 'e', 'ə', 'k', 'a', 'n', 'd', 'ɚ', 'aɪ', 'æ', 'm', 'w', 'ə', 'n', 'ə', 'v', 'ð', 'ə', 'l', 'a', 'r', 'ʒ', 'ə', 's', 't', 'f', 'l', 'aɪ', 'ɪ', 'ŋ', 'b', 'ɚ', 'd', 'z', 'ɪ', 'n', 'ð', 'ə', 'w', 'ɚ', 'l', 'd', 'm', 'aɪ', 'w', 'ɪ', 'ŋ', 'z', 's', 't', 'r', 'ɛ', 'ʃ', 'm', 'ɔ', 'r', 'ð', 'æ', 'n', 'n', 'aɪ', 'n', 'f', 'i', 't', 'w', 'aɪ', 'd', 'ð', 'æ', 't', 'ɪ', 'z', 't', 'w', 'aɪ', 's', 'æ', 'z', 't', 'ɔ', 'l', 'æ', 'z', 'e', 'u', 'a', 'r']
+Repetition: ['AE', 'AH', 'AH', 'D', 'AH', 'Z', 'W', 'N', 'B', 'IH', 'D', 'B', 'IH', 'DH', 'AH', 'AH', 'N', 'S', 'M', 'N', 'Z', 'W', 'IH', 'Z', 'W', 'IH', 'S', 'T', 'M', 'D', 'D', 'AE', 'T', 'AH', 'W', 'AE', 'DH', 'AE', 'M', 'N', 'AH', 'L', 'T', 'AH', 'W', 'AE', 'T', 'W', 'AH', 'D', 'Z', 'IH', 'Z', 'D', 'W', 'AY', 'Z', 'S', 'L', 'AH', 'S', 'Z', 'S', 'T', 'T', 'D', 'T', 'AE', 'IH', 'T', 'AH', 'AE']
+
+Phoneme Error Rate (PER): 0.8877551020408163
+
+--- Detailed Error Statistics ---
+Substitutions (S): 39
+Deletions (D): 7
+Insertions (I): 41
+Hits (H): 52
+Total Reference Phonemes: 98
+Verified PER: 0.8877551020408163
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+R -> N
+N -> AH
+AH -> Z
+N -> AH
+AY -> AH
+AH -> AY
+V -> F
+L -> D
+AA -> IH
+R -> Z
+ZH -> W
+S -> D
+T -> IH
+F -> Z
+L -> W
+AY -> AE
+IH -> N
+NG -> B
+ER -> IH
+Z -> T
+W -> AH
+ER -> S
+L -> W
+AY -> Z
+NG -> W
+Z -> IH
+R -> AE
+EH -> T
+SH -> AH
+M -> W
+AO -> DH
+R -> AE
+AY -> L
+N -> AH
+F -> T
+IY -> V
+AY -> W
+DH -> T
+AO -> AE
+AE -> IH
+Z -> T
+EY -> AH
+UW -> AE
+AA -> Z
+R -> EY
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['M', 'AA', 'ER', 'AH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['S', 'B', 'AH', 'N', 'S', 'W', 'N', 'Z', 'T', 'M', 'D', 'S', 'D', 'Z', 'M', 'M', 'L', 'AH', 'M', 'AH', 'AH', 'AH', 'T', 'W', 'AH', 'D', 'Z', 'IH', 'Z', 'D', 'Z', 'S', 'L', 'AH', 'S', 'T', 'T', 'D']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 26
+Weighted Phoneme Error Rate (WPER): 0.9408163265306123
+Regular PER for comparison: 0.8877551020408163
+Additional penalty cost: 5.2
+
+--- Score Calculation ---
+
+Audio duration: 160.04 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 4.705138

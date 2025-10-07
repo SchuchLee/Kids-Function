@@ -1,0 +1,46 @@
+
+=== Processing my_audio_19 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSQ_ORF_Grizzly_Bear_030524.wav
+speaker: Grizzly_Bear_KSQ
+Sample rate: 44100
+ref_text: I am a grizzly bear, the state animal of California. I am called grizzly for the silver tips of my fur. When I stand, I am eight feet tall! Nobody bothers me!
+logits shape: torch.Size([1, 10918, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AY', 'AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'EY', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY']
+Transcription: ['M', 'EY', 'EY', 'EY', 'N', 'N', 'OW', 'B', 'AA', 'D', 'IY']
+Dysfluency: ['aɪ', 'æ', 'm', 'ə', 'ɡ', 'r', 'ɪ', 'z', 'l', 'i', 'b', 'ɛ', 'r', 'ð', 'ə', 's', 't', 'e', 't', 'æ', 'n', 'ə', 'm', 'ə', 'l', 'ə', 'v', 'k', 'æ', 'l', 'ə', 'f', 'ɔ', 'r', 'n', 'e', 'ə', 'aɪ', 'æ', 'm', 'k', 'ɔ', 'l', 'd', 'ɡ', 'r', 'ɪ', 'z', 'l', 'i', 'f', 'ɔ', 'r', 'ð', 'ə', 's', 'ɪ', 'l', 'v', 'ɚ', 't', 'ɪ', 'p', 's', 'ə', 'v', 'm', 'aɪ', 'f', 'ɚ', 'w', 'ɛ', 'n', 'aɪ', 's', 't', 'æ', 'n', 'd', 'aɪ', 'æ', 'm', 'e', 't', 'f', 'i', 't', 't', 'ɔ', 'l', 'n', 'o', 'b', 'a', 'd', 'i', 'b', 'a', 'ð', 'ɚ', 'z', 'm', 'i']
+Repetition: ['N']
+
+Phoneme Error Rate (PER): 0.9029126213592233
+
+--- Detailed Error Statistics ---
+Substitutions (S): 1
+Deletions (D): 92
+Insertions (I): 0
+Hits (H): 10
+Total Reference Phonemes: 103
+Verified PER: 0.9029126213592233
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+L -> N
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AY', 'AE', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'T', 'F', 'IY', 'T', 'T', 'AO', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+No insertions found.
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 16
+Weighted Phoneme Error Rate (WPER): 0.9339805825242719
+Regular PER for comparison: 0.9029126213592233
+Additional penalty cost: 3.2
+
+--- Score Calculation ---
+
+Audio duration: 218.38 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 6.373774

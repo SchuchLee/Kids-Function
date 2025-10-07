@@ -1,0 +1,82 @@
+
+=== Processing my_audio_23 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KST_ORF_Raccoon_050224.wav
+speaker: Raccoon_KST
+Raw Model Transcription (IPA): aɪæmaɪæmeɪkælɪfɔːnjəkuːaɪæaɪziːztuːpwɪθmaɪblækmeɪskænfwəʊɻɪttɛæzvɪnwaɪtsɻɪŋzaɪbləʊklkkættnætwɔːntdʒɒpæəʊæfɪθaɪsiːjuːmmeɪiːɻɒntəʊweɪwpiːpəʊməʊstɒvəʊtaɪmaɪəʊlɪlaɪktuːkəmææftəpk
+Ref Text: I am a California raccoon. I am easy to spot with my black mask and gray fur. My fluffy tail has seven white rings. I look like a cat, but I won't jump in your lap. If I see you I may run away! I avoid people most of the time. I only like to come out after dark.
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'R', 'AE', 'K', 'UW', 'N', 'AY', 'AE', 'M', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'P', 'AA', 'T', 'W', 'IH', 'DH', 'M', 'AY', 'B', 'L', 'AE', 'K', 'M', 'AE', 'S', 'K', 'AH', 'N', 'D', 'G', 'R', 'EY', 'F', 'ER', 'M', 'AY', 'F', 'L', 'AH', 'F', 'IY', 'T', 'EY', 'L', 'HH', 'AE', 'Z', 'S', 'EH', 'V', 'AH', 'N', 'W', 'AY', 'T', 'R', 'IH', 'NG', 'Z', 'AY', 'L', 'UH', 'K', 'L', 'AY', 'K', 'AH', 'K', 'AE', 'T', 'B', 'AH', 'T', 'AY', 'W', 'OW', 'N', 'T', 'JH', 'AH', 'M', 'P', 'IH', 'N', 'Y', 'AO', 'R', 'L', 'AE', 'P', 'IH', 'F', 'AY', 'S', 'IY', 'Y', 'UW', 'AY', 'M', 'EY', 'R', 'AH', 'N', 'AH', 'W', 'EY', 'AY', 'AH', 'V', 'OY', 'D', 'P', 'IY', 'P', 'AH', 'L', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'OW', 'N', 'L', 'IY', 'L', 'AY', 'K', 'T', 'UW', 'K', 'AH', 'M', 'AW', 'T', 'AE', 'F', 'T', 'ER', 'D', 'AA', 'R', 'K']
+Transcription: ['AY', 'AE', 'M', 'AY', 'AE', 'M', 'EY', 'IH', 'K', 'AE', 'L', 'IH', 'F', 'AO', 'N', 'Y', 'AH', 'K', 'UW', 'AY', 'AE', 'AY', 'Z', 'IY', 'Z', 'T', 'UW', 'P', 'W', 'IH', 'TH', 'M', 'AY', 'B', 'L', 'AE', 'K', 'M', 'EY', 'IH', 'S', 'K', 'AE', 'N', 'F', 'W', 'AH', 'UH', 'R', 'IH', 'T', 'T', 'EH', 'AE', 'Z', 'V', 'IH', 'N', 'W', 'AY', 'T', 'S', 'R', 'IH', 'NG', 'Z', 'AY', 'B', 'L', 'AH', 'UH', 'K', 'L', 'K', 'K', 'AE', 'T', 'T', 'N', 'AE', 'T', 'W', 'AO', 'N', 'T', 'D', 'ZH', 'AA', 'P', 'AE', 'AH', 'UH', 'AE', 'F', 'IH', 'TH', 'AY', 'S', 'IY', 'Y', 'UW', 'M', 'M', 'EY', 'IH', 'IY', 'R', 'AA', 'N', 'T', 'AH', 'UH', 'W', 'EY', 'IH', 'W', 'P', 'IY', 'P', 'AH', 'UH', 'M', 'AH', 'UH', 'S', 'T', 'AA', 'V', 'AH', 'UH', 'T', 'AY', 'M', 'AY', 'AH', 'UH', 'L', 'IH', 'L', 'AY', 'K', 'T', 'UW', 'K', 'AH', 'M', 'AE', 'AE', 'F', 'T', 'AH', 'P', 'K']
+
+Phoneme Error Rate (PER): 0.5059523809523809
+
+--- Detailed Error Statistics ---
+Substitutions (S): 40
+Deletions (D): 30
+Insertions (I): 15
+Hits (H): 98
+Total Reference Phonemes: 168
+Verified PER: 0.5059523809523809
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AH -> IH
+AH -> IH
+M -> Z
+DH -> TH
+AE -> IH
+AH -> AE
+L -> W
+F -> UH
+IY -> R
+T -> IH
+EY -> T
+L -> T
+HH -> EH
+AH -> IH
+B -> T
+AH -> N
+T -> AE
+AY -> T
+OW -> AO
+JH -> D
+AH -> ZH
+M -> AA
+AO -> AE
+R -> AH
+L -> UH
+P -> F
+F -> TH
+AY -> M
+AH -> AA
+OY -> IH
+D -> W
+L -> UH
+OW -> UH
+AH -> AA
+DH -> AH
+AH -> UH
+OW -> AH
+N -> UH
+IY -> IH
+T -> AE
+AA -> AH
+R -> P
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['R', 'R', 'AE', 'N', 'IY', 'S', 'AA', 'T', 'D', 'G', 'R', 'EY', 'F', 'ER', 'M', 'AY', 'S', 'EH', 'AY', 'AH', 'IH', 'N', 'Y', 'AY', 'AH', 'V', 'AW', 'ER', 'D']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'AE', 'M', 'EY', 'AY', 'EY', 'S', 'B', 'AH', 'IH', 'IY', 'T', 'UH', 'AH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 19
+Weighted Phoneme Error Rate (WPER): 0.5285714285714286
+Regular PER for comparison: 0.5059523809523809
+Additional penalty cost: 3.8000000000000003
+
+--- Score Calculation ---
+
+Audio duration: 109.08 seconds
+Word count in reference text: 59
+Score (WPER * duration / word_count): 0.977253

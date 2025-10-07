@@ -1,0 +1,93 @@
+
+=== Processing my_audio_22 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KST_ORF_Blue_Belly_Lizard_050224.wav
+speaker: Blue_Belly_Lizard_KST
+Raw Model Transcription (IPA): aɪæmeblluːɪsɪpɻslɪzəaɪlɒvaɪvɪnwɛstaɪnsmɒlɒɪndfæstmaɪbɔːbɪɪbɒdɪɪzdʒʌstæzlɪtəəlɪtəbɪtbɪkzbɪgəðænjjɔːɒmaɪaɪθɪsɡənzɪzməʊstlbɻæbɒwænætuːpɔːsɒjɔːjuːmeɪsɪɪbɪɡətɻaɪtlʃsɒvluːməʊsɒvðɪtaɪmaɪhæzeɪɡvvɛɻɪslɒteɪl
+Ref Text: I am a blue belly lizard and I live in the west. I am small, strong, and fast. My body is just a little bit bigger than your thumb. My skin is mostly brown, but when I do push-ups, you may see a bright flash of blue. Most of the time I have a very long tail.
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'B', 'L', 'UW', 'B', 'EH', 'L', 'IY', 'L', 'IH', 'Z', 'ER', 'D', 'AH', 'N', 'D', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'S', 'T', 'AY', 'AE', 'M', 'S', 'M', 'AO', 'L', 'S', 'T', 'R', 'AO', 'NG', 'AH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'AA', 'D', 'IY', 'IH', 'Z', 'JH', 'AH', 'S', 'T', 'AH', 'L', 'IH', 'T', 'AH', 'L', 'B', 'IH', 'T', 'B', 'IH', 'G', 'ER', 'DH', 'AE', 'N', 'Y', 'AO', 'R', 'TH', 'AH', 'M', 'M', 'AY', 'S', 'K', 'IH', 'N', 'IH', 'Z', 'M', 'OW', 'S', 'T', 'L', 'IY', 'B', 'R', 'AW', 'N', 'B', 'AH', 'T', 'W', 'EH', 'N', 'AY', 'D', 'UW', 'P', 'UH', 'SH', 'AH', 'P', 'S', 'Y', 'UW', 'M', 'EY', 'S', 'IY', 'AH', 'B', 'R', 'AY', 'T', 'F', 'L', 'AE', 'SH', 'AH', 'V', 'B', 'L', 'UW', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'V', 'AH', 'V', 'EH', 'R', 'IY', 'L', 'AO', 'NG', 'T', 'EY', 'L']
+Transcription: ['AY', 'AE', 'M', 'EY', 'B', 'L', 'L', 'UW', 'IH', 'S', 'IH', 'P', 'R', 'S', 'L', 'IH', 'Z', 'AH', 'AY', 'L', 'AA', 'V', 'AY', 'V', 'IH', 'N', 'W', 'EH', 'S', 'T', 'AY', 'N', 'S', 'M', 'AA', 'L', 'AA', 'IH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'AO', 'B', 'IH', 'IH', 'B', 'AA', 'D', 'IH', 'IH', 'Z', 'D', 'ZH', 'AH', 'S', 'T', 'AE', 'Z', 'L', 'IH', 'T', 'AH', 'AH', 'L', 'IH', 'T', 'AH', 'B', 'IH', 'T', 'B', 'IH', 'K', 'Z', 'B', 'IH', 'AH', 'DH', 'AE', 'N', 'Y', 'Y', 'AO', 'AA', 'M', 'AY', 'AY', 'TH', 'IH', 'S', 'G', 'AH', 'N', 'Z', 'IH', 'Z', 'M', 'AH', 'UH', 'S', 'T', 'L', 'B', 'R', 'AE', 'B', 'AA', 'W', 'AE', 'N', 'AE', 'T', 'UW', 'P', 'AO', 'S', 'AA', 'Y', 'AO', 'Y', 'UW', 'M', 'EY', 'IH', 'S', 'IH', 'IH', 'B', 'IH', 'G', 'AH', 'T', 'R', 'AY', 'T', 'L', 'SH', 'S', 'AA', 'V', 'L', 'UW', 'M', 'AH', 'UH', 'S', 'AA', 'V', 'DH', 'IH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'Z', 'EY', 'IH', 'G', 'V', 'V', 'EH', 'R', 'IH', 'S', 'L', 'AA', 'T', 'EY', 'IH', 'L']
+
+Phoneme Error Rate (PER): 0.588957055214724
+
+--- Detailed Error Statistics ---
+Substitutions (S): 49
+Deletions (D): 16
+Insertions (I): 31
+Hits (H): 98
+Total Reference Phonemes: 163
+Verified PER: 0.588957055214724
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AH -> EY
+B -> IH
+EH -> P
+L -> R
+IY -> S
+N -> AY
+D -> L
+AY -> AA
+L -> V
+M -> N
+AO -> AA
+NG -> AA
+AH -> IH
+IY -> IH
+JH -> ZH
+AH -> Z
+G -> IH
+ER -> AH
+R -> AA
+TH -> M
+AH -> AY
+M -> AY
+M -> TH
+AY -> IH
+K -> G
+IH -> AH
+OW -> UH
+N -> AE
+T -> AA
+EH -> AE
+AY -> AE
+D -> T
+UH -> AO
+SH -> S
+AH -> AA
+P -> Y
+S -> AO
+IY -> G
+B -> T
+AH -> S
+V -> AA
+B -> V
+OW -> AH
+S -> UH
+T -> S
+AH -> AA
+AH -> IH
+V -> G
+AH -> V
+IY -> IH
+L -> S
+AO -> L
+NG -> AA
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['ER', 'D', 'DH', 'AH', 'AE', 'S', 'T', 'R', 'AO', 'IY', 'AW', 'AH', 'F', 'AE']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['L', 'IH', 'S', 'B', 'AO', 'B', 'IH', 'IH', 'D', 'AE', 'AH', 'IH', 'T', 'AH', 'K', 'Z', 'B', 'Y', 'Z', 'AH', 'IH', 'IH', 'IH', 'B', 'IH', 'Z', 'EY', 'IH', 'IH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 25
+Weighted Phoneme Error Rate (WPER): 0.6196319018404908
+Regular PER for comparison: 0.588957055214724
+Additional penalty cost: 5.0
+
+--- Score Calculation ---
+
+Audio duration: 97.09 seconds
+Word count in reference text: 57
+Score (WPER * duration / word_count): 1.055400

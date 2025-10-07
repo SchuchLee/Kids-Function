@@ -1,0 +1,49 @@
+
+=== Processing my_audio_26 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_PIM_ORF_Quail_030424.wav
+speaker: Quail_PIM
+Sample rate: 44100
+ref_text: ﻿I am a quail, your state bird. You may know me by my fancy hat. Six black feathers droop down from my head. You can find me at the coast, or up in the hills. Some birds fly south for the winter, but I stay in one place all year. I like to keep my feet on the ground. I live with my friends and we keep each other safe. If there is trouble, I let them know. When I give a warning, my friends listen and
+logits shape: torch.Size([1, 8467, 272])
+2.4.1+cu121
+torch.Size([8467, 272])
+Word ﻿i not found in the CMU dictionary
+Time taken: 0.04550051689147949
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'K', 'W', 'EY', 'L', 'EY', 'AO', 'R', 'S', 'T', 'EY', 'T', 'B', 'ER', 'D', 'EY', 'UW', 'M', 'EY', 'N', 'OW', 'M', 'IY', 'B', 'AY', 'M', 'AY', 'F', 'AE', 'N', 'S', 'IY', 'HH', 'AE', 'T', 'S', 'IH', 'K', 'S', 'B', 'L', 'AE', 'K', 'F', 'EH', 'DH', 'ER', 'Z', 'D', 'R', 'UW', 'P', 'D', 'AW', 'N', 'F', 'R', 'AH', 'M', 'M', 'AY', 'HH', 'EH', 'D', 'EY', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'AE', 'T', 'DH', 'AH', 'K', 'OW', 'S', 'T', 'AO', 'R', 'AH', 'P', 'IH', 'N', 'DH', 'AH', 'HH', 'IH', 'L', 'Z', 'S', 'AH', 'M', 'B', 'ER', 'D', 'Z', 'F', 'L', 'AY', 'S', 'AW', 'TH', 'F', 'AO', 'R', 'DH', 'AH', 'W', 'IH', 'N', 'T', 'ER', 'B', 'AH', 'T', 'AY', 'S', 'T', 'EY', 'IH', 'N', 'W', 'AH', 'N', 'P', 'L', 'EY', 'S', 'AO', 'L', 'EY', 'IH', 'R', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'K', 'IY', 'P', 'M', 'AY', 'F', 'IY', 'T', 'AA', 'N', 'DH', 'AH', 'G', 'R', 'AW', 'N', 'D', 'AY', 'L', 'AY', 'V', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'AH', 'N', 'D', 'W', 'IY', 'K', 'IY', 'P', 'IY', 'SH', 'AH', 'DH', 'ER', 'S', 'EY', 'F', 'IH', 'F', 'DH', 'EH', 'R', 'IH', 'Z', 'T', 'R', 'AH', 'B', 'AH', 'L', 'AY', 'L', 'EH', 'T', 'DH', 'EH', 'M', 'N', 'OW', 'W', 'EH', 'N', 'AY', 'G', 'IH', 'V', 'AH', 'W', 'AO', 'R', 'N', 'IH', 'NG', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'L', 'IH', 'S', 'AH', 'N', 'AH', 'N', 'D']
+Transcription: ['AE', 'M', 'AH', 'K', 'W', 'EY', 'L', 'EY', 'AO', 'R', 'S', 'T', 'EY', 'T', 'B', 'ER', 'D', 'EY', 'UW', 'M', 'EY', 'N', 'OW', 'M', 'IY', 'B', 'AY', 'M', 'AY', 'F', 'AE', 'N', 'S', 'IY', 'HH', 'AE', 'T', 'S', 'IH', 'K', 'S', 'B', 'L', 'AE', 'K', 'F', 'EH', 'DH', 'ER', 'Z', 'D', 'R', 'UW', 'P', 'D', 'AW', 'N', 'F', 'R', 'AH', 'M', 'M', 'AY', 'HH', 'EH', 'D', 'EY', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'AE', 'T', 'DH', 'AH', 'K', 'OW', 'S', 'T', 'AO', 'R', 'AH', 'P', 'IH', 'N', 'DH', 'AH', 'HH', 'IH', 'L', 'Z', 'S', 'AH', 'M', 'B', 'ER', 'D', 'Z', 'F', 'L', 'AY', 'S', 'AW', 'TH', 'F', 'AO', 'R', 'DH', 'AH', 'W', 'IH', 'N', 'T', 'ER', 'B', 'AH', 'T', 'AY', 'S', 'T', 'EY', 'IH', 'N', 'W', 'AH', 'N', 'P', 'L', 'EY', 'S', 'AO', 'L', 'EY', 'IH', 'R', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'K', 'IY', 'P', 'M', 'AY', 'F', 'IY', 'T', 'AA', 'N', 'DH', 'AH', 'G', 'R', 'AW', 'N', 'D', 'AY', 'L', 'AY', 'V', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'AH', 'N', 'D', 'W', 'IY', 'K', 'IY', 'P', 'IY', 'SH', 'AH', 'DH', 'ER', 'S', 'EY', 'F', 'IH', 'F', 'DH', 'EH', 'R', 'IH', 'Z', 'T', 'R', 'AH', 'B', 'AH', 'L', 'AY', 'L', 'EH', 'T', 'DH', 'EH', 'M', 'N', 'OW', 'W', 'EH', 'N', 'AY', 'G', 'IH', 'V', 'AH', 'W', 'AO', 'R', 'N', 'IH', 'NG', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'L', 'IH', 'S', 'AH', 'N', 'AH', 'N', 'D']
+Dysfluency: ['æ', 'm', 'ə', 'k', 'w', 'e', 'l', 'e', 'ɔ', 'r', 's', 't', 'e', 't', 'b', 'ɚ', 'd', 'e', 'u', 'm', 'e', 'n', 'o', 'm', 'i', 'b', 'aɪ', 'm', 'aɪ', 'f', 'æ', 'n', 's', 'i', 'h', 'æ', 't', 's', 'ɪ', 'k', 's', 'b', 'l', 'æ', 'k', 'f', 'ɛ', 'ð', 'ɚ', 'z', 'd', 'r', 'u', 'p', 'd', 'aʊ', 'n', 'f', 'r', 'ə', 'm', 'm', 'aɪ', 'h', 'ɛ', 'd', 'e', 'u', 'k', 'æ', 'n', 'f', 'aɪ', 'n', 'd', 'm', 'i', 'æ', 't', 'ð', 'ə', 'k', 'o', 's', 't', 'ɔ', 'r', 'ə', 'p', 'ɪ', 'n', 'ð', 'ə', 'h', 'ɪ', 'l', 'z', 's', 'ə', 'm', 'b', 'ɚ', 'd', 'z', 'f', 'l', 'aɪ', 's', 'aʊ', 'θ', 'f', 'ɔ', 'r', 'ð', 'ə', 'w', 'ɪ', 'n', 't', 'ɚ', 'b', 'ə', 't', 'aɪ', 's', 't', 'e', 'ɪ', 'n', 'w', 'ə', 'n', 'p', 'l', 'e', 's', 'ɔ', 'l', 'e', 'ɪ', 'r', 'aɪ', 'l', 'aɪ', 'k', 't', 'u', 'k', 'i', 'p', 'm', 'aɪ', 'f', 'i', 't', 'a', 'n', 'ð', 'ə', 'ɡ', 'r', 'aʊ', 'n', 'd', 'aɪ', 'l', 'aɪ', 'v', 'w', 'ɪ', 'ð', 'm', 'aɪ', 'f', 'r', 'ɛ', 'n', 'd', 'z', 'ə', 'n', 'd', 'w', 'i', 'k', 'i', 'p', 'i', 'ʃ', 'ə', 'ð', 'ɚ', 's', 'e', 'f', 'ɪ', 'f', 'ð', 'ɛ', 'r', 'ɪ', 'z', 't', 'r', 'ə', 'b', 'ə', 'l', 'aɪ', 'l', 'ɛ', 't', 'ð', 'ɛ', 'm', 'n', 'o', 'w', 'ɛ', 'n', 'aɪ', 'ɡ', 'ɪ', 'v', 'ə', 'w', 'ɔ', 'r', 'n', 'ɪ', 'ŋ', 'm', 'aɪ', 'f', 'r', 'ɛ', 'n', 'd', 'z', 'l', 'ɪ', 's', 'ə', 'n', 'ə', 'n', 'd']
+Repetition: []
+
+Phoneme Error Rate (PER): 0.0
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 0
+Insertions (I): 0
+Hits (H): 247
+Total Reference Phonemes: 247
+Verified PER: 0.0
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+No insertions found.
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 0
+Weighted Phoneme Error Rate (WPER): 0.0
+Regular PER for comparison: 0.0
+Additional penalty cost: 0.0
+
+--- Score Calculation ---
+
+Audio duration: 169.35 seconds
+Word count in reference text: 87
+Score (WPER * duration / word_count): 0.000000

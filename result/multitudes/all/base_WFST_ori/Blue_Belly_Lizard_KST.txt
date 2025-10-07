@@ -1,0 +1,48 @@
+
+=== Processing my_audio_22 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KST_ORF_Blue_Belly_Lizard_050224.wav
+speaker: Blue_Belly_Lizard_KST
+Sample rate: 44100
+ref_text: I am a blue belly lizard and I live in the west. I am small, strong, and fast. My body is just a little bit bigger than your thumb. My skin is mostly brown, but when I do push-ups, you may see a bright flash of blue. Most of the time I have a very long tail.
+logits shape: torch.Size([1, 4854, 272])
+2.4.1+cu121
+torch.Size([4854, 272])
+Time taken: 0.02438950538635254
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AY', 'AE', 'M', 'AH', 'B', 'L', 'UW', 'B', 'EH', 'L', 'IY', 'L', 'IH', 'Z', 'ER', 'D', 'AH', 'N', 'D', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'S', 'T', 'AY', 'AE', 'M', 'S', 'M', 'AO', 'L', 'S', 'T', 'R', 'AO', 'NG', 'AH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'AA', 'D', 'IY', 'IH', 'Z', 'ZH', 'AH', 'S', 'T', 'AH', 'L', 'IH', 'T', 'AH', 'L', 'B', 'IH', 'T', 'B', 'IH', 'G', 'ER', 'DH', 'AE', 'N', 'EY', 'AO', 'R', 'TH', 'AH', 'M', 'M', 'AY', 'S', 'K', 'IH', 'N', 'IH', 'Z', 'M', 'OW', 'S', 'T', 'L', 'IY', 'B', 'R', 'AW', 'N', 'B', 'AH', 'T', 'W', 'EH', 'N', 'AY', 'D', 'UW', 'P', 'UH', 'SH', 'AH', 'P', 'S', 'EY', 'UW', 'M', 'EY', 'S', 'IY', 'AH', 'B', 'R', 'AY', 'T', 'F', 'L', 'AE', 'SH', 'AH', 'V', 'B', 'L', 'UW', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'V', 'AH', 'V', 'EH', 'R', 'IY', 'L', 'AO', 'NG', 'T', 'EY', 'L']
+Transcription: ['AY', 'AE', 'M', 'AH', 'B', 'L', 'UW', 'B', 'EH', 'L', 'IY', 'L', 'IH', 'Z', 'ER', 'D', 'AH', 'N', 'D', 'AY', 'L', 'AY', 'V', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'S', 'T', 'AY', 'AE', 'M', 'S', 'M', 'AO', 'L', 'S', 'T', 'R', 'AO', 'NG', 'AH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'B', 'B', 'AA', 'D', 'IY', 'IH', 'Z', 'ZH', 'AH', 'S', 'T', 'AH', 'L', 'IH', 'T', 'AH', 'AH', 'L', 'IH', 'T', 'AH', 'L', 'B', 'IH', 'T', 'B', 'IH', 'B', 'IH', 'G', 'ER', 'DH', 'AE', 'N', 'EY', 'AO', 'R', 'TH', 'AH', 'M', 'M', 'AY', 'S', 'K', 'S', 'K', 'IH', 'N', 'IH', 'Z', 'M', 'OW', 'S', 'T', 'L', 'IY', 'B', 'R', 'AW', 'N', 'B', 'AH', 'T', 'W', 'EH', 'N', 'AY', 'D', 'UW', 'P', 'UH', 'SH', 'AH', 'P', 'S', 'EY', 'UW', 'M', 'EY', 'S', 'IY', 'AH', 'B', 'AH', 'B', 'R', 'AY', 'T', 'F', 'L', 'AE', 'SH', 'AH', 'V', 'B', 'L', 'UW', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'V', 'AH', 'V', 'V', 'EH', 'R', 'IY', 'L', 'AO', 'NG', 'T', 'EY', 'L']
+Dysfluency: ['aɪ', 'æ', 'm', 'ə', 'b', 'l', 'u', 'b', 'ɛ', 'l', 'i', 'l', 'ɪ', 'z', 'ɚ', 'd', 'ə', 'n', 'd', 'aɪ', 'l', 'aɪ', 'v', 'ɪ', 'n', 'ð', 'ə', 'w', 'ɛ', 's', 't', 'aɪ', 'æ', 'm', 's', 'm', 'ɔ', 'l', 's', 't', 'r', 'ɔ', 'ŋ', 'ə', 'n', 'd', 'f', 'æ', 's', 't', 'm', 'aɪ', 'b', 'a', 'd', 'i', 'ɪ', 'z', 'ʒ', 'ə', 's', 't', 'ə', 'l', 'ɪ', 't', 'ə', 'l', 'b', 'ɪ', 't', 'b', 'ɪ', 'ɡ', 'ɚ', 'ð', 'æ', 'n', 'e', 'ɔ', 'r', 'θ', 'ə', 'm', 'm', 'aɪ', 's', 'k', 'ɪ', 'n', 'ɪ', 'z', 'm', 'o', 's', 't', 'l', 'i', 'b', 'r', 'aʊ', 'n', 'b', 'ə', 't', 'w', 'ɛ', 'n', 'aɪ', 'd', 'u', 'p', 'ʊ', 'ʃ', 'ə', 'p', 's', 'e', 'u', 'm', 'e', 's', 'i', 'ə', 'b', 'r', 'aɪ', 't', 'f', 'l', 'æ', 'ʃ', 'ə', 'v', 'b', 'l', 'u', 'm', 'o', 's', 't', 'ə', 'v', 'ð', 'ə', 't', 'aɪ', 'm', 'aɪ', 'h', 'æ', 'v', 'ə', 'v', 'ɛ', 'r', 'i', 'l', 'ɔ', 'ŋ', 't', 'e', 'l']
+Repetition: ['AY', 'V', 'B', 'B', 'AH', 'L', 'IH', 'T', 'AH', 'B', 'IH', 'S', 'K', 'AH', 'B', 'V']
+
+Phoneme Error Rate (PER): 0.09815950920245399
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 0
+Insertions (I): 16
+Hits (H): 163
+Total Reference Phonemes: 163
+Verified PER: 0.09815950920245399
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'V', 'B', 'B', 'T', 'AH', 'L', 'IH', 'AH', 'B', 'IH', 'S', 'K', 'AH', 'B', 'V']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 6
+Weighted Phoneme Error Rate (WPER): 0.10552147239263804
+Regular PER for comparison: 0.09815950920245399
+Additional penalty cost: 1.2000000000000002
+
+--- Score Calculation ---
+
+Audio duration: 97.09 seconds
+Word count in reference text: 57
+Score (WPER * duration / word_count): 0.179731

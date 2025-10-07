@@ -1,0 +1,73 @@
+
+=== Processing my_audio_18 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSM_ORF_Great_White_Shark_030524.wav
+speaker: Great_White_Shark_KSM
+Sample rate: 44100
+ref_text: ﻿I am a great white shark. They call me great white because of my size and my big white belly.
+logits shape: torch.Size([1, 5959, 272])
+2.4.1+cu121
+Word ﻿i not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY']
+Transcription: ['AE', 'EY', 'EY', 'M', 'EY', 'T', 'IH', 'T', 'W', 'Z', 'AH', 'AH', 'AH', 'K', 'AH', 'V', 'AH', 'AH', 'N', 'AH', 'N', 'S', 'T', 'IH', 'K', 'T', 'G', 'T', 'AH', 'N', 'W', 'AY', 'B', 'AH', 'S', 'AH', 'Z', 'AH', 'S', 'AH', 'AH', 'K', 'M', 'D', 'M', 'AH', 'Z', 'AH', 'AH', 'Z', 'N', 'AH', 'T', 'K', 'IH', 'K', 'AH', 'AH', 'K', 'Z', 'AH', 'K', 'L', 'L', 'AH', 'K', 'AH', 'AH', 'S', 'K', 'AH', 'T', 'IH', 'S', 'AH', 'T', 'K', 'AH', 'Z', 'T', 'L', 'B', 'IH', 'K', 'AH', 'AH', 'Z', 'W', 'AY', 'T', 'Z', 'Z', 'W', 'T', 'EH', 'K', 'Z', 'L', 'IH', 'K', 'AH', 'Z', 'IH', 'S', 'S', 'AY', 'S', 'AY', 'Z', 'T', 'EH', 'N', 'D', 'S', 'AY', 'W', 'AY', 'AH', 'S', 'S', 'AH', 'AH', 'D', 'K', 'Z', 'D', 'S', 'Z', 'S', 'S', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'Z', 'AH', 'T', 'W', 'AY', 'T', 'T', 'IH', 'D', 'L', 'S', 'D']
+Dysfluency: ['æ', 'm', 'ə', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'ʃ', 'a', 'r', 'k', 'ð', 'e', 'k', 'ɔ', 'l', 'm', 'i', 'ɡ', 'r', 'e', 't', 'w', 'aɪ', 't', 'b', 'ɪ', 'k', 'ɔ', 'z', 'ə', 'v', 'm', 'aɪ', 's', 'aɪ', 'z', 'ə', 'n', 'd', 'm', 'aɪ', 'b', 'ɪ', 'ɡ', 'w', 'aɪ', 't', 'b', 'ɛ', 'l', 'i']
+Repetition: ['T', 'AH', 'AH', 'AH', 'AH', 'AH', 'N', 'T', 'IH', 'K', 'AH', 'N', 'W', 'AH', 'S', 'AH', 'Z', 'AH', 'S', 'AH', 'AH', 'K', 'AH', 'Z', 'AH', 'AH', 'N', 'AH', 'T', 'K', 'IH', 'K', 'AH', 'AH', 'K', 'Z', 'AH', 'K', 'L', 'AH', 'K', 'AH', 'AH', 'S', 'K', 'AH', 'T', 'IH', 'S', 'AH', 'T', 'K', 'AH', 'Z', 'T', 'L', 'B', 'IH', 'K', 'AH', 'AH', 'Z', 'T', 'Z', 'Z', 'W', 'T', 'K', 'Z', 'L', 'K', 'AH', 'Z', 'IH', 'S', 'S', 'S', 'AY', 'Z', 'T', 'EH', 'N', 'D', 'S', 'W', 'AY', 'AH', 'S', 'S', 'AH', 'AH', 'D', 'K', 'Z', 'D', 'S', 'Z', 'S', 'S', 'W', 'W', 'AY', 'T', 'W', 'AY', 'T', 'Z', 'AH', 'T', 'W', 'AY', 'T', 'T', 'IH', 'D', 'L', 'S', 'D']
+
+Phoneme Error Rate (PER): 2.2
+
+--- Detailed Error Statistics ---
+Substitutions (S): 27
+Deletions (D): 0
+Insertions (I): 94
+Hits (H): 28
+Total Reference Phonemes: 55
+Verified PER: 2.2
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+R -> T
+EY -> AH
+T -> N
+SH -> K
+AA -> AH
+R -> AH
+DH -> Z
+EY -> AH
+AO -> L
+M -> AH
+IY -> T
+G -> K
+R -> AH
+EY -> Z
+B -> L
+AO -> AH
+AH -> IH
+V -> S
+M -> S
+N -> Z
+M -> W
+B -> Z
+IH -> AH
+G -> T
+B -> IH
+EH -> D
+IY -> D
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['EY', 'EY', 'EY', 'T', 'IH', 'T', 'W', 'Z', 'AH', 'AH', 'AH', 'K', 'AH', 'V', 'AH', 'AH', 'N', 'N', 'S', 'T', 'IH', 'K', 'T', 'B', 'AH', 'S', 'AH', 'Z', 'AH', 'S', 'AH', 'AH', 'K', 'M', 'D', 'M', 'AH', 'Z', 'AH', 'AH', 'Z', 'N', 'AH', 'K', 'IH', 'AH', 'K', 'AH', 'AH', 'S', 'K', 'AH', 'T', 'IH', 'S', 'L', 'B', 'IH', 'K', 'AH', 'AH', 'Z', 'T', 'Z', 'Z', 'W', 'EH', 'K', 'Z', 'T', 'EH', 'N', 'D', 'S', 'AY', 'W', 'AY', 'AH', 'S', 'S', 'AH', 'D', 'K', 'S', 'Z', 'S', 'S', 'W', 'W', 'AY', 'T', 'T', 'T', 'S']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 39
+Weighted Phoneme Error Rate (WPER): 2.3418181818181822
+Regular PER for comparison: 2.2
+Additional penalty cost: 7.800000000000001
+
+--- Score Calculation ---
+
+Audio duration: 119.20 seconds
+Word count in reference text: 20
+Score (WPER * duration / word_count): 13.957419

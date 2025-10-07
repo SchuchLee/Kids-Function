@@ -1,0 +1,45 @@
+
+=== Processing my_audio_24 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_OUW_ORF_Great_White_Shark_043024.wav
+speaker: Great_White_Shark_OUW
+device: cuda:2
+Raw Model Transcription (IPA): əmaɪɡretðeɔləndmaɪbɪɡwaɪədaɪhævɡraɪhævɡretaɪæmsɪmɚaɪəmɡeaɪhæjæb
+Ref Text: I am a great white shark. They call me great white because of my size and my big white belly. But I am great in a lot of ways. I have a great sense of smell. I have great teeth and I am a great swimmer! I am also a great hunter. I have an extra sense that humans don't have. When something is hiding from me, I can feel its heart beat
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'G', 'R', 'EY', 'T', 'IH', 'N', 'AH', 'L', 'AA', 'T', 'AH', 'V', 'W', 'EY', 'Z', 'AY', 'HH', 'AE', 'V', 'AH', 'G', 'R', 'EY', 'T', 'S', 'EH', 'N', 'S', 'AH', 'V', 'S', 'M', 'EH', 'L', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'EY', 'T', 'T', 'IY', 'TH', 'AH', 'N', 'D', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'S', 'W', 'IH', 'M', 'ER', 'AY', 'AE', 'M', 'AO', 'L', 'S', 'OW', 'AH', 'G', 'R', 'EY', 'T', 'HH', 'AH', 'N', 'T', 'ER', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'EH', 'K', 'S', 'T', 'R', 'AH', 'S', 'EH', 'N', 'S', 'DH', 'AE', 'T', 'HH', 'Y', 'UW', 'M', 'AH', 'N', 'Z', 'D', 'OW', 'N', 'T', 'HH', 'AE', 'V', 'W', 'EH', 'N', 'S', 'AH', 'M', 'TH', 'IH', 'NG', 'IH', 'Z', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'AY', 'K', 'AE', 'N', 'F', 'IY', 'L', 'IH', 'T', 'S', 'HH', 'AA', 'R', 'T', 'B', 'IY', 'T']
+Transcription: ['AH', 'M', 'AY', 'G', 'R', 'EY', 'T', 'DH', 'EY', 'AO', 'L', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'AH', 'D', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'EY', 'T', 'AY', 'AE', 'M', 'S', 'IH', 'M', 'ER', 'AY', 'AH', 'M', 'G', 'EY', 'AY', 'HH', 'AE', 'Y', 'AE', 'B']
+
+Phoneme Error Rate (PER): 0.7594339622641509
+
+--- Detailed Error Statistics ---
+Substitutions (S): 4
+Deletions (D): 157
+Insertions (I): 0
+Hits (H): 51
+Total Reference Phonemes: 212
+Verified PER: 0.7594339622641509
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AH
+AH -> AY
+Z -> D
+AE -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AY', 'T', 'W', 'AY', 'SH', 'AA', 'R', 'K', 'K', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'B', 'AH', 'T', 'AE', 'M', 'G', 'R', 'EY', 'T', 'IH', 'N', 'AH', 'L', 'AA', 'T', 'V', 'W', 'EY', 'AH', 'EY', 'T', 'S', 'EH', 'N', 'S', 'AH', 'V', 'S', 'M', 'EH', 'L', 'T', 'IY', 'TH', 'AH', 'N', 'D', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AO', 'L', 'S', 'OW', 'AH', 'R', 'T', 'HH', 'AH', 'N', 'T', 'ER', 'AE', 'V', 'AE', 'N', 'EH', 'K', 'S', 'T', 'R', 'AH', 'S', 'EH', 'N', 'S', 'DH', 'T', 'HH', 'UW', 'M', 'AH', 'N', 'Z', 'D', 'OW', 'N', 'T', 'HH', 'AE', 'V', 'W', 'EH', 'N', 'S', 'AH', 'M', 'TH', 'IH', 'NG', 'IH', 'Z', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'AY', 'K', 'N', 'F', 'IY', 'L', 'IH', 'T', 'S', 'HH', 'AA', 'R', 'T', 'IY', 'T']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+No insertions found.
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 36
+Weighted Phoneme Error Rate (WPER): 0.7933962264150943
+Regular PER for comparison: 0.7594339622641509
+Additional penalty cost: 7.2
+
+--- Score Calculation ---
+
+Audio duration: 122.81 seconds
+Word count in reference text: 73
+Score (WPER * duration / word_count): 1.334792

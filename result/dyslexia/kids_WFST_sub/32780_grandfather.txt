@@ -1,0 +1,65 @@
+
+=== Processing my_audio_1 ===
+audio_input: /data/lishuhe/dyslexia_enhanced/grandfather/32780/segment.wav
+Sample rate: 32000
+ref_text: You wish to know all about my grandfather, Well, he is nearly ninety three years old, yet he still thinks as swiftly as ever, He dresses himself in an old black frock coat, usually several buttons missing, A long beard clings to his chin, giving those who observe him a pronounced feeling of the utmost respect. When he speaks, his voice is just a bit cracked and quivers a bit. Twice each day he plays skillfully and with zest upon a small organ. Except in the winter when the snow or ice prevents, he slowly takes a short walk in the open air each day, We have often urged him to walk more and smoke less, but he always answers, Banana oil! Grandfather likes to be modern in his language.
+speaker: 32780_grandfather
+model_path: /home/lishuhe/wav2vec2-xlsr-53-myst-pf-ot50-phoneme-copy/checkpoint-22000
+Input audio has 2 channels. Converting to mono by averaging channels.
+logits shape: torch.Size([1, 6880, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['EY', 'UW', 'W', 'IH', 'SH', 'T', 'UW', 'N', 'OW', 'AO', 'L', 'AH', 'B', 'AW', 'T', 'M', 'AY', 'G', 'R', 'AE', 'N', 'D', 'F', 'AA', 'DH', 'ER', 'W', 'EH', 'L', 'HH', 'IY', 'IH', 'Z', 'N', 'IH', 'R', 'L', 'IY', 'N', 'AY', 'N', 'T', 'IY', 'TH', 'R', 'IY', 'EY', 'IH', 'R', 'Z', 'OW', 'L', 'D', 'EY', 'EH', 'T', 'HH', 'IY', 'S', 'T', 'IH', 'L', 'TH', 'IH', 'NG', 'K', 'S', 'AE', 'Z', 'S', 'W', 'IH', 'F', 'T', 'L', 'IY', 'AE', 'Z', 'EH', 'V', 'ER', 'HH', 'IY', 'D', 'R', 'EH', 'S', 'AH', 'Z', 'HH', 'IH', 'M', 'S', 'EH', 'L', 'F', 'IH', 'N', 'AE', 'N', 'OW', 'L', 'D', 'B', 'L', 'AE', 'K', 'F', 'R', 'AA', 'K', 'K', 'OW', 'T', 'EY', 'UW', 'ZH', 'AH', 'W', 'AH', 'L', 'IY', 'S', 'EH', 'V', 'R', 'AH', 'L', 'B', 'AH', 'T', 'AH', 'N', 'Z', 'M', 'IH', 'S', 'IH', 'NG', 'AH', 'L', 'AO', 'NG', 'B', 'IH', 'R', 'D', 'K', 'L', 'IH', 'NG', 'Z', 'T', 'UW', 'HH', 'IH', 'Z', 'SH', 'IH', 'N', 'G', 'IH', 'V', 'IH', 'NG', 'DH', 'OW', 'Z', 'HH', 'UW', 'AH', 'B', 'Z', 'ER', 'V', 'HH', 'IH', 'M', 'AH', 'P', 'R', 'AH', 'N', 'AW', 'N', 'S', 'T', 'F', 'IY', 'L', 'IH', 'NG', 'AH', 'V', 'DH', 'AH', 'AH', 'T', 'M', 'OW', 'S', 'T', 'R', 'IH', 'S', 'P', 'EH', 'K', 'T', 'W', 'EH', 'N', 'HH', 'IY', 'S', 'P', 'IY', 'K', 'S', 'HH', 'IH', 'Z', 'V', 'OY', 'S', 'IH', 'Z', 'ZH', 'AH', 'S', 'T', 'AH', 'B', 'IH', 'T', 'K', 'R', 'AE', 'K', 'T', 'AH', 'N', 'D', 'K', 'W', 'IH', 'V', 'ER', 'S', 'AH', 'B', 'IH', 'T', 'T', 'W', 'AY', 'S', 'IY', 'SH', 'D', 'EY', 'HH', 'IY', 'P', 'L', 'EY', 'Z', 'S', 'K', 'IH', 'L', 'F', 'AH', 'L', 'IY', 'AH', 'N', 'D', 'W', 'IH', 'DH', 'Z', 'EH', 'S', 'T', 'AH', 'P', 'AA', 'N', 'AH', 'S', 'M', 'AO', 'L', 'AO', 'R', 'G', 'AH', 'N', 'IH', 'K', 'S', 'EH', 'P', 'T', 'IH', 'N', 'DH', 'AH', 'W', 'IH', 'N', 'T', 'ER', 'W', 'EH', 'N', 'DH', 'AH', 'S', 'N', 'OW', 'AO', 'R', 'AY', 'S', 'P', 'R', 'IH', 'V', 'EH', 'N', 'T', 'S', 'HH', 'IY', 'S', 'L', 'OW', 'L', 'IY', 'T', 'EY', 'K', 'S', 'AH', 'SH', 'AO', 'R', 'T', 'W', 'AO', 'K', 'IH', 'N', 'DH', 'AH', 'OW', 'P', 'AH', 'N', 'EH', 'R', 'IY', 'SH', 'D', 'EY', 'W', 'IY', 'HH', 'AE', 'V', 'AO', 'F', 'AH', 'N', 'ER', 'ZH', 'D', 'HH', 'IH', 'M', 'T', 'UW', 'W', 'AO', 'K', 'M', 'AO', 'R', 'AH', 'N', 'D', 'S', 'M', 'OW', 'K', 'L', 'EH', 'S', 'B', 'AH', 'T', 'HH', 'IY', 'AO', 'L', 'W', 'EY', 'Z', 'AE', 'N', 'S', 'ER', 'Z', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'OY', 'L', 'G', 'R', 'AE', 'N', 'D', 'F', 'AA', 'DH', 'ER', 'L', 'AY', 'K', 'S', 'T', 'UW', 'B', 'IY', 'M', 'AA', 'D', 'ER', 'N', 'IH', 'N', 'HH', 'IH', 'Z', 'L', 'AE', 'NG', 'G', 'W', 'AH', 'ZH']
+Transcription: ['UW', 'W', 'IH', 'SH', 'UW', 'T', 'UW', 'N', 'OW', 'AO', 'L', 'AH', 'B', 'AW', 'T', 'M', 'AY', 'G', 'R', 'AE', 'M', 'EH', 'IY', 'W', 'EH', 'D', 'UW', 'W', 'IH', 'SH', 'T', 'UW', 'N', 'OW', 'AO', 'L', 'AH', 'B', 'AW', 'T', 'M', 'AY', 'G', 'R', 'AE', 'N', 'D', 'F', 'AA', 'DH', 'ER', 'W', 'EH', 'L', 'HH', 'IY', 'IH', 'Z', 'N', 'IH', 'R', 'L', 'IY', 'N', 'AY', 'N', 'T', 'IY', 'TH', 'R', 'IY', 'IH', 'R', 'Z', 'OW', 'L', 'D', 'AE', 'HH', 'IY', 'S', 'T', 'IH', 'L', 'TH', 'IH', 'NG', 'K', 'S', 'AE', 'Z', 'W', 'S', 'W', 'IH', 'F', 'T', 'IY', 'AE', 'Z', 'EH', 'V', 'ER', 'HH', 'IY', 'D', 'R', 'EH', 'S', 'AH', 'Z', 'HH', 'IH', 'M', 'S', 'EH', 'L', 'F', 'IH', 'N', 'AE', 'N', 'OW', 'L', 'D', 'B', 'L', 'AE', 'K', 'F', 'R', 'AA', 'K', 'K', 'OW', 'T', 'UW', 'ZH', 'AH', 'W', 'AH', 'L', 'IY', 'S', 'EH', 'V', 'R', 'AH', 'L', 'B', 'AH', 'T', 'AH', 'N', 'Z', 'N', 'AH', 'IH', 'NG', 'AH', 'L', 'AO', 'NG', 'R', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'T', 'UW', 'HH', 'IH', 'Z', 'SH', 'IH', 'N', 'G', 'IH', 'V', 'IH', 'NG', 'DH', 'OW', 'Z', 'HH', 'UW', 'AH', 'B', 'S', 'AA', 'IY', 'AH', 'B', 'Z', 'ER', 'V', 'HH', 'IH', 'M', 'AH', 'P', 'R', 'AH', 'UW', 'T', 'F', 'IY', 'L', 'IH', 'NG', 'AH', 'V', 'DH', 'AH', 'M', 'OW', 'S', 'T', 'R', 'IH', 'S', 'P', 'EH', 'K', 'T', 'W', 'EH', 'N', 'HH', 'IY', 'S', 'P', 'IY', 'K', 'S', 'HH', 'IH', 'Z', 'V', 'OY', 'HH', 'IH', 'Z', 'V', 'OY', 'S', 'IH', 'Z', 'ZH', 'AH', 'S', 'T', 'AH', 'B', 'IH', 'T', 'K', 'R', 'AE', 'K', 'T', 'AH', 'N', 'D', 'K', 'R', 'IH', 'IY', 'Z', 'AH', 'B', 'IH', 'T', 'T', 'W', 'AY', 'S', 'IY', 'SH', 'D', 'EY', 'HH', 'IY', 'P', 'L', 'EY', 'Z', 'S', 'K', 'IH', 'L', 'F', 'AH', 'L', 'IY', 'AH', 'N', 'D', 'W', 'IH', 'DH', 'EH', 'S', 'T', 'AH', 'P', 'AA', 'N', 'AH', 'S', 'M', 'AO', 'L', 'AO', 'R', 'G', 'AH', 'N', 'AH', 'N', 'D', 'DH', 'IH', 'K', 'S', 'EH', 'P', 'T', 'IH', 'N', 'DH', 'AH', 'W', 'IH', 'N', 'OW', 'W', 'EH', 'N', 'DH', 'AH', 'S', 'N', 'OW', 'AO', 'R', 'AY', 'S', 'P', 'R', 'IH', 'V', 'EH', 'N', 'T', 'HH', 'IY', 'S', 'L', 'OW', 'L', 'IY', 'T', 'EY', 'K', 'S', 'AH', 'SH', 'AO', 'R', 'T', 'W', 'AO', 'K', 'AH', 'N', 'DH', 'AH', 'OW', 'P', 'AH', 'N', 'EH', 'R', 'IY', 'SH', 'D', 'EY', 'W', 'IY', 'HH', 'AE', 'V', 'AO', 'F', 'AH', 'N', 'AA', 'R', 'G', 'AH', 'R', 'IY', 'D', 'HH', 'IH', 'M', 'AH', 'T', 'W', 'IY', 'AO', 'F', 'AH', 'N', 'AA', 'R', 'G', 'AH', 'AA', 'R', 'G', 'AO', 'R', 'UW', 'D', 'HH', 'IH', 'M', 'T', 'UW', 'W', 'AO', 'K', 'M', 'AO', 'R', 'AH', 'N', 'D', 'S', 'M', 'OW', 'K', 'L', 'EH', 'S', 'AH', 'N', 'HH', 'IY', 'AO', 'L', 'W', 'EY', 'Z', 'AE', 'N', 'S', 'ER', 'AE', 'N', 'AE', 'N', 'AH', 'W', 'AH', 'G', 'R', 'AE', 'N', 'D', 'F', 'AA', 'DH', 'ER', 'L', 'AY', 'K', 'S', 'T', 'UW', 'B', 'IY', 'M', 'AA', 'D', 'ER', 'N', 'IH', 'N', 'HH', 'IH', 'Z', 'L', 'AE', 'NG', 'G', 'W', 'AH', 'ZH']
+Repetition: ['UW', 'UW', 'M', 'EH', 'UW', 'W', 'IH', 'SH', 'T', 'UW', 'N', 'OW', 'AO', 'L', 'AH', 'B', 'AW', 'T', 'M', 'AY', 'G', 'R', 'AE', 'D', 'W', 'EH', 'IY', 'IH', 'AE', 'W', 'N', 'K', 'K', 'AH', 'N', 'R', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'IH', 'NG', 'UW', 'AH', 'S', 'HH', 'IH', 'Z', 'V', 'OY', 'IH', 'AH', 'T', 'T', 'AH', 'K', 'R', 'IH', 'IY', 'Z', 'AH', 'B', 'IH', 'T', 'L', 'IY', 'S', 'AA', 'AH', 'S', 'N', 'AH', 'N', 'D', 'DH', 'N', 'OW', 'S', 'T', 'AH', 'IY', 'AH', 'R', 'D', 'AH', 'W', 'IY', 'AO', 'F', 'AH', 'N', 'AA', 'R', 'G', 'AA', 'R', 'G', 'HH', 'IH', 'M', 'T', 'UW', 'M', 'AO', 'R', 'D', 'N', 'AE', 'AH', 'G', 'R', 'AE', 'N', 'AA', 'N', 'IH', 'W', 'AH']
+
+Phoneme Error Rate (PER): 0.22975929978118162
+
+--- Detailed Error Statistics ---
+Substitutions (S): 19
+Deletions (D): 20
+Insertions (I): 66
+Hits (H): 418
+Total Reference Phonemes: 457
+Verified PER: 0.22975929978118162
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+EY -> D
+T -> AE
+IH -> N
+S -> AH
+D -> EH
+K -> D
+L -> TH
+S -> UW
+W -> R
+ER -> IY
+S -> Z
+ER -> OW
+IH -> AH
+ER -> R
+ZH -> UW
+T -> N
+AH -> AE
+OY -> W
+L -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['EY', 'EY', 'EH', 'L', 'EY', 'M', 'B', 'IH', 'N', 'AW', 'N', 'AH', 'T', 'V', 'Z', 'T', 'S', 'B', 'Z', 'B']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['UW', 'W', 'IH', 'SH', 'UW', 'T', 'UW', 'N', 'OW', 'AO', 'L', 'AH', 'B', 'AW', 'T', 'M', 'AY', 'G', 'R', 'AE', 'M', 'EH', 'IY', 'W', 'EH', 'W', 'AH', 'B', 'S', 'AA', 'IY', 'HH', 'IH', 'Z', 'V', 'OY', 'AH', 'N', 'D', 'DH', 'AO', 'F', 'AH', 'N', 'AA', 'R', 'G', 'AH', 'R', 'IY', 'D', 'HH', 'IH', 'M', 'AH', 'T', 'W', 'IY', 'AA', 'R', 'G', 'AH', 'AA', 'R', 'G', 'AO']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 23
+Weighted Phoneme Error Rate (WPER): 0.2398249452954048
+Regular PER for comparison: 0.22975929978118162
+Additional penalty cost: 4.6000000000000005
+
+--- Score Calculation ---
+
+Audio duration: 137.62 seconds
+Word count in reference text: 130
+Score (WPER * duration / word_count): 0.253884

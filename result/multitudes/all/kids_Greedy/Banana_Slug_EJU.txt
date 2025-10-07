@@ -1,0 +1,72 @@
+
+=== Processing my_audio_3 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJU_ORF_Banana_Slug_030424.wav
+speaker: Banana_Slug_EJU
+device: cuda:2
+Raw Model Transcription (IPA): aɪæməbənænəsloaɪlaɪvɪnðəwɛdwʊdbɔɪzaɪlaɪklɪiwelɪtsɪzkulwɛtənddɔɪtɪzizitusiwewaɪaɪkɔləbzaɪæmjɛloəndaɪəbbəænəbətaɪəmsoməʃɔəsləɡaɪhævæɪmpɔrtəntʒabɪnðəfʊlaɪitdɛdθɪŋzəndtɔnəɪntutufudðə
+Ref Text: ﻿I am a banana slug! I live in the redwood forests. I like living where it is cool, wet, and dark. It is easy to see why I am called a banana slug. I am yellow and long like a banana. But I am so much more than a slug. I have an important job in the forest. I eat dead things and turn them into food for plants.
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'R', 'EH', 'D', 'W', 'UH', 'D', 'F', 'AO', 'R', 'AH', 'S', 'T', 'S', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'V', 'IH', 'NG', 'W', 'EH', 'R', 'IH', 'T', 'IH', 'Z', 'K', 'UW', 'L', 'W', 'EH', 'T', 'AH', 'N', 'D', 'D', 'AA', 'R', 'K', 'IH', 'T', 'IH', 'Z', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'IY', 'W', 'AY', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'AE', 'M', 'Y', 'EH', 'L', 'OW', 'AH', 'N', 'D', 'L', 'AO', 'NG', 'L', 'AY', 'K', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'S', 'OW', 'M', 'AH', 'CH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'IH', 'M', 'P', 'AO', 'R', 'T', 'AH', 'N', 'T', 'JH', 'AA', 'B', 'IH', 'N', 'DH', 'AH', 'F', 'AO', 'R', 'AH', 'S', 'T', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AH', 'N', 'D', 'T', 'ER', 'N', 'DH', 'EH', 'M', 'IH', 'N', 'T', 'UW', 'F', 'UW', 'D', 'F', 'AO', 'R', 'P', 'L', 'AE', 'N', 'T', 'S']
+Transcription: ['AY', 'AE', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'OW', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'D', 'W', 'UH', 'D', 'B', 'OY', 'Z', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'IY', 'W', 'EY', 'L', 'IH', 'T', 'S', 'IH', 'Z', 'K', 'UW', 'L', 'W', 'EH', 'T', 'AH', 'N', 'D', 'D', 'OY', 'T', 'IH', 'Z', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'IY', 'W', 'EY', 'W', 'AY', 'AY', 'K', 'AO', 'L', 'AH', 'B', 'Z', 'AY', 'AE', 'M', 'Y', 'EH', 'L', 'OW', 'AH', 'N', 'D', 'AY', 'AH', 'B', 'B', 'AH', 'AE', 'N', 'AH', 'B', 'AH', 'T', 'AY', 'AH', 'M', 'S', 'OW', 'M', 'AH', 'SH', 'AO', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'HH', 'AE', 'V', 'AE', 'IH', 'M', 'P', 'AO', 'R', 'T', 'AH', 'N', 'T', 'ZH', 'AA', 'B', 'IH', 'N', 'DH', 'AH', 'F', 'UH', 'L', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AH', 'N', 'D', 'T', 'AO', 'N', 'AH', 'IH', 'N', 'T', 'UW', 'T', 'UW', 'F', 'UW', 'D', 'DH', 'AH']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.3465346534653465
+
+--- Detailed Error Statistics ---
+Substitutions (S): 22
+Deletions (D): 43
+Insertions (I): 5
+Hits (H): 137
+Total Reference Phonemes: 202
+Verified PER: 0.3465346534653465
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+G -> OW
+R -> W
+S -> B
+T -> OY
+S -> Z
+NG -> IY
+EH -> EY
+R -> L
+IH -> OY
+AY -> EY
+AY -> W
+AE -> AY
+M -> AY
+G -> Z
+AH -> B
+N -> AH
+AE -> AH
+M -> SH
+JH -> ZH
+S -> UH
+T -> L
+ER -> AO
+M -> AH
+F -> T
+AE -> UW
+N -> D
+T -> DH
+S -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AH', 'F', 'AO', 'R', 'AH', 'IH', 'V', 'AA', 'R', 'K', 'D', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'L', 'AO', 'NG', 'L', 'K', 'CH', 'R', 'DH', 'AE', 'N', 'N', 'AO', 'R', 'AH', 'DH', 'EH', 'D', 'AO', 'R', 'P', 'L']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'S']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 16
+Weighted Phoneme Error Rate (WPER): 0.36237623762376237
+Regular PER for comparison: 0.3465346534653465
+Additional penalty cost: 3.2
+
+--- Score Calculation ---
+
+Audio duration: 179.33 seconds
+Word count in reference text: 69
+Score (WPER * duration / word_count): 0.941805

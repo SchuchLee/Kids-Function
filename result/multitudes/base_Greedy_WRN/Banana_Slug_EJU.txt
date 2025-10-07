@@ -1,0 +1,105 @@
+
+=== Processing my_audio_3 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJU_ORF_Banana_Slug_030424.wav
+speaker: Banana_Slug_EJU
+Raw Model Transcription (IPA): aɪæbbnnəsslɒaɪlzɪðəwædwʊvɔːlaɪlɪkweɪɪtɪzkkwæwætɪddɒkɪtɪzθzɪtuːsiːθɒwɪwɑːɒnkɒbɪlməmləɛmwlɒɪbnmbnnəbtɪsəʊmɒʃmɒwslɒɡhæɪænpɔːtədʒɒdɪnfɔːɪsaɪdtɪnzɪdtɔːnæɪnɪdsəʊlæ
+Ref Text: ﻿I am a banana slug! I live in the redwood forests. I like living where it is cool, wet, and dark. It is easy to see why I am called a banana slug. I am yellow and long like a banana. But I am so much more than a slug. I have an important job in the forest. I eat dead things and turn them into food for plants.
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'R', 'EH', 'D', 'W', 'UH', 'D', 'F', 'AO', 'R', 'AH', 'S', 'T', 'S', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'V', 'IH', 'NG', 'W', 'EH', 'R', 'IH', 'T', 'IH', 'Z', 'K', 'UW', 'L', 'W', 'EH', 'T', 'AH', 'N', 'D', 'D', 'AA', 'R', 'K', 'IH', 'T', 'IH', 'Z', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'IY', 'W', 'AY', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'AE', 'M', 'Y', 'EH', 'L', 'OW', 'AH', 'N', 'D', 'L', 'AO', 'NG', 'L', 'AY', 'K', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'S', 'OW', 'M', 'AH', 'CH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'IH', 'M', 'P', 'AO', 'R', 'T', 'AH', 'N', 'T', 'JH', 'AA', 'B', 'IH', 'N', 'DH', 'AH', 'F', 'AO', 'R', 'AH', 'S', 'T', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AH', 'N', 'D', 'T', 'ER', 'N', 'DH', 'EH', 'M', 'IH', 'N', 'T', 'UW', 'F', 'UW', 'D', 'F', 'AO', 'R', 'P', 'L', 'AE', 'N', 'T', 'S']
+Transcription: ['AY', 'AE', 'B', 'B', 'N', 'N', 'AH', 'S', 'S', 'L', 'AA', 'AY', 'L', 'Z', 'IH', 'DH', 'AH', 'W', 'AE', 'D', 'W', 'UH', 'V', 'AO', 'L', 'AY', 'L', 'IH', 'K', 'W', 'EY', 'IH', 'IH', 'T', 'IH', 'Z', 'K', 'K', 'W', 'AE', 'W', 'AE', 'T', 'IH', 'D', 'D', 'AA', 'K', 'IH', 'T', 'IH', 'Z', 'TH', 'Z', 'IH', 'T', 'UW', 'S', 'IY', 'TH', 'AA', 'W', 'IH', 'W', 'AA', 'AA', 'N', 'K', 'AA', 'B', 'IH', 'L', 'M', 'AH', 'M', 'L', 'AH', 'EH', 'M', 'W', 'L', 'AA', 'IH', 'B', 'N', 'M', 'B', 'N', 'N', 'AH', 'B', 'T', 'IH', 'S', 'AH', 'UH', 'M', 'AA', 'SH', 'M', 'AA', 'W', 'S', 'L', 'AA', 'G', 'HH', 'AE', 'IH', 'AE', 'N', 'P', 'AO', 'T', 'AH', 'D', 'ZH', 'AA', 'D', 'IH', 'N', 'F', 'AO', 'IH', 'S', 'AY', 'D', 'T', 'IH', 'N', 'Z', 'IH', 'D', 'T', 'AO', 'N', 'AE', 'IH', 'N', 'IH', 'D', 'S', 'AH', 'UH', 'L', 'AE']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.594059405940594
+
+--- Detailed Error Statistics ---
+Substitutions (S): 58
+Deletions (D): 59
+Insertions (I): 3
+Hits (H): 85
+Total Reference Phonemes: 202
+Verified PER: 0.594059405940594
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+M -> AY
+AH -> AE
+AH -> B
+L -> S
+AH -> L
+G -> AA
+V -> Z
+R -> W
+EH -> AE
+F -> V
+NG -> K
+EH -> EY
+R -> IH
+UW -> W
+L -> AE
+EH -> AE
+N -> IH
+IY -> TH
+IY -> IH
+W -> TH
+AY -> AA
+AY -> W
+AE -> IH
+M -> W
+K -> AA
+AO -> AA
+L -> N
+D -> K
+AH -> AA
+N -> IH
+AE -> L
+N -> M
+S -> M
+N -> M
+D -> W
+NG -> AA
+L -> IH
+AY -> B
+K -> N
+AH -> M
+M -> IH
+CH -> UH
+R -> AA
+DH -> SH
+AE -> M
+N -> AA
+AH -> W
+AH -> AA
+V -> IH
+T -> D
+JH -> ZH
+B -> D
+AH -> IH
+TH -> T
+NG -> N
+N -> IH
+ER -> AO
+M -> AE
+UW -> IH
+AO -> S
+R -> AH
+P -> UH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AE', 'AE', 'AY', 'N', 'D', 'R', 'AH', 'S', 'T', 'S', 'AY', 'K', 'IH', 'V', 'AH', 'R', 'AH', 'G', 'AY', 'AE', 'M', 'Y', 'L', 'OW', 'AH', 'AO', 'AH', 'AE', 'AH', 'AY', 'AE', 'OW', 'M', 'AO', 'AY', 'IH', 'M', 'R', 'N', 'DH', 'AH', 'R', 'T', 'IY', 'T', 'D', 'EH', 'AH', 'DH', 'EH', 'T', 'UW', 'F', 'F', 'N', 'T', 'S']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['K']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 22
+Weighted Phoneme Error Rate (WPER): 0.6158415841584158
+Regular PER for comparison: 0.594059405940594
+Additional penalty cost: 4.4
+
+--- Score Calculation ---
+
+Audio duration: 179.33 seconds
+Word count in reference text: 69
+Score (WPER * duration / word_count): 1.600554

@@ -1,0 +1,58 @@
+
+=== Processing my_audio_26 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_PIM_ORF_Quail_030424.wav
+speaker: Quail_PIM
+device: cuda:2
+Raw Model Transcription (IPA): aɪəməkwejɔrzstetbɚdjumenomibaɪfesmaɪfeshætsɪkslhævəðɚzdrapdaʊnfrəmmaɪhɛdjukænfaɪndmiætðəkostɔrəpɪnðəhɪlzsəmbɚdzflaɪsaʊfɔrðəwɪntɚbətaɪðeənwənbesaɪlɔljɪraɪlaɪktukipmaɪmitanðəɡraʊndaɪlaɪvwɪðmaɪfrɛndzəndwikipəðɚəɪfðɛrɪztrəbəlaɪlɛtðenowɛnaɪɡɪvəmɔrnɪŋmaɪfrɛndzlɪsənənd
+Ref Text: ﻿I am a quail, your state bird. You may know me by my fancy hat. Six black feathers droop down from my head. You can find me at the coast, or up in the hills. Some birds fly south for the winter, but I stay in one place all year. I like to keep my feet on the ground. I live with my friends and we keep each other safe. If there is trouble, I let them know. When I give a warning, my friends listen and
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'K', 'W', 'EY', 'L', 'Y', 'AO', 'R', 'S', 'T', 'EY', 'T', 'B', 'ER', 'D', 'Y', 'UW', 'M', 'EY', 'N', 'OW', 'M', 'IY', 'B', 'AY', 'M', 'AY', 'F', 'AE', 'N', 'S', 'IY', 'HH', 'AE', 'T', 'S', 'IH', 'K', 'S', 'B', 'L', 'AE', 'K', 'F', 'EH', 'DH', 'ER', 'Z', 'D', 'R', 'UW', 'P', 'D', 'AW', 'N', 'F', 'R', 'AH', 'M', 'M', 'AY', 'HH', 'EH', 'D', 'Y', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'AE', 'T', 'DH', 'AH', 'K', 'OW', 'S', 'T', 'AO', 'R', 'AH', 'P', 'IH', 'N', 'DH', 'AH', 'HH', 'IH', 'L', 'Z', 'S', 'AH', 'M', 'B', 'ER', 'D', 'Z', 'F', 'L', 'AY', 'S', 'AW', 'TH', 'F', 'AO', 'R', 'DH', 'AH', 'W', 'IH', 'N', 'T', 'ER', 'B', 'AH', 'T', 'AY', 'S', 'T', 'EY', 'IH', 'N', 'W', 'AH', 'N', 'P', 'L', 'EY', 'S', 'AO', 'L', 'Y', 'IH', 'R', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'K', 'IY', 'P', 'M', 'AY', 'F', 'IY', 'T', 'AA', 'N', 'DH', 'AH', 'G', 'R', 'AW', 'N', 'D', 'AY', 'L', 'AY', 'V', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'AH', 'N', 'D', 'W', 'IY', 'K', 'IY', 'P', 'IY', 'CH', 'AH', 'DH', 'ER', 'S', 'EY', 'F', 'IH', 'F', 'DH', 'EH', 'R', 'IH', 'Z', 'T', 'R', 'AH', 'B', 'AH', 'L', 'AY', 'L', 'EH', 'T', 'DH', 'EH', 'M', 'N', 'OW', 'W', 'EH', 'N', 'AY', 'G', 'IH', 'V', 'AH', 'W', 'AO', 'R', 'N', 'IH', 'NG', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'L', 'IH', 'S', 'AH', 'N', 'AH', 'N', 'D']
+Transcription: ['AY', 'AH', 'M', 'AH', 'K', 'W', 'EY', 'Y', 'AO', 'R', 'Z', 'S', 'T', 'EY', 'T', 'B', 'ER', 'D', 'Y', 'UW', 'M', 'EY', 'N', 'OW', 'M', 'IY', 'B', 'AY', 'F', 'EY', 'S', 'M', 'AY', 'F', 'EY', 'S', 'HH', 'AE', 'T', 'S', 'IH', 'K', 'S', 'L', 'HH', 'AE', 'V', 'AH', 'DH', 'ER', 'Z', 'D', 'R', 'AA', 'P', 'D', 'AW', 'N', 'F', 'R', 'AH', 'M', 'M', 'AY', 'HH', 'EH', 'D', 'Y', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'AE', 'T', 'DH', 'AH', 'K', 'OW', 'S', 'T', 'AO', 'R', 'AH', 'P', 'IH', 'N', 'DH', 'AH', 'HH', 'IH', 'L', 'Z', 'S', 'AH', 'M', 'B', 'ER', 'D', 'Z', 'F', 'L', 'AY', 'S', 'AW', 'F', 'AO', 'R', 'DH', 'AH', 'W', 'IH', 'N', 'T', 'ER', 'B', 'AH', 'T', 'AY', 'DH', 'EY', 'AH', 'N', 'W', 'AH', 'N', 'B', 'EY', 'S', 'AY', 'L', 'AO', 'L', 'Y', 'IH', 'R', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'K', 'IY', 'P', 'M', 'AY', 'M', 'IY', 'T', 'AA', 'N', 'DH', 'AH', 'G', 'R', 'AW', 'N', 'D', 'AY', 'L', 'AY', 'V', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'AH', 'N', 'D', 'W', 'IY', 'K', 'IY', 'P', 'AH', 'DH', 'ER', 'AH', 'IH', 'F', 'DH', 'EH', 'R', 'IH', 'Z', 'T', 'R', 'AH', 'B', 'AH', 'L', 'AY', 'L', 'EH', 'T', 'DH', 'EY', 'N', 'OW', 'W', 'EH', 'N', 'AY', 'G', 'IH', 'V', 'AH', 'M', 'AO', 'R', 'N', 'IH', 'NG', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'L', 'IH', 'S', 'AH', 'N', 'AH', 'N', 'D']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.13360323886639677
+
+--- Detailed Error Statistics ---
+Substitutions (S): 14
+Deletions (D): 12
+Insertions (I): 7
+Hits (H): 221
+Total Reference Phonemes: 247
+Verified PER: 0.13360323886639677
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AH
+N -> EY
+AE -> HH
+K -> AE
+F -> V
+EH -> AH
+UW -> AA
+T -> DH
+IH -> AH
+L -> B
+F -> M
+F -> AH
+M -> EY
+W -> M
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['L', 'AE', 'IY', 'B', 'TH', 'S', 'P', 'IY', 'CH', 'S', 'EY', 'EH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'Z', 'F', 'EY', 'S', 'AY', 'L']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 7
+Weighted Phoneme Error Rate (WPER): 0.13927125506072874
+Regular PER for comparison: 0.13360323886639677
+Additional penalty cost: 1.4000000000000001
+
+--- Score Calculation ---
+
+Audio duration: 169.35 seconds
+Word count in reference text: 87
+Score (WPER * duration / word_count): 0.271100

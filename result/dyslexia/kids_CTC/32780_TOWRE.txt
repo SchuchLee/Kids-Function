@@ -1,0 +1,65 @@
+
+=== Processing my_audio_3 ===
+audio_file: /data/lishuhe/dyslexia_enhanced/TOWRE/32780/segment1.wav/segment1.wav
+speaker: 32780_TOWRE
+Raw Model Transcription (IPA): ɡədɒɡɪnætɪnɪtsəbɪɡbiːdəduːbɒkswɔːʌnlʊkɪfnɒtkɒhɒtðɪshævsəmnæniːdɡɪvsætɡəʊdhiːɪɜstɒpmiːtbɛstðænspɛlkɒmstɒtɡɻɪnwɒtbɛtəɜlɜːnblækeɪniːvənwɛnθɪnŋðəfɻuːɻɒŋwɒʃtɻʌksstɑːzwɪntəbɪɡænfɔːɻɪsstɻiːtjsəɻɪstɻiːtʃæeɪnʃænsɪnstɛdfɑːməspɻɪŋpɻɛzɪdəntpiːtpjiːshjuːdʒhʌɡsɻɪwɪnəʊhjuːdʒ
+Ref Text: go dog in at am it so big be do box one look if not car hot this have some now need give sat good here shop meat best then spell come start green want better learn black train even went thing other fruit wrong watch truck stars winter begin forest street chance instead farmer spring present peace huge
+Ref Phonemes: ['G', 'OW', 'D', 'AO', 'G', 'IH', 'N', 'AE', 'T', 'AE', 'M', 'IH', 'T', 'S', 'OW', 'B', 'IH', 'G', 'B', 'IY', 'D', 'UW', 'B', 'AA', 'K', 'S', 'W', 'AH', 'N', 'L', 'UH', 'K', 'IH', 'F', 'N', 'AA', 'T', 'K', 'AA', 'R', 'HH', 'AA', 'T', 'DH', 'IH', 'S', 'HH', 'AE', 'V', 'S', 'AH', 'M', 'N', 'AW', 'N', 'IY', 'D', 'G', 'IH', 'V', 'S', 'AE', 'T', 'G', 'UH', 'D', 'HH', 'IY', 'R', 'SH', 'AA', 'P', 'M', 'IY', 'T', 'B', 'EH', 'S', 'T', 'DH', 'EH', 'N', 'S', 'P', 'EH', 'L', 'K', 'AH', 'M', 'S', 'T', 'AA', 'R', 'T', 'G', 'R', 'IY', 'N', 'W', 'AA', 'N', 'T', 'B', 'EH', 'T', 'ER', 'L', 'ER', 'N', 'B', 'L', 'AE', 'K', 'T', 'R', 'EY', 'N', 'IY', 'V', 'IH', 'N', 'W', 'EH', 'N', 'T', 'TH', 'IH', 'NG', 'AH', 'DH', 'ER', 'F', 'R', 'UW', 'T', 'R', 'AO', 'NG', 'W', 'AA', 'CH', 'T', 'R', 'AH', 'K', 'S', 'T', 'AA', 'R', 'Z', 'W', 'IH', 'N', 'T', 'ER', 'B', 'IH', 'G', 'IH', 'N', 'F', 'AO', 'R', 'AH', 'S', 'T', 'S', 'T', 'R', 'IY', 'T', 'CH', 'AE', 'N', 'S', 'IH', 'N', 'S', 'T', 'EH', 'D', 'F', 'AA', 'R', 'M', 'ER', 'S', 'P', 'R', 'IH', 'NG', 'P', 'R', 'EH', 'Z', 'AH', 'N', 'T', 'P', 'IY', 'S', 'HH', 'Y', 'UW', 'JH']
+Transcription: ['G', 'AH', 'D', 'AA', 'G', 'IH', 'N', 'AE', 'T', 'IH', 'N', 'IH', 'T', 'S', 'AH', 'B', 'IH', 'G', 'B', 'IY', 'D', 'AH', 'D', 'UW', 'B', 'AA', 'K', 'S', 'W', 'AO', 'AH', 'N', 'L', 'UH', 'K', 'IH', 'F', 'N', 'AA', 'T', 'K', 'AA', 'HH', 'AA', 'T', 'DH', 'IH', 'S', 'HH', 'AE', 'V', 'S', 'AH', 'M', 'N', 'AE', 'N', 'IY', 'D', 'G', 'IH', 'V', 'S', 'AE', 'T', 'G', 'AH', 'UH', 'D', 'HH', 'IY', 'IH', 'ER', 'S', 'T', 'AA', 'P', 'M', 'IY', 'T', 'B', 'EH', 'S', 'T', 'DH', 'AE', 'N', 'S', 'P', 'EH', 'L', 'K', 'AA', 'M', 'S', 'T', 'AA', 'T', 'G', 'R', 'IH', 'N', 'W', 'AA', 'T', 'B', 'EH', 'T', 'AH', 'ER', 'L', 'ER', 'N', 'B', 'L', 'AE', 'K', 'EY', 'IH', 'N', 'IY', 'V', 'AH', 'N', 'W', 'EH', 'N', 'TH', 'IH', 'N', 'NG', 'DH', 'AH', 'F', 'R', 'UW', 'R', 'AA', 'NG', 'W', 'AA', 'SH', 'T', 'R', 'AH', 'K', 'S', 'S', 'T', 'AA', 'Z', 'W', 'IH', 'N', 'T', 'AH', 'B', 'IH', 'G', 'AE', 'N', 'F', 'AO', 'R', 'IH', 'S', 'S', 'T', 'R', 'IY', 'T', 'Y', 'S', 'AH', 'R', 'IH', 'S', 'T', 'R', 'IY', 'T', 'SH', 'AE', 'EY', 'IH', 'N', 'SH', 'AE', 'N', 'S', 'IH', 'N', 'S', 'T', 'EH', 'D', 'F', 'AA', 'M', 'AH', 'S', 'P', 'R', 'IH', 'NG', 'P', 'R', 'EH', 'Z', 'IH', 'D', 'AH', 'N', 'T', 'P', 'IY', 'T', 'P', 'Y', 'IY', 'S', 'HH', 'Y', 'UW', 'D', 'ZH', 'HH', 'AH', 'G', 'S', 'R', 'IH', 'W', 'IH', 'N', 'AH', 'UH', 'HH', 'Y', 'UW', 'D', 'ZH']
+
+Phoneme Error Rate (PER): 0.3804878048780488
+
+--- Detailed Error Statistics ---
+Substitutions (S): 23
+Deletions (D): 9
+Insertions (I): 46
+Hits (H): 173
+Total Reference Phonemes: 205
+Verified PER: 0.3804878048780488
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+OW -> AH
+AO -> AA
+AE -> IH
+M -> N
+OW -> AH
+AW -> AE
+R -> S
+SH -> T
+EH -> AE
+AH -> AA
+IY -> IH
+R -> EY
+EY -> IH
+IH -> AH
+NG -> N
+AH -> NG
+ER -> AH
+AO -> AA
+CH -> SH
+ER -> AH
+IH -> AE
+AH -> S
+CH -> SH
+ER -> AH
+JH -> ZH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['R', 'R', 'N', 'T', 'T', 'T', 'R', 'R']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['D', 'AH', 'AO', 'AH', 'IH', 'ER', 'AH', 'S', 'IH', 'T', 'R', 'IY', 'Y', 'S', 'AH', 'R', 'IH', 'SH', 'AE', 'EY', 'IH', 'N', 'IH', 'D', 'T', 'P', 'IY', 'Y', 'S', 'HH', 'Y', 'UW', 'D', 'ZH', 'HH', 'AH', 'G', 'R', 'IH', 'W', 'IH', 'N', 'AH', 'UH', 'D']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 19
+Weighted Phoneme Error Rate (WPER): 0.3990243902439024
+Regular PER for comparison: 0.3804878048780488
+Additional penalty cost: 3.8000000000000003
+
+--- Score Calculation ---
+
+Audio duration: 51.95 seconds
+Word count in reference text: 59
+Score (WPER * duration / word_count): 0.351319

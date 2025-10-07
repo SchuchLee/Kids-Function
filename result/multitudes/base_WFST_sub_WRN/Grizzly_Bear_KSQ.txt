@@ -1,0 +1,112 @@
+
+=== Processing my_audio_19 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSQ_ORF_Grizzly_Bear_030524.wav
+speaker: Grizzly_Bear_KSQ
+Sample rate: 44100
+ref_text: ﻿I am a grizzly bear, the state animal of California. I am called grizzly for the silver tips of my fur. When I stand, I am eight feet tall! Nobody bothers me!
+logits shape: torch.Size([1, 10918, 272])
+2.4.1+cu121
+Word ﻿i not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'EY', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY']
+Transcription: ['AH', 'AE', 'M', 'EY', 'K', 'S', 'L', 'IY', 'Z', 'L', 'T', 'AH', 'AH', 'AH', 'T', 'AE', 'AE', 'Z', 'B', 'EH', 'AH', 'T', 'T', 'T', 'S', 'S', 'T', 'T', 'T', 'AH', 'EY', 'EY', 'AH', 'IY', 'AH', 'M', 'S', 'M', 'AH', 'AH', 'L', 'S', 'AH', 'P', 'AH', 'F', 'AO', 'M', 'S', 'S', 'AH', 'W', 'N', 'N', 'AH', 'AH', 'D', 'R', 'D', 'S', 'T', 'IH', 'P', 'AH', 'P', 'AH', 'S', 'M', 'D', 'AH', 'P', 'M', 'V', 'AH', 'T', 'IH', 'S', 'T', 'K', 'AO', 'Z', 'AH', 'L', 'W', 'L', 'AH', 'S', 'T', 'S', 'T', 'AH', 'M', 'T', 'T', 'AH', 'S', 'S', 'AH', 'T', 'AH', 'EH', 'S', 'T', 'S', 'S', 'AH', 'W', 'N', 'S', 'N', 'S', 'S', 'AH', 'V', 'AH', 'N', 'S', 'S', 'Z', 'K', 'S', 'Z', 'M', 'AE', 'S', 'S', 'Z', 'AH', 'N', 'M', 'AH', 'N', 'AH', 'W', 'AH', 'T', 'L', 'M', 'T', 'IH', 'S', 'AH', 'M', 'AE', 'N', 'Z', 'AH', 'K', 'L', 'S', 'S', 'T', 'AH', 'T', 'AH', 'M', 'AH', 'AH', 'M', 'AH', 'S', 'AH', 'T', 'D', 'AH', 'AH', 'N', 'N', 'V', 'S', 'L', 'AH', 'AO', 'AH', 'V', 'AH', 'S', 'S', 'T', 'M', 'EY']
+Dysfluency: ['æ', 'm', 'ə', 'ɡ', 'r', 'ɪ', 'z', 'l', 'i', 'b', 'ɛ', 'r', 'ð', 'ə', 's', 't', 'e', 't', 'æ', 'n', 'ə', 'm', 'ə', 'l', 'ə', 'v', 'k', 'æ', 'l', 'ə', 'f', 'ɔ', 'r', 'n', 'e', 'ə', 'aɪ', 'æ', 'm', 'k', 'ɔ', 'l', 'd', 'ɡ', 'r', 'ɪ', 'z', 'l', 'i', 'f', 'ɔ', 'r', 'ð', 'ə', 's', 'ɪ', 'l', 'v', 'ɚ', 't', 'ɪ', 'p', 's', 'ə', 'v', 'm', 'aɪ', 'f', 'ɚ', 'w', 'ɛ', 'n', 'aɪ', 's', 't', 'æ', 'n', 'd', 'aɪ', 'æ', 'm', 'e', 't', 'f', 'i', 't', 't', 'ɔ', 'l', 'n', 'o', 'b', 'a', 'd', 'i', 'b', 'a', 'ð', 'ɚ', 'z', 'm', 'i']
+Repetition: ['L', 'AH', 'AH', 'T', 'AE', 'AE', 'Z', 'AH', 'T', 'T', 'T', 'S', 'S', 'T', 'T', 'T', 'AH', 'EY', 'AH', 'M', 'AH', 'AH', 'S', 'AH', 'AH', 'AH', 'AH', 'AH', 'S', 'P', 'AH', 'P', 'AH', 'S', 'M', 'D', 'AH', 'P', 'M', 'AH', 'T', 'IH', 'S', 'T', 'AH', 'L', 'W', 'L', 'AH', 'S', 'T', 'S', 'AH', 'M', 'T', 'T', 'AH', 'S', 'S', 'AH', 'T', 'AH', 'S', 'T', 'S', 'S', 'AH', 'W', 'N', 'S', 'N', 'S', 'S', 'AH', 'AH', 'N', 'S', 'S', 'Z', 'K', 'S', 'Z', 'M', 'S', 'S', 'Z', 'AH', 'N', 'M', 'AH', 'N', 'AH', 'W', 'AH', 'T', 'L', 'M', 'T', 'IH', 'S', 'M', 'N', 'Z', 'AH', 'K', 'S', 'S', 'T', 'AH', 'T', 'AH', 'M', 'AH', 'AH', 'M', 'AH', 'S', 'AH', 'T', 'D', 'AH', 'AH', 'N', 'N', 'V', 'S', 'AH', 'AO', 'AH', 'V', 'AH', 'S', 'S', 'T']
+
+Phoneme Error Rate (PER): 1.4215686274509804
+
+--- Detailed Error Statistics ---
+Substitutions (S): 66
+Deletions (D): 0
+Insertions (I): 79
+Hits (H): 36
+Total Reference Phonemes: 102
+Verified PER: 1.4215686274509804
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AH -> K
+G -> S
+R -> L
+IH -> IY
+IY -> Z
+R -> T
+DH -> T
+AH -> S
+T -> EY
+AE -> AH
+N -> IY
+V -> AH
+K -> W
+AE -> N
+L -> N
+F -> AH
+AO -> D
+N -> AH
+EY -> P
+AY -> AH
+AE -> P
+D -> W
+G -> L
+R -> AH
+IH -> S
+Z -> T
+L -> S
+IY -> T
+F -> AH
+AO -> M
+R -> T
+DH -> T
+IH -> T
+L -> AH
+V -> EH
+ER -> S
+IH -> N
+P -> S
+AY -> AH
+F -> N
+ER -> AH
+EH -> M
+N -> T
+AY -> IH
+T -> M
+D -> AH
+AY -> T
+AE -> AH
+EY -> M
+T -> AH
+F -> S
+IY -> AH
+T -> AH
+AO -> AH
+L -> N
+OW -> S
+B -> L
+AA -> AH
+D -> AO
+IY -> AH
+B -> V
+AA -> AH
+DH -> S
+ER -> S
+Z -> T
+IY -> EY
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AH', 'EY', 'T', 'AH', 'AH', 'AH', 'T', 'AE', 'AE', 'AH', 'T', 'T', 'T', 'AH', 'M', 'S', 'AH', 'S', 'AH', 'P', 'F', 'AO', 'M', 'S', 'S', 'D', 'S', 'T', 'IH', 'P', 'S', 'M', 'D', 'V', 'AH', 'T', 'IH', 'S', 'T', 'Z', 'AH', 'S', 'AH', 'S', 'S', 'AH', 'W', 'N', 'S', 'AH', 'N', 'S', 'S', 'Z', 'K', 'S', 'Z', 'M', 'AE', 'S', 'S', 'Z', 'AH', 'N', 'AH', 'T', 'L', 'AH', 'Z', 'AH', 'K', 'L', 'S', 'S', 'T', 'AH', 'AH', 'D', 'V']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 65
+Weighted Phoneme Error Rate (WPER): 1.5490196078431373
+Regular PER for comparison: 1.4215686274509804
+Additional penalty cost: 13.0
+
+--- Score Calculation ---
+
+Audio duration: 218.38 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 10.570991

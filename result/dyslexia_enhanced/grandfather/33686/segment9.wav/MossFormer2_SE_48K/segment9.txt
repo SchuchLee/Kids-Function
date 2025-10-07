@@ -1,0 +1,18 @@
+Processing file: /data/lishuhe/dyslexia_enhanced/grandfather/33686/segment9.wav/MossFormer2_SE_48K/segment9.wav
+Sample rate: 32000
+Input audio has 2 channels. Converting to mono by averaging channels.
+logits shape: torch.Size([1, 192, 272])
+torch.Size([192, 272])
+Error processing file /data/lishuhe/dyslexia_enhanced/grandfather/33686/segment9.wav/MossFormer2_SE_48K/segment9.wav: 
+    Some bad things happened. Please read the above error messages and stack
+    trace. If you are using Python, the following command may be helpful:
+
+      gdb --args python /path/to/your/code.py
+
+    (You can use `gdb` to debug the code. Please consider compiling
+    a debug version of k2.).
+
+    If you are unable to fix it, please open an issue at:
+
+      https://github.com/k2-fsa/k2/issues/new
+    

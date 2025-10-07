@@ -1,0 +1,107 @@
+
+=== Processing my_audio_3 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJU_ORF_Banana_Slug_030424.wav
+speaker: Banana_Slug_EJU
+Sample rate: 44100
+ref_text: ﻿I am a banana slug! I live in the redwood forests. I like living where it is cool, wet, and dark. It is easy to see why I am called a banana slug. I am yellow and long like a banana. But I am so much more than a slug. I have an important job in the forest. I eat dead things and turn them into food for plants.
+logits shape: torch.Size([1, 8966, 272])
+2.4.1+cu121
+Word ﻿i not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AE', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'R', 'EH', 'D', 'W', 'UH', 'D', 'F', 'AO', 'R', 'AH', 'S', 'T', 'S', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'V', 'IH', 'NG', 'W', 'EH', 'R', 'IH', 'T', 'IH', 'Z', 'K', 'UW', 'L', 'W', 'EH', 'T', 'AH', 'N', 'D', 'D', 'AA', 'R', 'K', 'IH', 'T', 'IH', 'Z', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'IY', 'W', 'AY', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'AE', 'M', 'EY', 'EH', 'L', 'OW', 'AH', 'N', 'D', 'L', 'AO', 'NG', 'L', 'AY', 'K', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'S', 'OW', 'M', 'AH', 'SH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'IH', 'M', 'P', 'AO', 'R', 'T', 'AH', 'N', 'T', 'ZH', 'AA', 'B', 'IH', 'N', 'DH', 'AH', 'F', 'AO', 'R', 'AH', 'S', 'T', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AH', 'N', 'D', 'T', 'ER', 'N', 'DH', 'EH', 'M', 'IH', 'N', 'T', 'UW', 'F', 'UW', 'D', 'F', 'AO', 'R', 'P', 'L', 'AE', 'N', 'T', 'S']
+Transcription: ['AH', 'AY', 'AE', 'IH', 'B', 'B', 'N', 'N', 'AH', 'S', 'S', 'L', 'AH', 'AY', 'L', 'Z', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'D', 'W', 'UH', 'V', 'AH', 'L', 'AY', 'K', 'L', 'L', 'IH', 'N', 'K', 'W', 'EH', 'IH', 'T', 'IH', 'Z', 'K', 'K', 'K', 'L', 'W', 'EH', 'W', 'EH', 'T', 'IH', 'N', 'D', 'T', 'AH', 'K', 'IH', 'T', 'IH', 'Z', 'IH', 'Z', 'IH', 'T', 'AH', 'S', 'IY', 'V', 'D', 'AH', 'W', 'W', 'AY', 'AE', 'N', 'AH', 'K', 'AH', 'B', 'AH', 'L', 'M', 'AH', 'L', 'AY', 'EH', 'M', 'IH', 'L', 'AH', 'EH', 'N', 'D', 'W', 'L', 'AH', 'G', 'AH', 'EY', 'B', 'AH', 'N', 'M', 'B', 'N', 'N', 'AH', 'B', 'AH', 'T', 'IH', 'S', 'AH', 'M', 'AH', 'SH', 'M', 'AH', 'EH', 'M', 'IH', 'S', 'L', 'AH', 'G', 'HH', 'AE', 'IH', 'M', 'N', 'AH', 'AE', 'N', 'P', 'T', 'AH', 'ZH', 'D', 'IH', 'N', 'AH', 'F', 'AO', 'IH', 'S', 'AY', 'IH', 'D', 'D', 'T', 'TH', 'IH', 'N', 'Z', 'IH', 'N', 'D', 'T', 'AH', 'N', 'DH', 'AE', 'IH', 'N', 'T', 'AH', 'IH', 'T', 'F', 'IH', 'D', 'S', 'AH', 'L', 'AE']
+Dysfluency: ['æ', 'm', 'ə', 'b', 'ə', 'n', 'æ', 'n', 'ə', 's', 'l', 'ə', 'ɡ', 'aɪ', 'l', 'aɪ', 'v', 'ɪ', 'n', 'ð', 'ə', 'r', 'ɛ', 'd', 'w', 'ʊ', 'd', 'f', 'ɔ', 'r', 'ə', 's', 't', 's', 'aɪ', 'l', 'aɪ', 'k', 'l', 'ɪ', 'v', 'ɪ', 'ŋ', 'w', 'ɛ', 'r', 'ɪ', 't', 'ɪ', 'z', 'k', 'u', 'l', 'w', 'ɛ', 't', 'ə', 'n', 'd', 'd', 'a', 'r', 'k', 'ɪ', 't', 'ɪ', 'z', 'i', 'z', 'i', 't', 'u', 's', 'i', 'w', 'aɪ', 'aɪ', 'æ', 'm', 'k', 'ɔ', 'l', 'd', 'ə', 'b', 'ə', 'n', 'æ', 'n', 'ə', 's', 'l', 'ə', 'ɡ', 'aɪ', 'æ', 'm', 'e', 'ɛ', 'l', 'o', 'ə', 'n', 'd', 'l', 'ɔ', 'ŋ', 'l', 'aɪ', 'k', 'ə', 'b', 'ə', 'n', 'æ', 'n', 'ə', 'b', 'ə', 't', 'aɪ', 'æ', 'm', 's', 'o', 'm', 'ə', 'ʃ', 'm', 'ɔ', 'r', 'ð', 'æ', 'n', 'ə', 's', 'l', 'ə', 'ɡ', 'aɪ', 'h', 'æ', 'v', 'æ', 'n', 'ɪ', 'm', 'p', 'ɔ', 'r', 't', 'ə', 'n', 't', 'ʒ', 'a', 'b', 'ɪ', 'n', 'ð', 'ə', 'f', 'ɔ', 'r', 'ə', 's', 't', 'aɪ', 'i', 't', 'd', 'ɛ', 'd', 'θ', 'ɪ', 'ŋ', 'z', 'ə', 'n', 'd', 't', 'ɚ', 'n', 'ð', 'ɛ', 'm', 'ɪ', 'n', 't', 'u', 'f', 'u', 'd', 'f', 'ɔ', 'r', 'p', 'l', 'æ', 'n', 't', 's']
+Repetition: ['N', 'AH', 'AH', 'L', 'IH', 'N', 'W', 'EH', 'K', 'L', 'W', 'EH', 'W', 'EH', 'D', 'T', 'K', 'IH', 'Z', 'Z', 'IH', 'T', 'AH', 'S', 'AH', 'W', 'N', 'AH', 'K', 'AH', 'B', 'L', 'AY', 'M', 'IH', 'L', 'EH', 'N', 'D', 'W', 'AH', 'B', 'N', 'N', 'B', 'AH', 'M', 'M', 'AH', 'IH', 'S', 'AH', 'AE', 'N', 'AH', 'IH', 'S', 'IH', 'IH', 'IH', 'D', 'T', 'AH', 'IH', 'N', 'T', 'IH', 'T', 'F', 'D', 'AH']
+
+Phoneme Error Rate (PER): 0.5445544554455446
+
+--- Detailed Error Statistics ---
+Substitutions (S): 49
+Deletions (D): 44
+Insertions (I): 17
+Hits (H): 109
+Total Reference Phonemes: 202
+Verified PER: 0.5445544554455446
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AY
+M -> AE
+AH -> IH
+AH -> B
+V -> Z
+R -> W
+R -> V
+IH -> L
+V -> IH
+IH -> N
+NG -> K
+UW -> K
+AH -> IH
+AA -> T
+R -> AH
+IY -> IH
+IY -> IH
+UW -> AH
+AY -> W
+AO -> N
+L -> AH
+D -> K
+AE -> L
+N -> M
+AE -> EH
+EH -> IH
+OW -> AH
+AH -> EH
+NG -> W
+AY -> AH
+K -> G
+AE -> N
+M -> IH
+OW -> AH
+DH -> AH
+AE -> EH
+N -> M
+AH -> IH
+V -> IH
+AE -> M
+M -> AH
+P -> AE
+AO -> N
+R -> P
+B -> D
+AH -> IH
+T -> IH
+EH -> D
+D -> T
+NG -> N
+AH -> IH
+ER -> AH
+M -> AE
+UW -> AH
+F -> IH
+UW -> T
+D -> F
+F -> IH
+AO -> D
+R -> S
+P -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AE', 'G', 'AY', 'D', 'F', 'AO', 'S', 'T', 'S', 'AY', 'R', 'D', 'M', 'K', 'N', 'S', 'AH', 'G', 'EY', 'L', 'AO', 'AY', 'AE', 'AO', 'R', 'AY', 'IH', 'N', 'T', 'AA', 'DH', 'R', 'T', 'IY', 'EH', 'N', 'T', 'S']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AH', 'S', 'K', 'W', 'EH', 'V', 'D', 'AH', 'EY', 'M', 'B']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 27
+Weighted Phoneme Error Rate (WPER): 0.5712871287128714
+Regular PER for comparison: 0.5445544554455446
+Additional penalty cost: 5.4
+
+--- Score Calculation ---
+
+Audio duration: 179.33 seconds
+Word count in reference text: 69
+Score (WPER * duration / word_count): 1.484758

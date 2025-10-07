@@ -1,0 +1,104 @@
+
+=== Processing my_audio_24 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_OUW_ORF_Great_White_Shark_043024.wav
+speaker: Great_White_Shark_OUW
+Raw Model Transcription (IPA): mæɻeɪtwaɪθʃðeɪɒeɪlɒvɪɒɒmɪɒzɪmaɪbeɪθwɪθɒdæɪneɪtɪnɒldvɒzhæɡɻeɪtsəsɒɪsæhæɻeɪɒnɒzæɻtsliːməæmæɪnɒθɒɻɒmɒhzəkəsəmsɪzɪmzθɒnɒwsəʊmɪzɒjɒɡɪsθ
+Ref Text: I am a great white shark. They call me great white because of my size and my big white belly. But I am great in a lot of ways. I have a great sense of smell. I have great teeth and I am a great swimmer! I am also a great hunter. I have an extra sense that humans don't have. When something is hiding from me, I can feel its heart beat
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'G', 'R', 'EY', 'T', 'IH', 'N', 'AH', 'L', 'AA', 'T', 'AH', 'V', 'W', 'EY', 'Z', 'AY', 'HH', 'AE', 'V', 'AH', 'G', 'R', 'EY', 'T', 'S', 'EH', 'N', 'S', 'AH', 'V', 'S', 'M', 'EH', 'L', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'EY', 'T', 'T', 'IY', 'TH', 'AH', 'N', 'D', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'S', 'W', 'IH', 'M', 'ER', 'AY', 'AE', 'M', 'AO', 'L', 'S', 'OW', 'AH', 'G', 'R', 'EY', 'T', 'HH', 'AH', 'N', 'T', 'ER', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'EH', 'K', 'S', 'T', 'R', 'AH', 'S', 'EH', 'N', 'S', 'DH', 'AE', 'T', 'HH', 'Y', 'UW', 'M', 'AH', 'N', 'Z', 'D', 'OW', 'N', 'T', 'HH', 'AE', 'V', 'W', 'EH', 'N', 'S', 'AH', 'M', 'TH', 'IH', 'NG', 'IH', 'Z', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'AY', 'K', 'AE', 'N', 'F', 'IY', 'L', 'IH', 'T', 'S', 'HH', 'AA', 'R', 'T', 'B', 'IY', 'T']
+Transcription: ['M', 'AE', 'R', 'EY', 'IH', 'T', 'W', 'AY', 'TH', 'SH', 'DH', 'EY', 'IH', 'AA', 'EY', 'IH', 'L', 'AA', 'V', 'IH', 'AA', 'AA', 'M', 'IH', 'AA', 'Z', 'IH', 'M', 'AY', 'B', 'EY', 'IH', 'TH', 'W', 'IH', 'TH', 'AA', 'D', 'AE', 'IH', 'N', 'EY', 'IH', 'T', 'IH', 'N', 'AA', 'L', 'D', 'V', 'AA', 'Z', 'HH', 'AE', 'G', 'R', 'EY', 'IH', 'T', 'S', 'AH', 'S', 'AA', 'IH', 'S', 'AE', 'HH', 'AE', 'R', 'EY', 'IH', 'AA', 'N', 'AA', 'Z', 'AE', 'R', 'T', 'S', 'L', 'IY', 'M', 'AH', 'AE', 'M', 'AE', 'IH', 'N', 'AA', 'TH', 'AA', 'R', 'AA', 'M', 'AA', 'HH', 'Z', 'AH', 'K', 'AH', 'S', 'AH', 'M', 'S', 'IH', 'Z', 'IH', 'M', 'Z', 'TH', 'AA', 'N', 'AA', 'W', 'S', 'AH', 'UH', 'M', 'IH', 'Z', 'AA', 'Y', 'AA', 'G', 'IH', 'S', 'TH']
+
+Phoneme Error Rate (PER): 0.7216981132075472
+
+--- Detailed Error Statistics ---
+Substitutions (S): 60
+Deletions (D): 89
+Insertions (I): 4
+Hits (H): 63
+Total Reference Phonemes: 212
+Verified PER: 0.7216981132075472
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+G -> AE
+T -> TH
+G -> IH
+R -> AA
+W -> IH
+AY -> L
+T -> AA
+B -> V
+AH -> AA
+V -> AA
+S -> IH
+AY -> AA
+D -> IH
+G -> TH
+B -> IH
+AH -> TH
+T -> AA
+AY -> D
+M -> IH
+G -> N
+R -> EY
+EY -> IH
+T -> L
+AH -> D
+EY -> AA
+EH -> IH
+N -> T
+M -> AA
+EH -> IH
+L -> S
+AY -> AE
+TH -> IH
+AH -> AA
+D -> AA
+AY -> Z
+W -> L
+IH -> IY
+AY -> AH
+AO -> AE
+L -> IH
+S -> N
+OW -> AA
+AH -> TH
+G -> AA
+T -> AA
+ER -> M
+AY -> AA
+N -> Z
+EH -> AH
+EH -> AH
+N -> M
+HH -> IH
+Y -> Z
+UW -> IH
+D -> TH
+OW -> AA
+V -> AA
+IH -> UH
+NG -> M
+N -> AA
+F -> Y
+IY -> AA
+L -> G
+T -> TH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AY', 'AE', 'AH', 'AA', 'R', 'K', 'K', 'AO', 'L', 'M', 'IY', 'T', 'K', 'AO', 'Z', 'AY', 'AH', 'N', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'AH', 'L', 'W', 'AY', 'V', 'AH', 'T', 'S', 'V', 'V', 'G', 'T', 'T', 'IY', 'M', 'AH', 'G', 'EY', 'ER', 'EY', 'T', 'HH', 'AH', 'N', 'AE', 'V', 'AE', 'S', 'T', 'R', 'DH', 'AE', 'T', 'AH', 'N', 'T', 'HH', 'AE', 'EH', 'N', 'M', 'TH', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'AY', 'K', 'AE', 'T', 'HH', 'AA', 'R', 'T', 'B', 'IY']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['IH', 'EY']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 33
+Weighted Phoneme Error Rate (WPER): 0.7528301886792452
+Regular PER for comparison: 0.7216981132075472
+Additional penalty cost: 6.6000000000000005
+
+--- Score Calculation ---
+
+Audio duration: 122.81 seconds
+Word count in reference text: 73
+Score (WPER * duration / word_count): 1.266545

@@ -1,0 +1,81 @@
+
+=== Processing my_audio_15 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EKT_ORF_Sea_Lion_030524.wav
+speaker: Sea_Lion_EKT
+device: cuda:2
+Raw Model Transcription (IPA): aɪæməsiməjukænθifaɪnmiəraʊndætðəbifaɪɪnspɛndsoməʃtaɪmɪnðəsənðætmaɪθɪtraɪɡɪnɡoldənɪnmaɪɪnmaɪəaɪæməsoomaɪmaɪəndaɪləvtukwaɪwɪðmaɪɪnθɪŋzjukænwirɛdrɛdəbrɪŋɪŋætəðɚɔldelɔŋfrəmɚfrɛndaɪəwaɪsəmkotspipəlθɪŋkaɪəməsilbətwiarvɛriɪdɪfɚənt
+Ref Text: ﻿I am a sea lion! You can find me hanging around at the beach. I spend so much time in the sun that my fur turns golden. I am a social mammal, and I love to play with my friends. You can hear us barking at each other all day long. From far away, some people think I am a seal. But we are very different.
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'S', 'IY', 'L', 'AY', 'AH', 'N', 'Y', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'HH', 'AE', 'NG', 'IH', 'NG', 'ER', 'AW', 'N', 'D', 'AE', 'T', 'DH', 'AH', 'B', 'IY', 'CH', 'AY', 'S', 'P', 'EH', 'N', 'D', 'S', 'OW', 'M', 'AH', 'CH', 'T', 'AY', 'M', 'IH', 'N', 'DH', 'AH', 'S', 'AH', 'N', 'DH', 'AE', 'T', 'M', 'AY', 'F', 'ER', 'T', 'ER', 'N', 'Z', 'G', 'OW', 'L', 'D', 'AH', 'N', 'AY', 'AE', 'M', 'AH', 'S', 'OW', 'SH', 'AH', 'L', 'M', 'AE', 'M', 'AH', 'L', 'AH', 'N', 'D', 'AY', 'L', 'AH', 'V', 'T', 'UW', 'P', 'L', 'EY', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'Y', 'UW', 'K', 'AE', 'N', 'HH', 'IY', 'R', 'AH', 'S', 'B', 'AA', 'R', 'K', 'IH', 'NG', 'AE', 'T', 'IY', 'CH', 'AH', 'DH', 'ER', 'AO', 'L', 'D', 'EY', 'L', 'AO', 'NG', 'F', 'R', 'AH', 'M', 'F', 'AA', 'R', 'AH', 'W', 'EY', 'S', 'AH', 'M', 'P', 'IY', 'P', 'AH', 'L', 'TH', 'IH', 'NG', 'K', 'AY', 'AE', 'M', 'AH', 'S', 'IY', 'L', 'B', 'AH', 'T', 'W', 'IY', 'AA', 'R', 'V', 'EH', 'R', 'IY', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T']
+Transcription: ['AY', 'AE', 'M', 'AH', 'S', 'IY', 'M', 'AH', 'Y', 'UW', 'K', 'AE', 'N', 'TH', 'IY', 'F', 'AY', 'N', 'M', 'IY', 'AH', 'R', 'AW', 'N', 'D', 'AE', 'T', 'DH', 'AH', 'B', 'IY', 'F', 'AY', 'IH', 'N', 'S', 'P', 'EH', 'N', 'D', 'S', 'OW', 'M', 'AH', 'SH', 'T', 'AY', 'M', 'IH', 'N', 'DH', 'AH', 'S', 'AH', 'N', 'DH', 'AE', 'T', 'M', 'AY', 'TH', 'IH', 'T', 'R', 'AY', 'G', 'IH', 'N', 'G', 'OW', 'L', 'D', 'AH', 'N', 'IH', 'N', 'M', 'AY', 'IH', 'N', 'M', 'AY', 'AH', 'AY', 'AE', 'M', 'AH', 'S', 'OW', 'OW', 'M', 'AY', 'M', 'AY', 'AH', 'N', 'D', 'AY', 'L', 'AH', 'V', 'T', 'UW', 'K', 'W', 'AY', 'W', 'IH', 'DH', 'M', 'AY', 'IH', 'N', 'TH', 'IH', 'NG', 'Z', 'Y', 'UW', 'K', 'AE', 'N', 'W', 'IY', 'R', 'EH', 'D', 'R', 'EH', 'D', 'AH', 'B', 'R', 'IH', 'NG', 'IH', 'NG', 'AE', 'T', 'AH', 'DH', 'ER', 'AO', 'L', 'D', 'EY', 'L', 'AO', 'NG', 'F', 'R', 'AH', 'M', 'ER', 'F', 'R', 'EH', 'N', 'D', 'AY', 'AH', 'W', 'AY', 'S', 'AH', 'M', 'K', 'OW', 'T', 'S', 'P', 'IY', 'P', 'AH', 'L', 'TH', 'IH', 'NG', 'K', 'AY', 'AH', 'M', 'AH', 'S', 'IY', 'L', 'B', 'AH', 'T', 'W', 'IY', 'AA', 'R', 'V', 'EH', 'R', 'IY', 'IH', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.3829787234042553
+
+--- Detailed Error Statistics ---
+Substitutions (S): 27
+Deletions (D): 14
+Insertions (I): 31
+Hits (H): 147
+Total Reference Phonemes: 188
+Verified PER: 0.3829787234042553
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AY -> M
+NG -> AH
+ER -> R
+CH -> F
+CH -> SH
+F -> TH
+ER -> IH
+ER -> G
+N -> IH
+Z -> N
+AE -> N
+S -> AY
+OW -> AE
+SH -> M
+L -> S
+M -> OW
+AE -> OW
+AH -> M
+L -> AY
+P -> K
+L -> W
+EY -> AY
+F -> IH
+R -> N
+EH -> TH
+N -> IH
+D -> NG
+HH -> W
+AH -> D
+S -> AH
+AA -> R
+R -> IH
+K -> NG
+AA -> D
+R -> AY
+EY -> AY
+AE -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['L', 'N', 'D', 'HH', 'AE', 'NG', 'IH', 'IY', 'CH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'TH', 'IY', 'IH', 'N', 'R', 'AY', 'N', 'IH', 'M', 'IH', 'AY', 'AY', 'R', 'EH', 'D', 'EH', 'ER', 'R', 'EH', 'N', 'K', 'OW', 'T', 'S', 'IH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 13
+Weighted Phoneme Error Rate (WPER): 0.39680851063829786
+Regular PER for comparison: 0.3829787234042553
+Additional penalty cost: 2.6
+
+--- Score Calculation ---
+
+Audio duration: 187.38 seconds
+Word count in reference text: 66
+Score (WPER * duration / word_count): 1.126556

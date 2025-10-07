@@ -1,0 +1,122 @@
+
+=== Processing my_audio_14 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/BAN_Voice_Recordings/A00_HIK_ORF_Banana_Slug_050824.wav
+speaker: Banana_Slug_HIK
+device: cuda:3
+Raw Model Transcription (IPA): aɪməbənænɪsəlɪvɪndvɑːɻɛdwʊdfɔːɜəsaɪlaɪklɪvɪnweɪɪɪzkuːfɔːwæɪndɒkɪtɪziːvɻɪtəsiːwaɪaɪæmkɔːldəeɪbənænəfɒbɪaɪmjæmlɒŋaɪlaɪkeɪbənænəzbʌtaɪeɪmsəʊmʌʃmɔːɜðænəslɒɡaɪhævmɔːɜɪmpɔːtəntdʒɒbɪnθɪhɔːstaɪiːtdɛdθɪŋzændtɜːnðɛmɪntuːfuːdfɔːplɪzaɪtuːsiːdzændspɻɛdɡɒməɻaɪndaɪɒlsəʊiːtklænzðækəmpliːtwɪtɻiːzændhɛlpðɒmɡɜːtɒɪtɪzəbɪɡdʒɒbbætaɪhævvəbɪɡmnæfændtwɛntɪktɪkænjuːbɪliːvɪtkwaɪətlɪɡiːkkɒmætlɔːaɪdæəlɒŋðɪlɒəlɒŋθɪfɔːsfɔːɜæsɪksnəænəkɒpɪnɪzpəmɪnɪt
+Ref Text: I am a banana slug! I live in the redwood forests. I like living where it is cool, wet, and dark. It is easy to see why I am called a banana slug. I am yellow and long like a banana. But I am so much more than a slug. I have an important job in the forest. I eat dead things and turn them into food for plants. I chew seeds and spread them around. I also eat plants that compete with trees and help them grow tall. It is a big job, but I have a big mouth and twenty thousand teeth! Can you believe it? I eat quietly all night long. I glide along the forest floor at six and a half inches per minute. 
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'R', 'EH', 'D', 'W', 'UH', 'D', 'F', 'AO', 'R', 'AH', 'S', 'T', 'S', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'V', 'IH', 'NG', 'W', 'EH', 'R', 'IH', 'T', 'IH', 'Z', 'K', 'UW', 'L', 'W', 'EH', 'T', 'AH', 'N', 'D', 'D', 'AA', 'R', 'K', 'IH', 'T', 'IH', 'Z', 'IY', 'Z', 'IY', 'T', 'UW', 'S', 'IY', 'W', 'AY', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'AE', 'M', 'Y', 'EH', 'L', 'OW', 'AH', 'N', 'D', 'L', 'AO', 'NG', 'L', 'AY', 'K', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'S', 'OW', 'M', 'AH', 'CH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'AH', 'S', 'L', 'AH', 'G', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'IH', 'M', 'P', 'AO', 'R', 'T', 'AH', 'N', 'T', 'JH', 'AA', 'B', 'IH', 'N', 'DH', 'AH', 'F', 'AO', 'R', 'AH', 'S', 'T', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AH', 'N', 'D', 'T', 'ER', 'N', 'DH', 'EH', 'M', 'IH', 'N', 'T', 'UW', 'F', 'UW', 'D', 'F', 'AO', 'R', 'P', 'L', 'AE', 'N', 'T', 'S', 'AY', 'CH', 'UW', 'S', 'IY', 'D', 'Z', 'AH', 'N', 'D', 'S', 'P', 'R', 'EH', 'D', 'DH', 'EH', 'M', 'ER', 'AW', 'N', 'D', 'AY', 'AO', 'L', 'S', 'OW', 'IY', 'T', 'P', 'L', 'AE', 'N', 'T', 'S', 'DH', 'AE', 'T', 'K', 'AH', 'M', 'P', 'IY', 'T', 'W', 'IH', 'DH', 'T', 'R', 'IY', 'Z', 'AH', 'N', 'D', 'HH', 'EH', 'L', 'P', 'DH', 'EH', 'M', 'G', 'R', 'OW', 'T', 'AO', 'L', 'IH', 'T', 'IH', 'Z', 'AH', 'B', 'IH', 'G', 'JH', 'AA', 'B', 'B', 'AH', 'T', 'AY', 'HH', 'AE', 'V', 'AH', 'B', 'IH', 'G', 'M', 'AW', 'TH', 'AH', 'N', 'D', 'T', 'W', 'EH', 'N', 'T', 'IY', 'TH', 'AW', 'Z', 'AH', 'N', 'D', 'T', 'IY', 'TH', 'K', 'AE', 'N', 'Y', 'UW', 'B', 'IH', 'L', 'IY', 'V', 'IH', 'T', 'AY', 'IY', 'T', 'K', 'W', 'AY', 'AH', 'T', 'L', 'IY', 'AO', 'L', 'N', 'AY', 'T', 'L', 'AO', 'NG', 'AY', 'G', 'L', 'AY', 'D', 'AH', 'L', 'AO', 'NG', 'DH', 'AH', 'F', 'AO', 'R', 'AH', 'S', 'T', 'F', 'L', 'AO', 'R', 'AE', 'T', 'S', 'IH', 'K', 'S', 'AH', 'N', 'D', 'AH', 'HH', 'AE', 'F', 'IH', 'N', 'CH', 'AH', 'Z', 'P', 'ER', 'M', 'IH', 'N', 'AH', 'T']
+Transcription: ['AY', 'M', 'AH', 'B', 'AH', 'N', 'AE', 'N', 'IH', 'S', 'AH', 'L', 'IH', 'V', 'IH', 'N', 'D', 'V', 'AA', 'R', 'EH', 'D', 'W', 'UH', 'D', 'F', 'AO', 'ER', 'AH', 'S', 'AY', 'L', 'AY', 'K', 'L', 'IH', 'V', 'IH', 'N', 'W', 'EY', 'IH', 'IH', 'IH', 'Z', 'K', 'UW', 'F', 'AO', 'W', 'AE', 'IH', 'N', 'D', 'AA', 'K', 'IH', 'T', 'IH', 'Z', 'IY', 'V', 'R', 'IH', 'T', 'AH', 'S', 'IY', 'W', 'AY', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'AH', 'EY', 'IH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'F', 'AA', 'B', 'IH', 'AY', 'M', 'Y', 'AE', 'M', 'L', 'AA', 'NG', 'AY', 'L', 'AY', 'K', 'EY', 'IH', 'B', 'AH', 'N', 'AE', 'N', 'AH', 'Z', 'B', 'AH', 'T', 'AY', 'EY', 'IH', 'M', 'S', 'AH', 'UH', 'M', 'AH', 'SH', 'M', 'AO', 'ER', 'DH', 'AE', 'N', 'AH', 'S', 'L', 'AA', 'G', 'AY', 'HH', 'AE', 'V', 'M', 'AO', 'ER', 'IH', 'M', 'P', 'AO', 'T', 'AH', 'N', 'T', 'D', 'ZH', 'AA', 'B', 'IH', 'N', 'TH', 'IH', 'HH', 'AO', 'S', 'T', 'AY', 'IY', 'T', 'D', 'EH', 'D', 'TH', 'IH', 'NG', 'Z', 'AE', 'N', 'D', 'T', 'ER', 'N', 'DH', 'EH', 'M', 'IH', 'N', 'T', 'UW', 'F', 'UW', 'D', 'F', 'AO', 'P', 'L', 'IH', 'Z', 'AY', 'T', 'UW', 'S', 'IY', 'D', 'Z', 'AE', 'N', 'D', 'S', 'P', 'R', 'EH', 'D', 'G', 'AA', 'M', 'AH', 'R', 'AY', 'N', 'D', 'AY', 'AA', 'L', 'S', 'AH', 'UH', 'IY', 'T', 'K', 'L', 'AE', 'N', 'Z', 'DH', 'AE', 'K', 'AH', 'M', 'P', 'L', 'IY', 'T', 'W', 'IH', 'T', 'R', 'IY', 'Z', 'AE', 'N', 'D', 'HH', 'EH', 'L', 'P', 'DH', 'AA', 'M', 'G', 'ER', 'T', 'AA', 'IH', 'T', 'IH', 'Z', 'AH', 'B', 'IH', 'G', 'D', 'ZH', 'AA', 'B', 'B', 'AE', 'T', 'AY', 'HH', 'AE', 'V', 'V', 'AH', 'B', 'IH', 'G', 'M', 'N', 'AE', 'F', 'AE', 'N', 'D', 'T', 'W', 'EH', 'N', 'T', 'IH', 'K', 'T', 'IH', 'K', 'AE', 'N', 'Y', 'UW', 'B', 'IH', 'L', 'IY', 'V', 'IH', 'T', 'K', 'W', 'AY', 'AH', 'T', 'L', 'IH', 'G', 'IY', 'K', 'K', 'AA', 'M', 'AE', 'T', 'L', 'AO', 'AY', 'D', 'AE', 'AH', 'L', 'AA', 'NG', 'DH', 'IH', 'L', 'AA', 'AH', 'L', 'AA', 'NG', 'TH', 'IH', 'F', 'AO', 'S', 'F', 'AO', 'ER', 'AE', 'S', 'IH', 'K', 'S', 'N', 'AH', 'AE', 'N', 'AH', 'K', 'AA', 'P', 'IH', 'N', 'IH', 'Z', 'P', 'AH', 'M', 'IH', 'N', 'IH', 'T']
+
+Phoneme Error Rate (PER): 0.37789203084832906
+
+--- Detailed Error Statistics ---
+Substitutions (S): 75
+Deletions (D): 43
+Insertions (I): 29
+Hits (H): 271
+Total Reference Phonemes: 389
+Verified PER: 0.37789203084832906
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AH -> IH
+AY -> IH
+DH -> V
+AH -> AA
+R -> ER
+NG -> N
+R -> EY
+T -> IH
+L -> F
+W -> AO
+EH -> W
+T -> AE
+AH -> IH
+Z -> R
+IY -> IH
+UW -> AH
+S -> F
+L -> AA
+AH -> B
+G -> IH
+N -> AE
+D -> M
+AO -> AA
+AH -> IH
+AE -> IH
+OW -> UH
+CH -> SH
+R -> ER
+AH -> AA
+AE -> AO
+N -> ER
+JH -> ZH
+DH -> TH
+AH -> IH
+F -> HH
+AH -> AE
+T -> IH
+S -> Z
+CH -> T
+AH -> AE
+DH -> G
+EH -> AA
+ER -> R
+AW -> AY
+AO -> AA
+OW -> UH
+P -> K
+S -> Z
+AH -> AE
+EH -> AA
+OW -> ER
+L -> AA
+JH -> ZH
+AH -> AE
+AW -> AE
+TH -> F
+AH -> AE
+N -> IH
+D -> K
+TH -> IH
+AO -> K
+L -> AA
+N -> M
+AY -> AE
+NG -> D
+AY -> AE
+G -> AH
+AY -> L
+D -> AA
+AO -> AA
+DH -> TH
+AH -> IH
+R -> ER
+N -> AE
+D -> N
+HH -> K
+AE -> AA
+F -> P
+AH -> IH
+ER -> AH
+AH -> IH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AE', 'L', 'G', 'AY', 'S', 'T', 'EH', 'D', 'R', 'AE', 'EH', 'L', 'OW', 'AH', 'R', 'R', 'AH', 'R', 'AE', 'N', 'T', 'T', 'DH', 'R', 'AO', 'IY', 'TH', 'AW', 'Z', 'AH', 'IY', 'T', 'AY', 'IY', 'R', 'AH', 'T', 'L', 'T', 'CH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['D', 'V', 'EY', 'IH', 'AY', 'EY', 'Z', 'EY', 'AH', 'M', 'D', 'AH', 'AH', 'L', 'D', 'V', 'N', 'IH', 'G', 'K', 'AY', 'AA', 'NG', 'DH', 'IH', 'N']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 27
+Weighted Phoneme Error Rate (WPER): 0.3917737789203085
+Regular PER for comparison: 0.37789203084832906
+Additional penalty cost: 5.4
+
+--- Score Calculation ---
+
+Audio duration: 113.72 seconds
+Word count in reference text: 128
+Score (WPER * duration / word_count): 0.348080

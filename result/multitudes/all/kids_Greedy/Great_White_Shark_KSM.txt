@@ -1,0 +1,62 @@
+
+=== Processing my_audio_18 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSM_ORF_Great_White_Shark_030524.wav
+speaker: Great_White_Shark_KSM
+device: cuda:2
+Raw Model Transcription (IPA): aɪəməɡreɡrewaɪðɛmðekɪlɡretbɪkɔzɔfwəaɪkɔzsaɪsaɪzəndfaɪfaɪvwetwaɪtaɪsɔdðewaɪtðɛlbɛl
+Ref Text: ﻿I am a great white shark. They call me great white because of my size and my big white belly.
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY']
+Transcription: ['AY', 'AH', 'M', 'AH', 'G', 'R', 'EY', 'G', 'R', 'EY', 'W', 'AY', 'DH', 'EH', 'M', 'DH', 'EY', 'K', 'IH', 'L', 'G', 'R', 'EY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AO', 'F', 'W', 'AH', 'AY', 'K', 'AO', 'Z', 'S', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'F', 'AY', 'F', 'AY', 'V', 'W', 'EY', 'T', 'W', 'AY', 'T', 'AY', 'S', 'AO', 'D', 'DH', 'EY', 'W', 'AY', 'T', 'DH', 'EH', 'L', 'B', 'EH', 'L']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.8
+
+--- Detailed Error Statistics ---
+Substitutions (S): 12
+Deletions (D): 8
+Insertions (I): 24
+Hits (H): 35
+Total Reference Phonemes: 55
+Verified PER: 0.8
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AH
+T -> G
+W -> R
+AY -> EY
+T -> W
+SH -> AY
+AA -> DH
+R -> EH
+K -> M
+AO -> IH
+V -> Z
+M -> S
+M -> T
+B -> D
+IH -> DH
+G -> EY
+B -> DH
+IY -> L
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['M', 'IY', 'T', 'W', 'AY']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'AO', 'F', 'W', 'AY', 'K', 'AO', 'F', 'AY', 'F', 'AY', 'V', 'W', 'EY', 'T', 'W', 'AY', 'S', 'AO', 'B', 'EH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 11
+Weighted Phoneme Error Rate (WPER): 0.8400000000000001
+Regular PER for comparison: 0.8
+Additional penalty cost: 2.2
+
+--- Score Calculation ---
+
+Audio duration: 119.20 seconds
+Word count in reference text: 20
+Score (WPER * duration / word_count): 5.006468

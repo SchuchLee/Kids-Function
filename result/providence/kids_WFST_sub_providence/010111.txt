@@ -1,0 +1,84 @@
+
+=== Processing my_audio_1 ===
+audio_input: /data/lishuhe/providence_enhance/providence_raw/010111.wav
+speaker: 010111
+Sample rate: 16000
+ref_text: roll roll microphone microphone  microphone it's a microphone the piano went microphone microphone microphone the camera there there Mommy lego lego there microphone lego  microne fluoride Mommy lovely lovely there there there
+logits shape: torch.Size([1, 2062, 272])
+2.4.1+cu121
+Word microne not found in the CMU dictionary
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['R', 'OW', 'L', 'R', 'OW', 'L', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'IH', 'T', 'S', 'AH', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'DH', 'AH', 'P', 'IY', 'AE', 'N', 'OW', 'W', 'EH', 'N', 'T', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'DH', 'AH', 'K', 'AE', 'M', 'ER', 'AH', 'DH', 'EH', 'R', 'DH', 'EH', 'R', 'M', 'AA', 'M', 'IY', 'L', 'EH', 'G', 'OW', 'L', 'EH', 'G', 'OW', 'DH', 'EH', 'R', 'M', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'L', 'EH', 'G', 'OW', 'F', 'L', 'UH', 'R', 'AY', 'D', 'M', 'AA', 'M', 'IY', 'L', 'AH', 'V', 'L', 'IY', 'L', 'AH', 'V', 'L', 'IY', 'DH', 'EH', 'R', 'DH', 'EH', 'R', 'DH', 'EH', 'R']
+Transcription: ['T', 'AH', 'K', 'AH', 'M', 'AE', 'N', 'M', 'AE', 'N', 'S', 'AH', 'M', 'AE', 'N', 'K', 'N', 'K', 'AH', 'N', 'M', 'AE', 'M', 'N', 'IH', 'M', 'K', 'AE', 'AH', 'G', 'G', 'D', 'M', 'M', 'AE', 'N', 'AH', 'L', 'AH', 'V', 'AH', 'L', 'AH', 'G', 'K', 'K', 'AE', 'M', 'L', 'IH', 'N', 'K', 'AH', 'M', 'N', 'M', 'AE', 'AE', 'M', 'M', 'AE', 'D', 'D', 'K', 'AH', 'G', 'G', 'AE']
+Dysfluency: ['r', 'o', 'l', 'r', 'o', 'l', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'ɪ', 't', 's', 'ə', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'ð', 'ə', 'p', 'i', 'æ', 'n', 'o', 'w', 'ɛ', 'n', 't', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'ð', 'ə', 'k', 'æ', 'm', 'ɚ', 'ə', 'ð', 'ɛ', 'r', 'ð', 'ɛ', 'r', 'm', 'a', 'm', 'i', 'l', 'ɛ', 'ɡ', 'o', 'l', 'ɛ', 'ɡ', 'o', 'ð', 'ɛ', 'r', 'm', 'aɪ', 'k', 'r', 'ə', 'f', 'o', 'n', 'l', 'ɛ', 'ɡ', 'o', 'f', 'l', 'ʊ', 'r', 'aɪ', 'd', 'm', 'a', 'm', 'i', 'l', 'ə', 'v', 'l', 'i', 'l', 'ə', 'v', 'l', 'i', 'ð', 'ɛ', 'r', 'ð', 'ɛ', 'r', 'ð', 'ɛ', 'r']
+Repetition: ['M', 'AE', 'M', 'AE', 'N', 'N', 'AH', 'N', 'M', 'AE', 'K', 'AE', 'M', 'AE', 'N', 'AH', 'L', 'AH', 'K', 'IH', 'K', 'AH', 'M', 'N', 'M', 'AE', 'AE', 'M', 'M', 'AE', 'D', 'D', 'G', 'G', 'AE']
+
+Phoneme Error Rate (PER): 0.7945205479452054
+
+--- Detailed Error Statistics ---
+Substitutions (S): 36
+Deletions (D): 79
+Insertions (I): 1
+Hits (H): 31
+Total Reference Phonemes: 146
+Verified PER: 0.7945205479452054
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+R -> T
+F -> M
+OW -> AE
+OW -> AE
+F -> AE
+OW -> M
+DH -> IH
+AH -> M
+R -> G
+DH -> G
+EH -> D
+R -> M
+AA -> AE
+M -> N
+IY -> AH
+EH -> AH
+G -> V
+OW -> AH
+EH -> AH
+F -> K
+OW -> AE
+N -> M
+EH -> IH
+G -> N
+OW -> K
+F -> AH
+L -> M
+UH -> N
+R -> M
+AY -> AE
+D -> AE
+V -> AE
+L -> D
+IY -> D
+L -> K
+DH -> G
+EH -> G
+R -> AE
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['R', 'OW', 'L', 'R', 'OW', 'L', 'M', 'AY', 'K', 'F', 'OW', 'N', 'M', 'AY', 'R', 'AY', 'K', 'R', 'AH', 'F', 'IH', 'T', 'AY', 'K', 'R', 'AH', 'F', 'OW', 'N', 'DH', 'AH', 'P', 'IY', 'N', 'OW', 'W', 'EH', 'T', 'M', 'AY', 'R', 'AH', 'F', 'OW', 'M', 'AY', 'R', 'F', 'OW', 'AY', 'K', 'R', 'AH', 'M', 'ER', 'DH', 'EH', 'OW', 'DH', 'EH', 'R', 'M', 'AY', 'R', 'AH', 'AA', 'IY', 'L', 'AH', 'V', 'L', 'IY', 'DH', 'EH', 'R', 'DH', 'EH', 'R']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+No insertions found.
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 8
+Weighted Phoneme Error Rate (WPER): 0.8054794520547944
+Regular PER for comparison: 0.7945205479452054
+Additional penalty cost: 1.6
+
+--- Score Calculation ---
+
+Audio duration: 41.25 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 1.038195

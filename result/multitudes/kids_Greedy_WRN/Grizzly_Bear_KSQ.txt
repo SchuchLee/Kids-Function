@@ -1,0 +1,45 @@
+
+=== Processing my_audio_19 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSQ_ORF_Grizzly_Bear_030524.wav
+speaker: Grizzly_Bear_KSQ
+device: cuda:2
+Raw Model Transcription (IPA): nbd
+Ref Text: ﻿I am a grizzly bear, the state animal of California. I am called grizzly for the silver tips of my fur. When I stand, I am eight feet tall! Nobody bothers me!
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY']
+Transcription: ['N', 'B', 'D']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.9705882352941176
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 99
+Insertions (I): 0
+Hits (H): 3
+Total Reference Phonemes: 102
+Verified PER: 0.9705882352941176
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'OW', 'AA', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+No insertions found.
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 16
+Weighted Phoneme Error Rate (WPER): 1.0019607843137255
+Regular PER for comparison: 0.9705882352941176
+Additional penalty cost: 3.2
+
+--- Score Calculation ---
+
+Audio duration: 218.38 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 6.837692

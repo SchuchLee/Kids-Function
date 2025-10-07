@@ -1,0 +1,101 @@
+
+=== Processing my_audio_10 ===
+audio_input: /data/lishuhe/dyslexia_enhanced/word_rep/33686/word_rep.wav
+Sample rate: 32000
+ref_text: grass father not just there like help grow take ride clean wish head no be other how done after must it yellow all of where of in would ask under hold use her out can try think will or every god sad bring well this start before from have they up each good warm say give pretty at people dark his son always when where do could if sit
+speaker: 33686_word_rep
+logits shape: torch.Size([1, 3908, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['G', 'R', 'AE', 'S', 'F', 'AA', 'DH', 'ER', 'N', 'AA', 'T', 'ZH', 'AH', 'S', 'T', 'DH', 'EH', 'R', 'L', 'AY', 'K', 'HH', 'EH', 'L', 'P', 'G', 'R', 'OW', 'T', 'EY', 'K', 'R', 'AY', 'D', 'K', 'L', 'IY', 'N', 'W', 'IH', 'SH', 'HH', 'EH', 'D', 'N', 'OW', 'B', 'IY', 'AH', 'DH', 'ER', 'HH', 'AW', 'D', 'AH', 'N', 'AE', 'F', 'T', 'ER', 'M', 'AH', 'S', 'T', 'IH', 'T', 'EY', 'EH', 'L', 'OW', 'AO', 'L', 'AH', 'V', 'W', 'EH', 'R', 'AH', 'V', 'IH', 'N', 'W', 'UH', 'D', 'AE', 'S', 'K', 'AH', 'N', 'D', 'ER', 'HH', 'OW', 'L', 'D', 'EY', 'UW', 'S', 'HH', 'ER', 'AW', 'T', 'K', 'AE', 'N', 'T', 'R', 'AY', 'TH', 'IH', 'NG', 'K', 'W', 'IH', 'L', 'AO', 'R', 'EH', 'V', 'ER', 'IY', 'G', 'AA', 'D', 'S', 'AE', 'D', 'B', 'R', 'IH', 'NG', 'W', 'EH', 'L', 'DH', 'IH', 'S', 'S', 'T', 'AA', 'R', 'T', 'B', 'IH', 'F', 'AO', 'R', 'F', 'R', 'AH', 'M', 'HH', 'AE', 'V', 'DH', 'EY', 'AH', 'P', 'IY', 'SH', 'G', 'UH', 'D', 'W', 'AO', 'R', 'M', 'S', 'EY', 'G', 'IH', 'V', 'P', 'R', 'IH', 'T', 'IY', 'AE', 'T', 'P', 'IY', 'P', 'AH', 'L', 'D', 'AA', 'R', 'K', 'HH', 'IH', 'Z', 'S', 'AH', 'N', 'AO', 'L', 'W', 'EY', 'Z', 'W', 'EH', 'N', 'W', 'EH', 'R', 'D', 'UW', 'K', 'UH', 'D', 'IH', 'F', 'S', 'IH', 'T']
+Transcription: ['AE', 'S', 'F', 'AE', 'B', 'AH', 'N', 'AH', 'D', 'AE', 'S', 'T', 'DH', 'B', 'IH', 'N', 'AH', 'K', 'AH', 'T', 'IH', 'K', 'AE', 'N', 'D', 'K', 'IH', 'N', 'W', 'IH', 'S', 'AH', 'D', 'N', 'AH', 'B', 'IH', 'AE', 'N', 'TH', 'IH', 'HH', 'AE', 'D', 'AE', 'F', 'T', 'IH', 'M', 'AE', 'S', 'T', 'IH', 'T', 'EH', 'L', 'AH', 'AH', 'L', 'W', 'EH', 'AH', 'TH', 'IH', 'N', 'W', 'UH', 'D', 'AE', 'S', 'K', 'AH', 'N', 'D', 'AH', 'L', 'R', 'AH', 'AE', 'T', 'K', 'IH', 'N', 'R', 'AH', 'F', 'IH', 'R', 'AH', 'EH', 'V', 'IH', 'G', 'AA', 'T', 'S', 'AE', 'R', 'N', 'W', 'EH', 'L', 'V', 'IH', 'Z', 'S', 'T', 'AE', 'T', 'B', 'IH', 'F', 'AO', 'F', 'R', 'AH', 'M', 'L', 'EH', 'AH', 'T', 'W', 'AO', 'M', 'G', 'IH', 'D', 'S', 'EY', 'G', 'IH', 'Z', 'P', 'R', 'IH', 'M', 'AE', 'IH', 'N', 'S', 'AH', 'N', 'AH', 'W', 'IH', 'W', 'N', 'K', 'AH', 'D', 'IH', 'S', 'IH', 'T']
+Repetition: ['AE', 'AH', 'AE', 'N', 'K', 'IH', 'N', 'IH', 'D', 'AE', 'IH', 'AE', 'S', 'T', 'IH', 'AH', 'TH', 'IH', 'N', 'K', 'N', 'D', 'AH', 'L', 'AH', 'AE', 'K', 'IH', 'N', 'R', 'AH', 'IH', 'T', 'S', 'AE', 'N', 'T', 'B', 'IH', 'F', 'R', 'AH', 'M', 'T', 'IH', 'G', 'IH', 'Z', 'M', 'AE', 'N', 'S', 'AH', 'N', 'AH', 'W', 'N', 'K', 'AH', 'IH', 'IH']
+
+Phoneme Error Rate (PER): 0.5581395348837209
+
+--- Detailed Error Statistics ---
+Substitutions (S): 57
+Deletions (D): 62
+Insertions (I): 1
+Hits (H): 96
+Total Reference Phonemes: 215
+Verified PER: 0.5581395348837209
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AA -> AE
+DH -> B
+ER -> AH
+T -> AH
+ZH -> D
+AH -> AE
+EH -> B
+R -> IH
+L -> N
+AY -> AH
+OW -> AH
+EY -> IH
+R -> AE
+AY -> N
+IY -> IH
+HH -> S
+EH -> AH
+OW -> AH
+IY -> AE
+AH -> N
+DH -> TH
+ER -> IH
+AW -> AE
+ER -> IH
+AH -> AE
+L -> AH
+V -> L
+V -> TH
+OW -> AH
+HH -> R
+ER -> AH
+AW -> AE
+AE -> IH
+K -> AH
+W -> F
+AO -> R
+R -> AH
+IY -> IH
+D -> T
+NG -> N
+DH -> V
+S -> Z
+R -> AE
+V -> L
+DH -> EH
+EY -> AH
+AH -> T
+P -> W
+IY -> AO
+SH -> M
+UH -> IH
+V -> Z
+IY -> M
+Z -> N
+L -> AH
+Z -> IH
+UH -> AH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['G', 'R', 'AA', 'HH', 'EH', 'L', 'P', 'G', 'R', 'L', 'SH', 'AH', 'N', 'EY', 'OW', 'AO', 'R', 'ER', 'HH', 'D', 'EY', 'UW', 'S', 'T', 'AY', 'TH', 'IH', 'NG', 'L', 'ER', 'D', 'B', 'IH', 'AA', 'R', 'HH', 'AE', 'W', 'AO', 'R', 'M', 'T', 'T', 'P', 'IY', 'P', 'AH', 'L', 'D', 'AA', 'R', 'K', 'HH', 'AO', 'EY', 'EH', 'W', 'EH', 'R', 'D', 'UW', 'F']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['IH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 23
+Weighted Phoneme Error Rate (WPER): 0.5795348837209302
+Regular PER for comparison: 0.5581395348837209
+Additional penalty cost: 4.6000000000000005
+
+--- Score Calculation ---
+
+Audio duration: 78.17 seconds
+Word count in reference text: 69
+Score (WPER * duration / word_count): 0.656572

@@ -1,0 +1,67 @@
+
+=== Processing my_audio_5 ===
+audio_input: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJZ_ORF_Condor_030424.wav
+speaker: Condor_EJZ
+Sample rate: 44100
+ref_text: I am a California condor. I am one of the largest flying birds in the world. My wings stretch more than nine feet wide. That is twice as tall as you are!
+logits shape: torch.Size([1, 8001, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['AY', 'AE', 'M', 'AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'EY', 'AH', 'K', 'AA', 'N', 'D', 'ER', 'AY', 'AE', 'M', 'W', 'AH', 'N', 'AH', 'V', 'DH', 'AH', 'L', 'AA', 'R', 'ZH', 'AH', 'S', 'T', 'F', 'L', 'AY', 'IH', 'NG', 'B', 'ER', 'D', 'Z', 'IH', 'N', 'DH', 'AH', 'W', 'ER', 'L', 'D', 'M', 'AY', 'W', 'IH', 'NG', 'Z', 'S', 'T', 'R', 'EH', 'SH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'N', 'AY', 'N', 'F', 'IY', 'T', 'W', 'AY', 'D', 'DH', 'AE', 'T', 'IH', 'Z', 'T', 'W', 'AY', 'S', 'AE', 'Z', 'T', 'AO', 'L', 'AE', 'Z', 'EY', 'UW', 'AA', 'R']
+Transcription: ['AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'N', 'AH', 'K', 'AO', 'L', 'AY', 'EY', 'M', 'W', 'AH', 'N', 'F', 'R', 'DH', 'AH', 'ZH', 'AH', 'L', 'AA', 'R', 'ZH', 'AH', 'EH', 'NG', 'B', 'EH', 'R', 'Z', 'AH', 'N', 'DH', 'AH', 'AO', 'L', 'M', 'W', 'AH', 'N', 'W', 'AH', 'N', 'T', 'W', 'AH', 'N', 'T', 'R', 'EH', 'M', 'AO', 'R', 'EH', 'N', 'DH', 'AE', 'N', 'N', 'AY', 'N', 'F', 'IY', 'T', 'AY', 'W', 'AY', 'D', 'AH', 'AY', 'IH', 'T', 'Z', 'IH', 'Z', 'T', 'W', 'AY', 'S', 'AE', 'Z', 'T', 'EH', 'L', 'T', 'EH', 'AE', 'Z', 'EY', 'UW', 'AA']
+Dysfluency: ['aɪ', 'æ', 'm', 'ə', 'k', 'æ', 'l', 'ə', 'f', 'ɔ', 'r', 'n', 'e', 'ə', 'k', 'a', 'n', 'd', 'ɚ', 'aɪ', 'æ', 'm', 'w', 'ə', 'n', 'ə', 'v', 'ð', 'ə', 'l', 'a', 'r', 'ʒ', 'ə', 's', 't', 'f', 'l', 'aɪ', 'ɪ', 'ŋ', 'b', 'ɚ', 'd', 'z', 'ɪ', 'n', 'ð', 'ə', 'w', 'ɚ', 'l', 'd', 'm', 'aɪ', 'w', 'ɪ', 'ŋ', 'z', 's', 't', 'r', 'ɛ', 'ʃ', 'm', 'ɔ', 'r', 'ð', 'æ', 'n', 'n', 'aɪ', 'n', 'f', 'i', 't', 'w', 'aɪ', 'd', 'ð', 'æ', 't', 'ɪ', 'z', 't', 'w', 'aɪ', 's', 'æ', 'z', 't', 'ɔ', 'l', 'æ', 'z', 'e', 'u', 'a', 'r']
+Repetition: ['AH', 'AH', 'K', 'AO', 'L', 'R', 'ZH', 'AH', 'EH', 'AH', 'N', 'DH', 'AH', 'W', 'AH', 'N', 'W', 'AH', 'N', 'W', 'AH', 'N', 'R', 'EH', 'M', 'R', 'EH', 'N', 'N', 'AY', 'AH', 'AY', 'IH', 'T', 'W', 'AY', 'Z', 'T', 'EH', 'T', 'EH', 'Z']
+
+Phoneme Error Rate (PER): 0.47474747474747475
+
+--- Detailed Error Statistics ---
+Substitutions (S): 22
+Deletions (D): 14
+Insertions (I): 11
+Hits (H): 63
+Total Reference Phonemes: 99
+Verified PER: 0.47474747474747475
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+D -> AO
+ER -> L
+AE -> EY
+AH -> F
+V -> R
+IH -> EH
+ER -> EH
+D -> R
+IH -> AH
+W -> AO
+ER -> L
+L -> M
+D -> W
+M -> AH
+AY -> N
+IH -> T
+NG -> W
+Z -> AH
+S -> N
+DH -> AY
+AE -> IH
+AO -> EH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AY', 'AE', 'M', 'R', 'EY', 'AA', 'N', 'S', 'T', 'F', 'L', 'AY', 'SH', 'R']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AH', 'ZH', 'AH', 'N', 'EH', 'N', 'AY', 'AH', 'Z', 'T', 'EH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 9
+Weighted Phoneme Error Rate (WPER): 0.4929292929292929
+Regular PER for comparison: 0.47474747474747475
+Additional penalty cost: 1.8
+
+--- Score Calculation ---
+
+Audio duration: 160.04 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 2.465200

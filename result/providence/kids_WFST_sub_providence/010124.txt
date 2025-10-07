@@ -1,0 +1,47 @@
+
+=== Processing my_audio_2 ===
+audio_input: /data/lishuhe/providence_enhance/providence_enhanced/010124.wav
+speaker: 010124
+Sample rate: 44100
+ref_text: Mommy Ma Mommy Mommy Mommy Mommy get baby Mommy bird squirrel squirrel Mommy Mommy Mommy Mommy Mama  Mommy Daddy Mommy Mommy Mommy Mommy Mommy Mommy Mommy Mommy Mommy Mommy me me button me me
+Input audio has 2 channels. Converting to mono by averaging channels.
+logits shape: torch.Size([1, 2136, 272])
+2.4.1+cu121
+dict_keys(['id', 'ref_phonemes', 'dys_detect', 'decode_phonemes'])
+ref_text: ['M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'G', 'EH', 'T', 'B', 'EY', 'B', 'IY', 'M', 'AA', 'M', 'IY', 'B', 'ER', 'D', 'S', 'K', 'W', 'ER', 'AH', 'L', 'S', 'K', 'W', 'ER', 'AH', 'L', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'AH', 'M', 'AA', 'M', 'IY', 'D', 'AE', 'D', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'IY', 'M', 'IY', 'B', 'AH', 'T', 'AH', 'N', 'M', 'IY', 'M', 'IY']
+Transcription: ['M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'G', 'EH', 'T', 'B', 'EY', 'B', 'IY', 'M', 'AA', 'M', 'IY', 'B', 'ER', 'D', 'S', 'K', 'W', 'ER', 'AH', 'L', 'S', 'S', 'K', 'W', 'ER', 'AH', 'L', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'AH', 'M', 'AA', 'M', 'IY', 'D', 'AE', 'D', 'IY', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'AA', 'M', 'IY', 'M', 'IY', 'M', 'IY', 'B', 'AH', 'T', 'AH', 'N', 'M', 'IY', 'M', 'IY']
+Dysfluency: ['m', 'a', 'm', 'i', 'm', 'a', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'ɡ', 'ɛ', 't', 'b', 'e', 'b', 'i', 'm', 'a', 'm', 'i', 'b', 'ɚ', 'd', 's', 'k', 'w', 'ɚ', 'ə', 'l', 's', 'k', 'w', 'ɚ', 'ə', 'l', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'ə', 'm', 'a', 'm', 'i', 'd', 'æ', 'd', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'a', 'm', 'i', 'm', 'i', 'm', 'i', 'b', 'ə', 't', 'ə', 'n', 'm', 'i', 'm', 'i']
+Repetition: ['S', 'IY', 'M']
+
+Phoneme Error Rate (PER): 0.023255813953488372
+
+--- Detailed Error Statistics ---
+Substitutions (S): 0
+Deletions (D): 0
+Insertions (I): 3
+Hits (H): 129
+Total Reference Phonemes: 129
+Verified PER: 0.023255813953488372
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+No substitutions found.
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+No deletions found.
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['S', 'IY', 'M']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 1
+Weighted Phoneme Error Rate (WPER): 0.024806201550387597
+Regular PER for comparison: 0.023255813953488372
+Additional penalty cost: 0.2
+
+--- Score Calculation ---
+
+Audio duration: 42.73 seconds
+Word count in reference text: 34
+Score (WPER * duration / word_count): 0.031178

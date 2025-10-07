@@ -1,0 +1,50 @@
+
+=== Processing my_audio_22 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KST_ORF_Blue_Belly_Lizard_050224.wav
+speaker: Blue_Belly_Lizard_KST
+device: cuda:2
+Raw Model Transcription (IPA): aɪæməblusilɪzɚdaɪləvaɪɪnðəwɛstaɪnsmɔlŋəndfæstmaɪbebibadiɪzʒəstæzlɪtələlɪtəlbɪtbɪɡbɪɡɚðænjɔrjɔrθəmaɪmaɪθɪskɪnɪzmostbraʊnbətwənaɪdupʊʃəpjɔjmesiəbɪɡɚraɪtlæʃəvblumostəvðətaɪmaɪhævəɡɪvvɛrirɔŋtel
+Ref Text: I am a blue belly lizard and I live in the west. I am small, strong, and fast. My body is just a little bit bigger than your thumb. My skin is mostly brown, but when I do push-ups, you may see a bright flash of blue. Most of the time I have a very long tail.
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'B', 'L', 'UW', 'B', 'EH', 'L', 'IY', 'L', 'IH', 'Z', 'ER', 'D', 'AH', 'N', 'D', 'AY', 'L', 'AY', 'V', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'S', 'T', 'AY', 'AE', 'M', 'S', 'M', 'AO', 'L', 'S', 'T', 'R', 'AO', 'NG', 'AH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'AA', 'D', 'IY', 'IH', 'Z', 'JH', 'AH', 'S', 'T', 'AH', 'L', 'IH', 'T', 'AH', 'L', 'B', 'IH', 'T', 'B', 'IH', 'G', 'ER', 'DH', 'AE', 'N', 'Y', 'AO', 'R', 'TH', 'AH', 'M', 'M', 'AY', 'S', 'K', 'IH', 'N', 'IH', 'Z', 'M', 'OW', 'S', 'T', 'L', 'IY', 'B', 'R', 'AW', 'N', 'B', 'AH', 'T', 'W', 'EH', 'N', 'AY', 'D', 'UW', 'P', 'UH', 'SH', 'AH', 'P', 'S', 'Y', 'UW', 'M', 'EY', 'S', 'IY', 'AH', 'B', 'R', 'AY', 'T', 'F', 'L', 'AE', 'SH', 'AH', 'V', 'B', 'L', 'UW', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'V', 'AH', 'V', 'EH', 'R', 'IY', 'L', 'AO', 'NG', 'T', 'EY', 'L']
+Transcription: ['AY', 'AE', 'M', 'AH', 'B', 'L', 'UW', 'S', 'IY', 'L', 'IH', 'Z', 'ER', 'D', 'AY', 'L', 'AH', 'V', 'AY', 'IH', 'N', 'DH', 'AH', 'W', 'EH', 'S', 'T', 'AY', 'N', 'S', 'M', 'AO', 'L', 'NG', 'AH', 'N', 'D', 'F', 'AE', 'S', 'T', 'M', 'AY', 'B', 'EY', 'B', 'IY', 'B', 'AA', 'D', 'IY', 'IH', 'Z', 'ZH', 'AH', 'S', 'T', 'AE', 'Z', 'L', 'IH', 'T', 'AH', 'L', 'AH', 'L', 'IH', 'T', 'AH', 'L', 'B', 'IH', 'T', 'B', 'IH', 'G', 'B', 'IH', 'G', 'ER', 'DH', 'AE', 'N', 'Y', 'AO', 'R', 'Y', 'AO', 'R', 'TH', 'AH', 'M', 'AY', 'M', 'AY', 'TH', 'IH', 'S', 'K', 'IH', 'N', 'IH', 'Z', 'M', 'OW', 'S', 'T', 'B', 'R', 'AW', 'N', 'B', 'AH', 'T', 'W', 'AH', 'N', 'AY', 'D', 'UW', 'P', 'UH', 'SH', 'AH', 'P', 'Y', 'AO', 'Y', 'M', 'EY', 'S', 'IY', 'AH', 'B', 'IH', 'G', 'ER', 'R', 'AY', 'T', 'L', 'AE', 'SH', 'AH', 'V', 'B', 'L', 'UW', 'M', 'OW', 'S', 'T', 'AH', 'V', 'DH', 'AH', 'T', 'AY', 'M', 'AY', 'HH', 'AE', 'V', 'AH', 'G', 'IH', 'V', 'V', 'EH', 'R', 'IY', 'R', 'AO', 'NG', 'T', 'EY', 'L']
+
+Phoneme Error Rate (PER): 0.3006134969325153
+
+--- Detailed Error Statistics ---
+Substitutions (S): 7
+Deletions (D): 14
+Insertions (I): 28
+Hits (H): 142
+Total Reference Phonemes: 163
+Verified PER: 0.3006134969325153
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+L -> S
+AY -> AH
+M -> N
+JH -> ZH
+EH -> AH
+S -> Y
+Y -> AO
+UW -> Y
+L -> R
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['B', 'EH', 'D', 'AH', 'N', 'AE', 'S', 'T', 'R', 'AO', 'L', 'IY', 'F']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'B', 'EY', 'B', 'IY', 'T', 'AE', 'Z', 'L', 'IH', 'AH', 'L', 'B', 'IH', 'G', 'Y', 'AO', 'R', 'AY', 'TH', 'IH', 'IH', 'G', 'ER', 'G', 'IH', 'V']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 10
+Weighted Phoneme Error Rate (WPER): 0.3128834355828221
+Regular PER for comparison: 0.3006134969325153
+Additional penalty cost: 2.0
+
+--- Score Calculation ---
+
+Audio duration: 97.09 seconds
+Word count in reference text: 57
+Score (WPER * duration / word_count): 0.532925

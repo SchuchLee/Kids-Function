@@ -1,0 +1,130 @@
+
+=== Processing my_audio_15 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EKT_ORF_Sea_Lion_030524.wav
+speaker: Sea_Lion_EKT
+Raw Model Transcription (IPA): aɪɪmæsækæfɪəfmɪhææɪɪɒeɪɻdætθəbæjnspænsəmʌʃtaɪnɪnθəsəðæmsɪfɪtəʊɒəɪzɻæzəʊɡzɪnɡɔːldənɪmaɪɪnmaɪeɪæɪmɪsələsəəmzmaɪəɪndaɪwztəuːwwɪmɪzfzjuːkæmwɪɻɪlɻɪɒzɻɪbɻæəɒəðəɒdmɒfɻɒmfffɻɛnæwsɒmʊzəʊpiːpəʊsɒɪæsəbətvɛɻɪmɪɪfɔːtltdɪfɻənt
+Ref Text: ﻿I am a sea lion! You can find me hanging around at the beach. I spend so much time in the sun that my fur turns golden. I am a social mammal, and I love to play with my friends. You can hear us barking at each other all day long. From far away, some people think I am a seal. But we are very different.
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'S', 'IY', 'L', 'AY', 'AH', 'N', 'Y', 'UW', 'K', 'AE', 'N', 'F', 'AY', 'N', 'D', 'M', 'IY', 'HH', 'AE', 'NG', 'IH', 'NG', 'ER', 'AW', 'N', 'D', 'AE', 'T', 'DH', 'AH', 'B', 'IY', 'CH', 'AY', 'S', 'P', 'EH', 'N', 'D', 'S', 'OW', 'M', 'AH', 'CH', 'T', 'AY', 'M', 'IH', 'N', 'DH', 'AH', 'S', 'AH', 'N', 'DH', 'AE', 'T', 'M', 'AY', 'F', 'ER', 'T', 'ER', 'N', 'Z', 'G', 'OW', 'L', 'D', 'AH', 'N', 'AY', 'AE', 'M', 'AH', 'S', 'OW', 'SH', 'AH', 'L', 'M', 'AE', 'M', 'AH', 'L', 'AH', 'N', 'D', 'AY', 'L', 'AH', 'V', 'T', 'UW', 'P', 'L', 'EY', 'W', 'IH', 'DH', 'M', 'AY', 'F', 'R', 'EH', 'N', 'D', 'Z', 'Y', 'UW', 'K', 'AE', 'N', 'HH', 'IY', 'R', 'AH', 'S', 'B', 'AA', 'R', 'K', 'IH', 'NG', 'AE', 'T', 'IY', 'CH', 'AH', 'DH', 'ER', 'AO', 'L', 'D', 'EY', 'L', 'AO', 'NG', 'F', 'R', 'AH', 'M', 'F', 'AA', 'R', 'AH', 'W', 'EY', 'S', 'AH', 'M', 'P', 'IY', 'P', 'AH', 'L', 'TH', 'IH', 'NG', 'K', 'AY', 'AE', 'M', 'AH', 'S', 'IY', 'L', 'B', 'AH', 'T', 'W', 'IY', 'AA', 'R', 'V', 'EH', 'R', 'IY', 'D', 'IH', 'F', 'ER', 'AH', 'N', 'T']
+Transcription: ['AY', 'IH', 'M', 'AE', 'S', 'AE', 'K', 'AE', 'F', 'IH', 'AH', 'F', 'M', 'IH', 'HH', 'AE', 'AE', 'IH', 'IH', 'AA', 'EY', 'IH', 'R', 'D', 'AE', 'T', 'TH', 'AH', 'B', 'AE', 'Y', 'N', 'S', 'P', 'AE', 'N', 'S', 'AH', 'M', 'AH', 'SH', 'T', 'AY', 'N', 'IH', 'N', 'TH', 'AH', 'S', 'AH', 'DH', 'AE', 'M', 'S', 'IH', 'F', 'IH', 'T', 'AH', 'UH', 'AA', 'AH', 'IH', 'Z', 'R', 'AE', 'Z', 'AH', 'UH', 'G', 'Z', 'IH', 'N', 'G', 'AO', 'L', 'D', 'AH', 'N', 'IH', 'M', 'AY', 'IH', 'N', 'M', 'AY', 'EY', 'IH', 'AE', 'IH', 'M', 'IH', 'S', 'AH', 'L', 'AH', 'S', 'AH', 'AH', 'M', 'Z', 'M', 'AY', 'AH', 'IH', 'N', 'D', 'AY', 'W', 'Z', 'T', 'AH', 'UW', 'W', 'W', 'IH', 'M', 'IH', 'Z', 'F', 'Z', 'Y', 'UW', 'K', 'AE', 'M', 'W', 'IH', 'R', 'IH', 'L', 'R', 'IH', 'AA', 'Z', 'R', 'IH', 'B', 'R', 'AE', 'AH', 'AA', 'AH', 'DH', 'AH', 'AA', 'D', 'M', 'AA', 'F', 'R', 'AA', 'M', 'F', 'F', 'F', 'R', 'EH', 'N', 'AE', 'W', 'S', 'AA', 'M', 'UH', 'Z', 'AH', 'UH', 'P', 'IY', 'P', 'AH', 'UH', 'S', 'AA', 'IH', 'AE', 'S', 'AH', 'B', 'AH', 'T', 'V', 'EH', 'R', 'IH', 'M', 'IH', 'IH', 'F', 'AO', 'T', 'L', 'T', 'D', 'IH', 'F', 'R', 'AH', 'N', 'T']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.7446808510638298
+
+--- Detailed Error Statistics ---
+Substitutions (S): 83
+Deletions (D): 22
+Insertions (I): 35
+Hits (H): 83
+Total Reference Phonemes: 188
+Verified PER: 0.7446808510638298
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> IH
+AH -> AE
+UW -> AE
+AY -> IH
+N -> AH
+D -> F
+IY -> IH
+NG -> IH
+NG -> AA
+ER -> EY
+AW -> IH
+N -> R
+DH -> TH
+IY -> AE
+CH -> Y
+AY -> N
+EH -> AE
+OW -> AH
+CH -> SH
+M -> N
+DH -> TH
+T -> M
+M -> S
+AY -> IH
+ER -> IH
+ER -> UH
+N -> G
+OW -> AO
+S -> L
+OW -> AH
+SH -> S
+L -> AH
+AE -> Z
+AH -> AY
+L -> AH
+AH -> IH
+AH -> W
+V -> Z
+P -> AH
+L -> UW
+EY -> W
+EH -> IH
+N -> Z
+D -> F
+N -> M
+HH -> W
+IY -> IH
+AH -> L
+S -> R
+B -> IH
+R -> Z
+K -> R
+NG -> B
+AE -> R
+T -> AE
+IY -> AH
+CH -> AA
+AO -> AH
+L -> AA
+AO -> M
+NG -> AA
+AH -> AA
+AA -> F
+AH -> AE
+EY -> UH
+S -> Z
+M -> UH
+IH -> UH
+NG -> S
+K -> AA
+AY -> IH
+M -> S
+S -> AH
+IY -> T
+L -> V
+B -> EH
+AH -> R
+T -> IH
+W -> M
+IY -> IH
+AA -> IH
+R -> F
+V -> AO
+EH -> T
+R -> L
+IY -> T
+ER -> R
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['IY', 'L', 'AY', 'AH', 'N', 'Y', 'N', 'D', 'N', 'L', 'UW', 'DH', 'AY', 'F', 'R', 'ER', 'EY', 'L', 'L', 'TH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['AY', 'AE', 'AH', 'UH', 'AA', 'AH', 'IH', 'Z', 'R', 'AE', 'Z', 'AH', 'IH', 'N', 'N', 'IH', 'M', 'AY', 'IH', 'M', 'EY', 'IH', 'IH', 'IH', 'S', 'IH', 'F', 'EH', 'N', 'S', 'AA', 'M', 'B']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 25
+Weighted Phoneme Error Rate (WPER): 0.7712765957446809
+Regular PER for comparison: 0.7446808510638298
+Additional penalty cost: 5.0
+
+--- Score Calculation ---
+
+Audio duration: 187.38 seconds
+Word count in reference text: 66
+Score (WPER * duration / word_count): 2.189687

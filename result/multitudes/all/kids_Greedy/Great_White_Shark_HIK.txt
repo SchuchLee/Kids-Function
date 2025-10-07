@@ -1,0 +1,55 @@
+
+=== Processing my_audio_15 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/BAN_Voice_Recordings/A00_HIK_ORF_Great_White_Shark_050824.wav
+speaker: Great_White_Shark_HIK
+device: cuda:1
+Raw Model Transcription (IPA): aɪæməɡretwaɪtʃækðekɔlmiðəɡretwaɪtʃakbɪkɔzəɡretwaɪtbɪkɔzmaɪbɛliɪzəsaɪəvmaɪbɪkɔzmaɪsaɪzəndəndmaɪbɪɡwaɪtbɛlibətaɪæməaɪæmɡretəndlatsəvwezaɪhævəɡretsɪnsəvsəmɛlaɪhævɡrettiθəndaɪæmɔlaɪæməɡretsoɔlsoaɪəndaɪɔsoaɪəmɔlsoəɡrethəntɪŋaɪhævəndɛkstrəsɛnsðæthjumənzdonthævwɛnsəmɪzhaɪdɪŋfrəmmikænfilɪtshartbitfrəmfarəweaɪlaɪktuhəntfɔrtunəfɪʃəndsilaɪənzaɪwɪlʒəmpaʊtəvðəwɔtɚtukæʃmɪnmaɪʒɔzaɪæməɡretitɚtuokemebi
+Ref Text: I am a great white shark. They call me great white because of my size and my big white belly. But I am great in a lot of ways. I have a great sense of smell. I have great teeth and I am a great swimmer! I am also a great hunter. I have an extra sense that humans don't have. When something is hiding from me, I can feel its heart beat from far away. I like to hunt for tuna fish and sea lions. I will jump out of the water to catch them in my jaws. I am a great eater too. Okay, maybe a 
+Ref Phonemes: ['AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'R', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'V', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'G', 'R', 'EY', 'T', 'IH', 'N', 'AH', 'L', 'AA', 'T', 'AH', 'V', 'W', 'EY', 'Z', 'AY', 'HH', 'AE', 'V', 'AH', 'G', 'R', 'EY', 'T', 'S', 'EH', 'N', 'S', 'AH', 'V', 'S', 'M', 'EH', 'L', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'EY', 'T', 'T', 'IY', 'TH', 'AH', 'N', 'D', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'S', 'W', 'IH', 'M', 'ER', 'AY', 'AE', 'M', 'AO', 'L', 'S', 'OW', 'AH', 'G', 'R', 'EY', 'T', 'HH', 'AH', 'N', 'T', 'ER', 'AY', 'HH', 'AE', 'V', 'AE', 'N', 'EH', 'K', 'S', 'T', 'R', 'AH', 'S', 'EH', 'N', 'S', 'DH', 'AE', 'T', 'HH', 'Y', 'UW', 'M', 'AH', 'N', 'Z', 'D', 'OW', 'N', 'T', 'HH', 'AE', 'V', 'W', 'EH', 'N', 'S', 'AH', 'M', 'TH', 'IH', 'NG', 'IH', 'Z', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'AY', 'K', 'AE', 'N', 'F', 'IY', 'L', 'IH', 'T', 'S', 'HH', 'AA', 'R', 'T', 'B', 'IY', 'T', 'F', 'R', 'AH', 'M', 'F', 'AA', 'R', 'AH', 'W', 'EY', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'HH', 'AH', 'N', 'T', 'F', 'AO', 'R', 'T', 'UW', 'N', 'AH', 'F', 'IH', 'SH', 'AH', 'N', 'D', 'S', 'IY', 'L', 'AY', 'AH', 'N', 'Z', 'AY', 'W', 'IH', 'L', 'JH', 'AH', 'M', 'P', 'AW', 'T', 'AH', 'V', 'DH', 'AH', 'W', 'AO', 'T', 'ER', 'T', 'UW', 'K', 'AE', 'CH', 'DH', 'EH', 'M', 'IH', 'N', 'M', 'AY', 'JH', 'AO', 'Z', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'IY', 'T', 'ER', 'T', 'UW', 'OW', 'K', 'EY', 'M', 'EY', 'B', 'IY', 'AH']
+Transcription: ['AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AE', 'K', 'DH', 'EY', 'K', 'AO', 'L', 'M', 'IY', 'DH', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'K', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'B', 'IH', 'K', 'AO', 'Z', 'M', 'AY', 'B', 'EH', 'L', 'IY', 'IH', 'Z', 'AH', 'S', 'AY', 'AH', 'V', 'M', 'AY', 'B', 'IH', 'K', 'AO', 'Z', 'M', 'AY', 'S', 'AY', 'Z', 'AH', 'N', 'D', 'AH', 'N', 'D', 'M', 'AY', 'B', 'IH', 'G', 'W', 'AY', 'T', 'B', 'EH', 'L', 'IY', 'B', 'AH', 'T', 'AY', 'AE', 'M', 'AH', 'AY', 'AE', 'M', 'G', 'R', 'EY', 'T', 'AH', 'N', 'D', 'L', 'AA', 'T', 'S', 'AH', 'V', 'W', 'EY', 'Z', 'AY', 'HH', 'AE', 'V', 'AH', 'G', 'R', 'EY', 'T', 'S', 'IH', 'N', 'S', 'AH', 'V', 'S', 'AH', 'M', 'EH', 'L', 'AY', 'HH', 'AE', 'V', 'G', 'R', 'EY', 'T', 'T', 'IY', 'TH', 'AH', 'N', 'D', 'AY', 'AE', 'M', 'AO', 'L', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'S', 'OW', 'AO', 'L', 'S', 'OW', 'AY', 'AH', 'N', 'D', 'AY', 'AO', 'S', 'OW', 'AY', 'AH', 'M', 'AO', 'L', 'S', 'OW', 'AH', 'G', 'R', 'EY', 'T', 'HH', 'AH', 'N', 'T', 'IH', 'NG', 'AY', 'HH', 'AE', 'V', 'AH', 'N', 'D', 'EH', 'K', 'S', 'T', 'R', 'AH', 'S', 'EH', 'N', 'S', 'DH', 'AE', 'T', 'HH', 'Y', 'UW', 'M', 'AH', 'N', 'Z', 'D', 'OW', 'N', 'T', 'HH', 'AE', 'V', 'W', 'EH', 'N', 'S', 'AH', 'M', 'IH', 'Z', 'HH', 'AY', 'D', 'IH', 'NG', 'F', 'R', 'AH', 'M', 'M', 'IY', 'K', 'AE', 'N', 'F', 'IY', 'L', 'IH', 'T', 'S', 'HH', 'AA', 'R', 'T', 'B', 'IY', 'T', 'F', 'R', 'AH', 'M', 'F', 'AA', 'R', 'AH', 'W', 'EY', 'AY', 'L', 'AY', 'K', 'T', 'UW', 'HH', 'AH', 'N', 'T', 'F', 'AO', 'R', 'T', 'UW', 'N', 'AH', 'F', 'IH', 'SH', 'AH', 'N', 'D', 'S', 'IY', 'L', 'AY', 'AH', 'N', 'Z', 'AY', 'W', 'IH', 'L', 'ZH', 'AH', 'M', 'P', 'AW', 'T', 'AH', 'V', 'DH', 'AH', 'W', 'AO', 'T', 'ER', 'T', 'UW', 'K', 'AE', 'SH', 'M', 'IH', 'N', 'M', 'AY', 'ZH', 'AO', 'Z', 'AY', 'AE', 'M', 'AH', 'G', 'R', 'EY', 'T', 'IY', 'T', 'ER', 'T', 'UW', 'OW', 'K', 'EY', 'M', 'EY', 'B', 'IY']
+
+Phoneme Error Rate (PER): 0.27124183006535946
+
+--- Detailed Error Statistics ---
+Substitutions (S): 14
+Deletions (D): 8
+Insertions (I): 61
+Hits (H): 284
+Total Reference Phonemes: 306
+Verified PER: 0.27124183006535946
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+R -> AE
+IH -> AH
+AH -> D
+EH -> IH
+W -> AY
+IH -> AO
+M -> S
+ER -> OW
+AE -> AH
+ER -> NG
+AE -> AH
+JH -> ZH
+EH -> SH
+JH -> ZH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AA', 'TH', 'IH', 'NG', 'AY', 'CH', 'DH', 'AH']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['DH', 'AH', 'G', 'R', 'EY', 'T', 'W', 'AY', 'T', 'SH', 'AA', 'K', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'Z', 'M', 'AY', 'B', 'EH', 'L', 'IY', 'IH', 'AH', 'S', 'AY', 'M', 'AY', 'B', 'IH', 'K', 'AO', 'Z', 'AH', 'N', 'D', 'AY', 'AE', 'M', 'AH', 'S', 'AH', 'AY', 'AE', 'M', 'AO', 'L', 'S', 'OW', 'AO', 'L', 'OW', 'AY', 'AH', 'N', 'D', 'IH', 'D']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 15
+Weighted Phoneme Error Rate (WPER): 0.28104575163398693
+Regular PER for comparison: 0.27124183006535946
+Additional penalty cost: 3.0
+
+--- Score Calculation ---
+
+Audio duration: 120.01 seconds
+Word count in reference text: 108
+Score (WPER * duration / word_count): 0.312302

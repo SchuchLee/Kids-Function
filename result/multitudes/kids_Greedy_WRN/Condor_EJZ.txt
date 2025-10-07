@@ -1,0 +1,64 @@
+
+=== Processing my_audio_5 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_EJZ_ORF_Condor_030424.wav
+speaker: Condor_EJZ
+device: cuda:2
+Raw Model Transcription (IPA): əkæləfɔnjəklɚaɪəmwənfɔrðəlarəwɛŋbɛnðəwɔmewənzwəntmɔrðɛnðɛnaɪfiwaɪdəaɪɪzɪztwaɪsæztɛljutɛæzjuar
+Ref Text: ﻿I am a California condor. I am one of the largest flying birds in the world. My wings stretch more than nine feet wide. That is twice as tall as you are!
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'K', 'AA', 'N', 'D', 'ER', 'AY', 'AE', 'M', 'W', 'AH', 'N', 'AH', 'V', 'DH', 'AH', 'L', 'AA', 'R', 'JH', 'AH', 'S', 'T', 'F', 'L', 'AY', 'IH', 'NG', 'B', 'ER', 'D', 'Z', 'IH', 'N', 'DH', 'AH', 'W', 'ER', 'L', 'D', 'M', 'AY', 'W', 'IH', 'NG', 'Z', 'S', 'T', 'R', 'EH', 'CH', 'M', 'AO', 'R', 'DH', 'AE', 'N', 'N', 'AY', 'N', 'F', 'IY', 'T', 'W', 'AY', 'D', 'DH', 'AE', 'T', 'IH', 'Z', 'T', 'W', 'AY', 'S', 'AE', 'Z', 'T', 'AO', 'L', 'AE', 'Z', 'Y', 'UW', 'AA', 'R']
+Transcription: ['AH', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'N', 'Y', 'AH', 'K', 'L', 'ER', 'AY', 'AH', 'M', 'W', 'AH', 'N', 'F', 'AO', 'R', 'DH', 'AH', 'L', 'AA', 'R', 'AH', 'W', 'EH', 'NG', 'B', 'EH', 'N', 'DH', 'AH', 'W', 'AO', 'M', 'EY', 'W', 'AH', 'N', 'Z', 'W', 'AH', 'N', 'T', 'M', 'AO', 'R', 'DH', 'EH', 'N', 'DH', 'EH', 'N', 'AY', 'F', 'IY', 'W', 'AY', 'D', 'AH', 'AY', 'IH', 'Z', 'IH', 'Z', 'T', 'W', 'AY', 'S', 'AE', 'Z', 'T', 'EH', 'L', 'Y', 'UW', 'T', 'EH', 'AE', 'Z', 'Y', 'UW', 'AA', 'R']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.46938775510204084
+
+--- Detailed Error Statistics ---
+Substitutions (S): 20
+Deletions (D): 18
+Insertions (I): 8
+Hits (H): 60
+Total Reference Phonemes: 98
+Verified PER: 0.46938775510204084
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+D -> L
+AE -> AH
+AH -> AO
+V -> R
+AY -> W
+IH -> EH
+IH -> EH
+D -> AO
+AY -> EY
+IH -> AH
+NG -> N
+T -> W
+R -> AH
+EH -> N
+CH -> T
+AE -> EH
+DH -> AY
+AE -> IH
+T -> Z
+AO -> EH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AE', 'M', 'R', 'AA', 'N', 'JH', 'S', 'T', 'F', 'L', 'ER', 'D', 'Z', 'ER', 'L', 'S', 'N', 'T']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['F', 'DH', 'EH', 'AH', 'Y', 'UW', 'T', 'EH']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 11
+Weighted Phoneme Error Rate (WPER): 0.49183673469387756
+Regular PER for comparison: 0.46938775510204084
+Additional penalty cost: 2.2
+
+--- Score Calculation ---
+
+Audio duration: 160.04 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 2.459736

@@ -1,0 +1,122 @@
+
+=== Processing my_audio_19 ===
+audio_file: /data/lishuhe/multitudes/multitudes_enhanced/multitudes_shuhe/WRN_Voice_Recordings/A00_KSQ_ORF_Grizzly_Bear_030524.wav
+speaker: Grizzly_Bear_KSQ
+Raw Model Transcription (IPA): amɛksliːzəatazdɛattsttɑːimslskəfoməsəwɻdtpəpsdəpmvtskoswlstəmttssɒwsnssɑːzksʒjsnɒtlmtshænzksttɒmətdɒnblɒdəztnɛ
+Ref Text: ﻿I am a grizzly bear, the state animal of California. I am called grizzly for the silver tips of my fur. When I stand, I am eight feet tall! Nobody bothers me!
+Word ﻿i not found in the CMU dictionary
+Ref Phonemes: ['AE', 'M', 'AH', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'B', 'EH', 'R', 'DH', 'AH', 'S', 'T', 'EY', 'T', 'AE', 'N', 'AH', 'M', 'AH', 'L', 'AH', 'V', 'K', 'AE', 'L', 'AH', 'F', 'AO', 'R', 'N', 'Y', 'AH', 'AY', 'AE', 'M', 'K', 'AO', 'L', 'D', 'G', 'R', 'IH', 'Z', 'L', 'IY', 'F', 'AO', 'R', 'DH', 'AH', 'S', 'IH', 'L', 'V', 'ER', 'T', 'IH', 'P', 'S', 'AH', 'V', 'M', 'AY', 'F', 'ER', 'W', 'EH', 'N', 'AY', 'S', 'T', 'AE', 'N', 'D', 'AY', 'AE', 'M', 'EY', 'T', 'F', 'IY', 'T', 'T', 'AO', 'L', 'N', 'OW', 'B', 'AA', 'D', 'IY', 'B', 'AA', 'DH', 'ER', 'Z', 'M', 'IY']
+Transcription: ['AA', 'M', 'EH', 'K', 'S', 'L', 'IY', 'Z', 'AH', 'AA', 'T', 'AA', 'Z', 'D', 'EH', 'AA', 'T', 'T', 'S', 'T', 'T', 'AA', 'IY', 'M', 'S', 'L', 'S', 'K', 'AH', 'F', 'OW', 'M', 'AH', 'S', 'AH', 'W', 'R', 'D', 'T', 'P', 'AH', 'P', 'S', 'D', 'AH', 'P', 'M', 'V', 'T', 'S', 'K', 'OW', 'S', 'W', 'L', 'S', 'T', 'AH', 'M', 'T', 'T', 'S', 'S', 'AA', 'W', 'S', 'N', 'S', 'S', 'AA', 'Z', 'K', 'S', 'ZH', 'Y', 'S', 'N', 'AA', 'T', 'L', 'M', 'T', 'S', 'HH', 'AE', 'N', 'Z', 'K', 'S', 'T', 'T', 'AA', 'M', 'AH', 'T', 'D', 'AA', 'N', 'B', 'L', 'AA', 'D', 'AH', 'Z', 'T', 'N', 'EH']
+Word ﻿i not found in the CMU dictionary
+
+Phoneme Error Rate (PER): 0.8823529411764706
+
+--- Detailed Error Statistics ---
+Substitutions (S): 73
+Deletions (D): 6
+Insertions (I): 11
+Hits (H): 23
+Total Reference Phonemes: 102
+Verified PER: 0.8823529411764706
+Word ﻿i not found in the CMU dictionary
+
+--- Alignment Errors ---
+
+Substitutions (Reference -> Hypothesis):
+AE -> AA
+AH -> K
+G -> S
+R -> L
+IH -> IY
+L -> AA
+IY -> T
+B -> AA
+EH -> Z
+R -> D
+DH -> EH
+AH -> AA
+S -> T
+EY -> S
+AE -> T
+N -> AA
+AH -> IY
+AH -> S
+V -> S
+AO -> OW
+R -> M
+N -> AH
+Y -> S
+AY -> D
+AE -> T
+M -> P
+K -> AH
+AO -> P
+L -> S
+G -> AH
+R -> P
+IH -> M
+Z -> V
+L -> T
+IY -> S
+F -> K
+AO -> OW
+R -> S
+DH -> W
+AH -> L
+IH -> T
+L -> AH
+V -> M
+ER -> T
+IH -> AA
+P -> W
+AH -> S
+V -> S
+M -> AA
+AY -> Z
+F -> K
+ER -> S
+W -> ZH
+EH -> Y
+N -> S
+AY -> N
+S -> AA
+AE -> L
+N -> M
+D -> T
+AY -> S
+AE -> HH
+M -> AE
+EY -> N
+T -> Z
+F -> K
+IY -> S
+AO -> AA
+L -> M
+N -> AH
+OW -> T
+B -> D
+D -> N
+IY -> B
+B -> L
+DH -> D
+ER -> AH
+M -> N
+IY -> EH
+
+Deletions (Phonemes present in Reference but missing in Hypothesis):
+['AH', 'AE', 'L']
+
+Insertions (Phonemes present in Hypothesis but missing in Reference):
+['EH', 'AH', 'W', 'R', 'S', 'S', 'N', 'T']
+
+--- Weighted PER Statistics ---
+Number of punished errors (P): 40
+Weighted Phoneme Error Rate (WPER): 0.9607843137254902
+Regular PER for comparison: 0.8823529411764706
+Additional penalty cost: 8.0
+
+--- Score Calculation ---
+
+Audio duration: 218.38 seconds
+Word count in reference text: 32
+Score (WPER * duration / word_count): 6.556691
